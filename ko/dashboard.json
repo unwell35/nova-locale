@@ -3155,5 +3155,13 @@
   "FLOW_FIELD_TICKET_REASON": "티켓 사유",
   "FLOW_TICKET_REASON_DEFAULT": "패널 기본값",
   "FLOW_TICKET_REASON_QUESTIONS_HINT": "워크플로가 티켓을 열 때는 이 사유의 질문을 묻지 않습니다.",
-  "FLOW_IMAGE_COMMAND_AVATAR": "{option} 아바타"
+  "FLOW_IMAGE_COMMAND_AVATAR": "{option} 아바타",
+  "FLOW_VIEW_PERMISSIONS_BUTTON": "{count, plural, =0 {권한 보기} other {권한 보기 (#)}}",
+  "FLOW_LISTING_SETTINGS_DESCRIPTION": "설치할 때 서버에 맞게 직접 선택합니다.",
+  "FLOW_BLOCK_REMOVE_COOLDOWN": "쿨타임 제거",
+  "FLOW_BLOCK_REMOVE_COOLDOWN_DESCRIPTION": "바로 다시 실행할 수 있게 허용",
+  "FLOW_REMOVE_COOLDOWN_MEMBER_HINT": "비워 두면 워크플로를 시작한 멤버에게 적용됩니다.",
+  "FLOW_REMOVE_COOLDOWN_CHANNEL_HINT": "비워 두면 워크플로가 실행되는 채널에 적용됩니다.",
+  "FLOW_REMOVE_COOLDOWN_SERVER_NOTE": "서버 전체 쿨타임을 제거합니다.",
+  "FLOW_COOLDOWN_ENDS_HINT": "이후 블록에서 변수 목록의 endsIn 또는 endsAt으로 끝나는 시점을 표시할 수 있습니다. Discord는 임베드 제목, 작성자, 푸터에는 이 시간을 표시하지 않습니다."
 }

@@ -3120,5 +3120,13 @@
   "FLOW_FIELD_TICKET_REASON": "Ticket sebebi",
   "FLOW_TICKET_REASON_DEFAULT": "Panel varsayılanı",
   "FLOW_TICKET_REASON_QUESTIONS_HINT": "Bir iş akışı ticket'ı açtığında bu sebebin soruları sorulmaz.",
-  "FLOW_IMAGE_COMMAND_AVATAR": "{option} Avatarı"
+  "FLOW_IMAGE_COMMAND_AVATAR": "{option} Avatarı",
+  "FLOW_VIEW_PERMISSIONS_BUTTON": "{count, plural, =0 {İzinleri Görüntüle} other {İzinleri Görüntüle (#)}}",
+  "FLOW_LISTING_SETTINGS_DESCRIPTION": "Bunları yükleme sırasında sunucun için seçersin.",
+  "FLOW_BLOCK_REMOVE_COOLDOWN": "Bekleme Süresini Kaldır",
+  "FLOW_BLOCK_REMOVE_COOLDOWN_DESCRIPTION": "Hemen tekrar çalışmasına izin ver",
+  "FLOW_REMOVE_COOLDOWN_MEMBER_HINT": "İş akışını başlatan üye için boş bırak.",
+  "FLOW_REMOVE_COOLDOWN_CHANNEL_HINT": "İş akışının çalıştığı kanal için boş bırak.",
+  "FLOW_REMOVE_COOLDOWN_SERVER_NOTE": "Tüm sunucu için geçerli bekleme süresini kaldırır.",
+  "FLOW_COOLDOWN_ENDS_HINT": "Sonraki bloklar, değişken listesindeki endsIn veya endsAt ile ne zaman biteceğini gösterebilir. Discord bu zamanları embed başlıklarında, yazar alanlarında veya alt bilgilerinde göstermez."
 }

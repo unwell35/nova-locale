@@ -3120,5 +3120,13 @@
   "FLOW_FIELD_TICKET_REASON": "هۆکاری تیکت",
   "FLOW_TICKET_REASON_DEFAULT": "بنەڕەتی پانێڵ",
   "FLOW_TICKET_REASON_QUESTIONS_HINT": "کاتێک وۆرکفلۆیەک تیکتەکە دەکاتەوە، پرسیارەکانی ئەم هۆکارە ناپرسرێن.",
-  "FLOW_IMAGE_COMMAND_AVATAR": "ئاڤاتاری {option}"
+  "FLOW_IMAGE_COMMAND_AVATAR": "ئاڤاتاری {option}",
+  "FLOW_VIEW_PERMISSIONS_BUTTON": "{count, plural, =0 {بینینی دەسەڵاتەکان} other {بینینی دەسەڵاتەکان (#)}}",
+  "FLOW_LISTING_SETTINGS_DESCRIPTION": "لە کاتی دامەزراندندا ئەمانە بۆ سێرڤەرەکەت هەڵدەبژێریت.",
+  "FLOW_BLOCK_REMOVE_COOLDOWN": "لابردنی کووڵداون",
+  "FLOW_BLOCK_REMOVE_COOLDOWN_DESCRIPTION": "ڕێگە بدە دەستبەجێ دووبارە کار بکاتەوە",
+  "FLOW_REMOVE_COOLDOWN_MEMBER_HINT": "بە بەتاڵی بیهێڵەوە بۆ ئەو ئەندامەی دەستی پێ کرد.",
+  "FLOW_REMOVE_COOLDOWN_CHANNEL_HINT": "بە بەتاڵی بیهێڵەوە بۆ ئەو چەناڵەی تێیدا کار دەکات.",
+  "FLOW_REMOVE_COOLDOWN_SERVER_NOTE": "کووڵداونی هەموو سێرڤەرەکە لادەبات.",
+  "FLOW_COOLDOWN_ENDS_HINT": "بلۆکەکانی دواتر دەتوانن بە endsIn یان endsAt لە لیستی گۆڕاوەکانەوە پیشانی بدەن کەی کۆتایی دێت. دیسکۆرد ئەم کاتانە لە ناونیشان، نووسەر یان پەراوێزی ئێمبددا پیشان نادات."
 }

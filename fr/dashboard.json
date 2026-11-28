@@ -3121,5 +3121,13 @@
   "FLOW_FIELD_TICKET_REASON": "Motif du ticket",
   "FLOW_TICKET_REASON_DEFAULT": "Par défaut du panneau",
   "FLOW_TICKET_REASON_QUESTIONS_HINT": "Les questions de ce motif ne sont pas posées quand un workflow ouvre le ticket.",
-  "FLOW_IMAGE_COMMAND_AVATAR": "Avatar de {option}"
+  "FLOW_IMAGE_COMMAND_AVATAR": "Avatar de {option}",
+  "FLOW_VIEW_PERMISSIONS_BUTTON": "{count, plural, =0 {Voir les autorisations} other {Voir les autorisations (#)}}",
+  "FLOW_LISTING_SETTINGS_DESCRIPTION": "Vous les choisissez pour votre serveur lors de l'installation.",
+  "FLOW_BLOCK_REMOVE_COOLDOWN": "Retirer le temps de recharge",
+  "FLOW_BLOCK_REMOVE_COOLDOWN_DESCRIPTION": "Permettre une nouvelle exécution tout de suite",
+  "FLOW_REMOVE_COOLDOWN_MEMBER_HINT": "Laissez vide pour le membre qui l'a lancé.",
+  "FLOW_REMOVE_COOLDOWN_CHANNEL_HINT": "Laissez vide pour le salon où il s'exécute.",
+  "FLOW_REMOVE_COOLDOWN_SERVER_NOTE": "Retire le temps de recharge de tout le serveur.",
+  "FLOW_COOLDOWN_ENDS_HINT": "Les blocs suivants peuvent afficher quand il se termine avec endsIn ou endsAt depuis la liste des variables. Discord n'affiche pas ces heures dans le titre, l'auteur ou le pied de page d'un embed."
 }
