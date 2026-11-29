@@ -3146,5 +3146,19 @@
   "FLOW_REMOVE_COOLDOWN_MEMBER_HINT": "Deixe vazio para o membro que o iniciou.",
   "FLOW_REMOVE_COOLDOWN_CHANNEL_HINT": "Deixe vazio para o canal onde ele roda.",
   "FLOW_REMOVE_COOLDOWN_SERVER_NOTE": "Remove o cooldown do servidor inteiro.",
-  "FLOW_COOLDOWN_ENDS_HINT": "Os blocos seguintes podem mostrar quando ele termina com endsIn ou endsAt da lista de variáveis. O Discord não mostra esses horários em títulos, autores ou rodapés de embeds."
+  "FLOW_COOLDOWN_ENDS_HINT": "Os blocos seguintes podem mostrar quando ele termina com endsIn ou endsAt da lista de variáveis. O Discord não mostra esses horários em títulos, autores ou rodapés de embeds.",
+  "FLOW_REMOVE_COOLDOWN_NEEDS_COOLDOWN": "Adicione um bloco Cooldown primeiro",
+  "FLOW_SETTING_TYPE_WEEKDAYS": "Dias da Semana",
+  "FLOW_SETTING_TYPE_MONTH_DAYS": "Dias do Mês",
+  "FLOW_SCHEDULE_CHOSEN_DAYS": "Nos dias escolhidos às {time}",
+  "FLOW_SCHEDULE_MONTHLY_CHOSEN_DAYS": "Todo mês, nos dias escolhidos, às {time}",
+  "FLOW_SCHEDULE_MONTHLY_SETTING": "Todo mês: {days}, às {time}",
+  "FLOW_BLOCK_GET_MESSAGE": "Buscar Mensagem",
+  "FLOW_BLOCK_GET_MESSAGE_DESCRIPTION": "Encontrar uma mensagem pelo ID ou link",
+  "FLOW_OUTPUT_FOUND": "Encontrada",
+  "FLOW_OUTPUT_NOT_FOUND": "Não Encontrada",
+  "FLOW_FIELD_MESSAGE_REF": "ID ou link da mensagem",
+  "FLOW_GET_MESSAGE_REF_HINT": "Cole o ID ou o link de uma mensagem. Se for um link, o canal do link é usado.",
+  "FLOW_GET_MESSAGE_MEMBER_HINT": "O membro que inicia este workflow escolhe esta mensagem, então ela só é encontrada se ele puder ver o canal dela.",
+  "FLOW_REACT_EMOJIS_HINT": "Adiciona até 5 reações. Emojis de uma configuração contam para as 5, em ordem."
 }

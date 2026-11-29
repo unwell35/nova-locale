@@ -3128,5 +3128,19 @@
   "FLOW_REMOVE_COOLDOWN_MEMBER_HINT": "بە بەتاڵی بیهێڵەوە بۆ ئەو ئەندامەی دەستی پێ کرد.",
   "FLOW_REMOVE_COOLDOWN_CHANNEL_HINT": "بە بەتاڵی بیهێڵەوە بۆ ئەو چەناڵەی تێیدا کار دەکات.",
   "FLOW_REMOVE_COOLDOWN_SERVER_NOTE": "کووڵداونی هەموو سێرڤەرەکە لادەبات.",
-  "FLOW_COOLDOWN_ENDS_HINT": "بلۆکەکانی دواتر دەتوانن بە endsIn یان endsAt لە لیستی گۆڕاوەکانەوە پیشانی بدەن کەی کۆتایی دێت. دیسکۆرد ئەم کاتانە لە ناونیشان، نووسەر یان پەراوێزی ئێمبددا پیشان نادات."
+  "FLOW_COOLDOWN_ENDS_HINT": "بلۆکەکانی دواتر دەتوانن بە endsIn یان endsAt لە لیستی گۆڕاوەکانەوە پیشانی بدەن کەی کۆتایی دێت. دیسکۆرد ئەم کاتانە لە ناونیشان، نووسەر یان پەراوێزی ئێمبددا پیشان نادات.",
+  "FLOW_REMOVE_COOLDOWN_NEEDS_COOLDOWN": "سەرەتا بلۆکی کووڵداون زیاد بکە",
+  "FLOW_SETTING_TYPE_WEEKDAYS": "ڕۆژەکانی هەفتە",
+  "FLOW_SETTING_TYPE_MONTH_DAYS": "ڕۆژەکانی مانگ",
+  "FLOW_SCHEDULE_CHOSEN_DAYS": "لە ڕۆژە هەڵبژێردراوەکان کاتژمێر {time}",
+  "FLOW_SCHEDULE_MONTHLY_CHOSEN_DAYS": "مانگانە لە ڕۆژە هەڵبژێردراوەکان کاتژمێر {time}",
+  "FLOW_SCHEDULE_MONTHLY_SETTING": "مانگانە: {days}، کاتژمێر {time}",
+  "FLOW_BLOCK_GET_MESSAGE": "وەرگرتنی نامە",
+  "FLOW_BLOCK_GET_MESSAGE_DESCRIPTION": "نامەیەک بە ئایدی یان لینکەکەی بدۆزەرەوە",
+  "FLOW_OUTPUT_FOUND": "دۆزرایەوە",
+  "FLOW_OUTPUT_NOT_FOUND": "نەدۆزرایەوە",
+  "FLOW_FIELD_MESSAGE_REF": "ئایدی یان لینکی نامە",
+  "FLOW_GET_MESSAGE_REF_HINT": "ئایدی یان لینکی نامەیەک دابنێ. ئەگەر لینک بێت، ئەو چەناڵەی لە لینکەکەدایە بەکاردێت.",
+  "FLOW_GET_MESSAGE_MEMBER_HINT": "ئەو ئەندامەی ئەم وۆرکفلۆیە دەست پێ دەکات ئەم نامەیە هەڵدەبژێرێت، بۆیە تەنها کاتێک دەدۆزرێتەوە کە بتوانێت چەناڵەکەی ببینێت.",
+  "FLOW_REACT_EMOJIS_HINT": "تا ٥ ڕیاکشن زیاد دەکات. ئیمۆجییەکانی ناو ڕێکخستنێک بە ڕیز لەو ٥ دانەیە دەژمێردرێن."
 }

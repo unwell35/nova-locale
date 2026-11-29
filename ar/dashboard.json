@@ -3160,5 +3160,19 @@
   "FLOW_REMOVE_COOLDOWN_MEMBER_HINT": "اتركه فارغًا لاستخدام العضو الذي شغّله.",
   "FLOW_REMOVE_COOLDOWN_CHANNEL_HINT": "اتركه فارغًا لاستخدام الروم الذي يعمل فيه.",
   "FLOW_REMOVE_COOLDOWN_SERVER_NOTE": "يزيل فترة الانتظار على مستوى السيرفر كله.",
-  "FLOW_COOLDOWN_ENDS_HINT": "يمكن للبلوكات التالية عرض وقت انتهائها باستخدام endsIn أو endsAt من قائمة المتغيرات. لا يعرض ديسكورد هذه الأوقات في عنوان الامبد أو اسم المؤلف أو التذييل."
+  "FLOW_COOLDOWN_ENDS_HINT": "يمكن للبلوكات التالية عرض وقت انتهائها باستخدام endsIn أو endsAt من قائمة المتغيرات. لا يعرض ديسكورد هذه الأوقات في عنوان الامبد أو اسم المؤلف أو التذييل.",
+  "FLOW_REMOVE_COOLDOWN_NEEDS_COOLDOWN": "أضف بلوك «مدة الانتظار» أولًا",
+  "FLOW_SETTING_TYPE_WEEKDAYS": "أيام الأسبوع",
+  "FLOW_SETTING_TYPE_MONTH_DAYS": "أيام الشهر",
+  "FLOW_SCHEDULE_CHOSEN_DAYS": "في الأيام المختارة الساعة {time}",
+  "FLOW_SCHEDULE_MONTHLY_CHOSEN_DAYS": "كل شهر في الأيام المختارة الساعة {time}",
+  "FLOW_SCHEDULE_MONTHLY_SETTING": "كل شهر في {days} الساعة {time}",
+  "FLOW_BLOCK_GET_MESSAGE": "جلب رسالة",
+  "FLOW_BLOCK_GET_MESSAGE_DESCRIPTION": "ابحث عن رسالة عبر الآيدي أو الرابط",
+  "FLOW_OUTPUT_FOUND": "موجودة",
+  "FLOW_OUTPUT_NOT_FOUND": "غير موجودة",
+  "FLOW_FIELD_MESSAGE_REF": "آيدي الرسالة أو رابطها",
+  "FLOW_GET_MESSAGE_REF_HINT": "الصق آيدي الرسالة أو رابطها. إذا كان رابطًا، يُستخدم الروم الموجود في الرابط.",
+  "FLOW_GET_MESSAGE_MEMBER_HINT": "العضو الذي يشغّل مسار العمل هذا هو من يختار هذه الرسالة، لذا لن يُعثر عليها إلا إذا كان يستطيع رؤية رومها.",
+  "FLOW_REACT_EMOJIS_HINT": "يضيف حتى 5 رياكشنات. الإيموجيات القادمة من إعداد تُحسب ضمن الـ5 بالترتيب."
 }

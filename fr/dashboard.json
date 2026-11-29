@@ -3129,5 +3129,19 @@
   "FLOW_REMOVE_COOLDOWN_MEMBER_HINT": "Laissez vide pour le membre qui l'a lancé.",
   "FLOW_REMOVE_COOLDOWN_CHANNEL_HINT": "Laissez vide pour le salon où il s'exécute.",
   "FLOW_REMOVE_COOLDOWN_SERVER_NOTE": "Retire le temps de recharge de tout le serveur.",
-  "FLOW_COOLDOWN_ENDS_HINT": "Les blocs suivants peuvent afficher quand il se termine avec endsIn ou endsAt depuis la liste des variables. Discord n'affiche pas ces heures dans le titre, l'auteur ou le pied de page d'un embed."
+  "FLOW_COOLDOWN_ENDS_HINT": "Les blocs suivants peuvent afficher quand il se termine avec endsIn ou endsAt depuis la liste des variables. Discord n'affiche pas ces heures dans le titre, l'auteur ou le pied de page d'un embed.",
+  "FLOW_REMOVE_COOLDOWN_NEEDS_COOLDOWN": "Ajoutez d'abord un bloc Temps de recharge",
+  "FLOW_SETTING_TYPE_WEEKDAYS": "Jours de la semaine",
+  "FLOW_SETTING_TYPE_MONTH_DAYS": "Jours du mois",
+  "FLOW_SCHEDULE_CHOSEN_DAYS": "Les jours choisis à {time}",
+  "FLOW_SCHEDULE_MONTHLY_CHOSEN_DAYS": "Tous les mois, les jours choisis à {time}",
+  "FLOW_SCHEDULE_MONTHLY_SETTING": "Tous les mois : {days}, à {time}",
+  "FLOW_BLOCK_GET_MESSAGE": "Récupérer un message",
+  "FLOW_BLOCK_GET_MESSAGE_DESCRIPTION": "Trouver un message par son ID ou son lien",
+  "FLOW_OUTPUT_FOUND": "Trouvé",
+  "FLOW_OUTPUT_NOT_FOUND": "Introuvable",
+  "FLOW_FIELD_MESSAGE_REF": "ID ou lien du message",
+  "FLOW_GET_MESSAGE_REF_HINT": "Collez l'ID ou le lien d'un message. Si c'est un lien, le salon du lien est utilisé.",
+  "FLOW_GET_MESSAGE_MEMBER_HINT": "Le membre qui lance ce workflow choisit ce message, donc il n'est trouvé que si ce membre peut voir son salon.",
+  "FLOW_REACT_EMOJIS_HINT": "Ajoute jusqu'à 5 réactions. Les emojis venant d'un paramètre comptent dans les 5, dans l'ordre."
 }

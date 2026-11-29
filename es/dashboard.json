@@ -3123,5 +3123,19 @@
   "FLOW_REMOVE_COOLDOWN_MEMBER_HINT": "Déjalo vacío para el miembro que lo inició.",
   "FLOW_REMOVE_COOLDOWN_CHANNEL_HINT": "Déjalo vacío para el canal donde se ejecuta.",
   "FLOW_REMOVE_COOLDOWN_SERVER_NOTE": "Quita el cooldown de todo el servidor.",
-  "FLOW_COOLDOWN_ENDS_HINT": "Los bloques siguientes pueden mostrar cuándo termina con endsIn o endsAt de la lista de variables. Discord no muestra estas horas en los títulos, autores ni pies de página de los embeds."
+  "FLOW_COOLDOWN_ENDS_HINT": "Los bloques siguientes pueden mostrar cuándo termina con endsIn o endsAt de la lista de variables. Discord no muestra estas horas en los títulos, autores ni pies de página de los embeds.",
+  "FLOW_REMOVE_COOLDOWN_NEEDS_COOLDOWN": "Primero añade un bloque Cooldown",
+  "FLOW_SETTING_TYPE_WEEKDAYS": "Días de la semana",
+  "FLOW_SETTING_TYPE_MONTH_DAYS": "Días del mes",
+  "FLOW_SCHEDULE_CHOSEN_DAYS": "Los días elegidos a las {time}",
+  "FLOW_SCHEDULE_MONTHLY_CHOSEN_DAYS": "Cada mes, los días elegidos, a las {time}",
+  "FLOW_SCHEDULE_MONTHLY_SETTING": "Cada mes: {days}, a las {time}",
+  "FLOW_BLOCK_GET_MESSAGE": "Obtener mensaje",
+  "FLOW_BLOCK_GET_MESSAGE_DESCRIPTION": "Busca un mensaje por su ID o enlace",
+  "FLOW_OUTPUT_FOUND": "Encontrado",
+  "FLOW_OUTPUT_NOT_FOUND": "No encontrado",
+  "FLOW_FIELD_MESSAGE_REF": "ID o enlace del mensaje",
+  "FLOW_GET_MESSAGE_REF_HINT": "Pega el ID o el enlace de un mensaje. Si es un enlace, se usa el canal del enlace.",
+  "FLOW_GET_MESSAGE_MEMBER_HINT": "El miembro que inicia este flujo de trabajo elige este mensaje, así que solo se encuentra si puede ver su canal.",
+  "FLOW_REACT_EMOJIS_HINT": "Añade hasta 5 reacciones. Los emojis de un ajuste cuentan dentro de las 5, en orden."
 }
