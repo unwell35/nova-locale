@@ -3152,5 +3152,13 @@
   "FLOW_FIELD_TICKET_REASON": "Ticket reason",
   "FLOW_TICKET_REASON_DEFAULT": "Panel default",
   "FLOW_TICKET_REASON_QUESTIONS_HINT": "This reason's questions aren't asked when a workflow opens the ticket.",
-  "FLOW_IMAGE_COMMAND_AVATAR": "Avatar of {option}"
+  "FLOW_IMAGE_COMMAND_AVATAR": "Avatar of {option}",
+  "FLOW_VIEW_PERMISSIONS_BUTTON": "{count, plural, =0 {View Permissions} other {View Permissions (#)}}",
+  "FLOW_LISTING_SETTINGS_DESCRIPTION": "You choose these for your server when you install.",
+  "FLOW_BLOCK_REMOVE_COOLDOWN": "Remove Cooldown",
+  "FLOW_BLOCK_REMOVE_COOLDOWN_DESCRIPTION": "Let it run again right away",
+  "FLOW_REMOVE_COOLDOWN_MEMBER_HINT": "Leave empty for the member who started it.",
+  "FLOW_REMOVE_COOLDOWN_CHANNEL_HINT": "Leave empty for the channel it runs in.",
+  "FLOW_REMOVE_COOLDOWN_SERVER_NOTE": "Removes the server-wide cooldown.",
+  "FLOW_COOLDOWN_ENDS_HINT": "Later blocks can show when it ends with endsIn or endsAt from the variables list. Discord doesn't show these times in embed titles, authors or footers."
 }
