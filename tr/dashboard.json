@@ -2317,7 +2317,6 @@
   "FLOW_FIELD_MENTION_USERS": "Üyeleri etiketle",
   "FLOW_FIELD_MESSAGE_FORMAT": "Mesaj türü",
   "FLOW_FIELD_MESSAGE_SETTING": "Mesaj ayarı",
-  "FLOW_FIELD_USE_MESSAGE_SETTING": "Bir mesaj ayarı kullan",
   "FLOW_FIELD_ALLOW_EMBED": "Embed'e izin ver",
   "FLOW_FIELD_SEND_THIS_MESSAGE": "Bu mesajı gönder",
   "FLOW_FIELD_MINUTE": "Dakika (0–59)",

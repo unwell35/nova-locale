@@ -2318,7 +2318,6 @@
   "FLOW_FIELD_MENTION_USERS": "Mentionner les membres",
   "FLOW_FIELD_MESSAGE_FORMAT": "Type de message",
   "FLOW_FIELD_MESSAGE_SETTING": "Paramètre de message",
-  "FLOW_FIELD_USE_MESSAGE_SETTING": "Utiliser un paramètre de message",
   "FLOW_FIELD_ALLOW_EMBED": "Autoriser un embed",
   "FLOW_FIELD_SEND_THIS_MESSAGE": "Envoyer ce message",
   "FLOW_FIELD_MINUTE": "Minute (0–59)",

@@ -2335,7 +2335,6 @@
   "FLOW_FIELD_MENTION_USERS": "Mencionar membros",
   "FLOW_FIELD_MESSAGE_FORMAT": "Tipo de mensagem",
   "FLOW_FIELD_MESSAGE_SETTING": "Configuração de mensagem",
-  "FLOW_FIELD_USE_MESSAGE_SETTING": "Usar uma configuração de mensagem",
   "FLOW_FIELD_ALLOW_EMBED": "Permitir um embed",
   "FLOW_FIELD_SEND_THIS_MESSAGE": "Enviar esta mensagem",
   "FLOW_FIELD_MINUTE": "Minuto (0–59)",

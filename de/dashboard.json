@@ -2317,7 +2317,6 @@
   "FLOW_FIELD_MENTION_USERS": "Mitglieder pingen",
   "FLOW_FIELD_MESSAGE_FORMAT": "Nachrichtentyp",
   "FLOW_FIELD_MESSAGE_SETTING": "Nachrichten-Einstellung",
-  "FLOW_FIELD_USE_MESSAGE_SETTING": "Eine Nachrichten-Einstellung verwenden",
   "FLOW_FIELD_ALLOW_EMBED": "Embed erlauben",
   "FLOW_FIELD_SEND_THIS_MESSAGE": "Diese Nachricht senden",
   "FLOW_FIELD_MINUTE": "Minute (0–59)",

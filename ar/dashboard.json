@@ -2349,7 +2349,6 @@
   "FLOW_FIELD_MENTION_USERS": "منشن الأعضاء",
   "FLOW_FIELD_MESSAGE_FORMAT": "نوع الرسالة",
   "FLOW_FIELD_MESSAGE_SETTING": "إعداد الرسالة",
-  "FLOW_FIELD_USE_MESSAGE_SETTING": "استخدام إعداد رسالة",
   "FLOW_FIELD_ALLOW_EMBED": "السماح بأمبد",
   "FLOW_FIELD_SEND_THIS_MESSAGE": "إرسال هذه الرسالة",
   "FLOW_FIELD_MINUTE": "الدقيقة (0–59)",

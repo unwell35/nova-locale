@@ -2312,7 +2312,6 @@
   "FLOW_FIELD_MENTION_USERS": "Пинговать участников",
   "FLOW_FIELD_MESSAGE_FORMAT": "Тип сообщения",
   "FLOW_FIELD_MESSAGE_SETTING": "Настройка сообщения",
-  "FLOW_FIELD_USE_MESSAGE_SETTING": "Использовать настройку сообщения",
   "FLOW_FIELD_ALLOW_EMBED": "Разрешить эмбед",
   "FLOW_FIELD_SEND_THIS_MESSAGE": "Отправлять это сообщение",
   "FLOW_FIELD_MINUTE": "Минута (0–59)",
