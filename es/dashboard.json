@@ -167,6 +167,7 @@
   "AUTO_DELETE_RESPONSE_5_SEC_LABEL": "Eliminar automáticamente la respuesta del bot tras 5 segundos",
   "TEMPLATE_TYPE_LABEL": "Tipo de plantilla",
   "BACKGROUND_URL_LABEL": "URL del fondo",
+  "DEFAULT_CARD_DESIGN_HINT": "Se usa el diseño predeterminado de Nova. Sube un fondo para personalizar la disposición.",
   "WIDTH_LABEL": "Ancho",
   "HEIGHT_LABEL": "Alto",
   "TEXT_LABEL": "Texto",

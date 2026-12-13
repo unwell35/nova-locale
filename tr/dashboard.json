@@ -167,6 +167,7 @@
   "AUTO_DELETE_RESPONSE_5_SEC_LABEL": "Botun Yanıtını 5 Saniye Sonra Otomatik Sil",
   "TEMPLATE_TYPE_LABEL": "Şablon Türü",
   "BACKGROUND_URL_LABEL": "Arka Plan URL'si",
+  "DEFAULT_CARD_DESIGN_HINT": "Nova'nın varsayılan tasarımı kullanılır. Düzeni özelleştirmek için bir arka plan yükleyin.",
   "WIDTH_LABEL": "Genişlik",
   "HEIGHT_LABEL": "Yükseklik",
   "TEXT_LABEL": "Metin",

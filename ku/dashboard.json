@@ -167,6 +167,7 @@
   "AUTO_DELETE_RESPONSE_5_SEC_LABEL": "سڕینەوەی جوابدانەوەی بۆتەکە دوای ٥ چرکە بە خودکاری",
   "TEMPLATE_TYPE_LABEL": "جۆری تێمپلەیت",
   "BACKGROUND_URL_LABEL": "لینکی باکگراوند",
+  "DEFAULT_CARD_DESIGN_HINT": "دیزاینی بنەڕەتی Nova بەکاردێت. باکگراوندێک باربکە بۆ ڕێکخستنی شێوەکە.",
   "WIDTH_LABEL": "پانی",
   "HEIGHT_LABEL": "بەرزی",
   "TEXT_LABEL": "نووسین",

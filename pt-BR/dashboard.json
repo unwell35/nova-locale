@@ -167,6 +167,7 @@
   "AUTO_DELETE_RESPONSE_5_SEC_LABEL": "Apagar Automaticamente a Resposta do Bot Após 5 Segundos",
   "TEMPLATE_TYPE_LABEL": "Tipo de Modelo",
   "BACKGROUND_URL_LABEL": "URL do Plano de Fundo",
+  "DEFAULT_CARD_DESIGN_HINT": "O design padrão da Nova é usado. Envie um plano de fundo para personalizar o layout.",
   "WIDTH_LABEL": "Largura",
   "HEIGHT_LABEL": "Altura",
   "TEXT_LABEL": "Texto",

@@ -170,6 +170,7 @@
   "AUTO_DELETE_RESPONSE_5_SEC_LABEL": "Auto Delete Bot's Reply After 5 Seconds",
   "TEMPLATE_TYPE_LABEL": "Template Type",
   "BACKGROUND_URL_LABEL": "Background URL",
+  "DEFAULT_CARD_DESIGN_HINT": "Nova's default design is used. Upload a background to customize the layout.",
   "WIDTH_LABEL": "Width",
   "HEIGHT_LABEL": "Height",
   "TEXT_LABEL": "Text",

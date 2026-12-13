@@ -167,6 +167,7 @@
   "AUTO_DELETE_RESPONSE_5_SEC_LABEL": "Suppression automatique de la réponse du bot après 5 secondes",
   "TEMPLATE_TYPE_LABEL": "Type de modèle",
   "BACKGROUND_URL_LABEL": "URL d'arrière-plan",
+  "DEFAULT_CARD_DESIGN_HINT": "Le design par défaut de Nova est utilisé. Importez un arrière-plan pour personnaliser la mise en page.",
   "WIDTH_LABEL": "Largeur",
   "HEIGHT_LABEL": "Hauteur",
   "TEXT_LABEL": "Texte",

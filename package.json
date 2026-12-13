@@ -8,8 +8,8 @@
   "main": "./index.js",
   "types": "./index.d.ts",
   "exports": {
-    "import": "./index.js",
-    "require": "./index.js"
+    ".": "./index.js",
+    "./games": "./games/index.js"
   },
   "repository": {
     "type": "git",

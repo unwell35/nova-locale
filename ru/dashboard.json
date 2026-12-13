@@ -167,6 +167,7 @@
   "AUTO_DELETE_RESPONSE_5_SEC_LABEL": "Удалять ответ бота через 5 секунд",
   "TEMPLATE_TYPE_LABEL": "Тип шаблона",
   "BACKGROUND_URL_LABEL": "Ссылка на фон",
+  "DEFAULT_CARD_DESIGN_HINT": "Используется стандартный дизайн Nova. Загрузите фон, чтобы настроить макет.",
   "WIDTH_LABEL": "Ширина",
   "HEIGHT_LABEL": "Высота",
   "TEXT_LABEL": "Текст",

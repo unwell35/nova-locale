@@ -170,6 +170,7 @@
   "AUTO_DELETE_RESPONSE_5_SEC_LABEL": "5초 후 응답 자동 삭제",
   "TEMPLATE_TYPE_LABEL": "템플릿 유형",
   "BACKGROUND_URL_LABEL": "배경 URL",
+  "DEFAULT_CARD_DESIGN_HINT": "Nova 기본 디자인이 사용됩니다. 레이아웃을 직접 설정하려면 배경을 업로드하세요.",
   "WIDTH_LABEL": "너비",
   "HEIGHT_LABEL": "높이",
   "TEXT_LABEL": "텍스트",

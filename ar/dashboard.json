@@ -170,6 +170,7 @@
   "AUTO_DELETE_RESPONSE_5_SEC_LABEL": "حذف رد البوت تلقائيًا بعد 5 ثوان",
   "TEMPLATE_TYPE_LABEL": "نوع النموذج",
   "BACKGROUND_URL_LABEL": "رابط الخلفية",
+  "DEFAULT_CARD_DESIGN_HINT": "يُستخدم تصميم Nova الافتراضي. ارفع خلفية لتخصيص التصميم.",
   "WIDTH_LABEL": "عرض",
   "HEIGHT_LABEL": "إرتفاع",
   "TEXT_LABEL": "النص",

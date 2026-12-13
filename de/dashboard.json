@@ -167,6 +167,7 @@
   "AUTO_DELETE_RESPONSE_5_SEC_LABEL": "Bot-Antwort nach 5 Sekunden automatisch löschen",
   "TEMPLATE_TYPE_LABEL": "Vorlagentyp",
   "BACKGROUND_URL_LABEL": "Hintergrund-URL",
+  "DEFAULT_CARD_DESIGN_HINT": "Es wird das Standarddesign von Nova verwendet. Lade einen Hintergrund hoch, um das Layout anzupassen.",
   "WIDTH_LABEL": "Breite",
   "HEIGHT_LABEL": "Höhe",
   "TEXT_LABEL": "Text",

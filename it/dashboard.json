@@ -168,6 +168,7 @@
 
   "TEMPLATE_TYPE_LABEL": "Tipo di Template",
   "BACKGROUND_URL_LABEL": "URL Sfondo",
+  "DEFAULT_CARD_DESIGN_HINT": "Viene usato il design predefinito di Nova. Carica uno sfondo per personalizzare il layout.",
   "WIDTH_LABEL": "Larghezza",
   "HEIGHT_LABEL": "Altezza",
   "TEXT_LABEL": "Testo",
