@@ -18,8 +18,9 @@ const GAMES = lazy({
   countries: () => require("./countries.json"),
   emojis: () => require("./emojis.json"),
   words: () => WORDS,
-  translate: () => TRANSLATE,
+  translate: () => require("./translate.json"),
   quiz: () => QUIZ,
+  animals: () => require("./animals.json"),
 });
 
 const WORDS = lazy({
@@ -34,20 +35,6 @@ const WORDS = lazy({
   "pt-BR": () => require("./words/pt-BR.json"),
   ru: () => require("./words/ru.json"),
   tr: () => require("./words/tr.json"),
-});
-
-const TRANSLATE = lazy({
-  ar: () => require("./translate/ar.json"),
-  de: () => require("./translate/de.json"),
-  en: () => require("./translate/en.json"),
-  es: () => require("./translate/es.json"),
-  fr: () => require("./translate/fr.json"),
-  it: () => require("./translate/it.json"),
-  ko: () => require("./translate/ko.json"),
-  ku: () => require("./translate/ku.json"),
-  "pt-BR": () => require("./translate/pt-BR.json"),
-  ru: () => require("./translate/ru.json"),
-  tr: () => require("./translate/tr.json"),
 });
 
 const QUIZ = lazy({

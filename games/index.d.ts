@@ -19,6 +19,20 @@ export interface GameCountry {
   capital?: GameNames;
 }
 
+export interface GameAnimal {
+  /** File name from emojis.json. */
+  emoji: string;
+  /** name[lang][0] is the name shown as the answer. */
+  name: GameNames;
+}
+
+export interface GameTranslateWord {
+  /** Stable id (the English word). Never rename or reuse an id. */
+  id: string;
+  /** name[lang][0] is the word shown in that language; every name is an accepted answer. */
+  name: GameNames;
+}
+
 export type QuizCategory =
   | "general"
   | "geography"
@@ -44,8 +58,9 @@ export interface GamesData {
   countries: GameCountry[];
   emojis: string[];
   words: Record<GameLanguage, string[]>;
-  translate: Record<GameLanguage, string[]>;
+  translate: GameTranslateWord[];
   quiz: Record<GameLanguage, QuizQuestion[]>;
+  animals: GameAnimal[];
 }
 
 export const GAMES: GamesData;
