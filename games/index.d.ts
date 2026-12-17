@@ -26,9 +26,24 @@ export interface GameAnimal {
   name: GameNames;
 }
 
+export type GameWordCategory =
+  | "food"
+  | "animals"
+  | "jobs"
+  | "home"
+  | "places"
+  | "clothes"
+  | "transport"
+  | "nature"
+  | "sports";
+
 export interface GameTranslateWord {
   /** Stable id (the English word). Never rename or reuse an id. */
   id: string;
+  /** Spy game category. Only concrete nouns have one; "home" = household objects, "nature" = landscape, weather and plants. */
+  category?: GameWordCategory;
+  /** Only for the Spy game; the Translate game skips this entry. */
+  spyOnly?: boolean;
   /** name[lang][0] is the word shown in that language; every name is an accepted answer. */
   name: GameNames;
 }
@@ -54,6 +69,8 @@ export interface QuizQuestion {
   answers: [string, string, string, string, string];
 }
 
+export type ReplicaCategory = "name" | "animal" | "plant" | "object" | "food";
+
 export interface GamesData {
   countries: GameCountry[];
   emojis: string[];
@@ -61,6 +78,8 @@ export interface GamesData {
   translate: GameTranslateWord[];
   quiz: Record<GameLanguage, QuizQuestion[]>;
   animals: GameAnimal[];
+  /** Replica word lists: replica[lang][category] (country uses countries.json). */
+  replica: Record<GameLanguage, Record<ReplicaCategory, string[]>>;
 }
 
 export const GAMES: GamesData;

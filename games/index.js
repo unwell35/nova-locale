@@ -21,6 +21,7 @@ const GAMES = lazy({
   translate: () => require("./translate.json"),
   quiz: () => QUIZ,
   animals: () => require("./animals.json"),
+  replica: () => REPLICA,
 });
 
 const WORDS = lazy({
@@ -49,6 +50,20 @@ const QUIZ = lazy({
   "pt-BR": () => require("./quiz/pt-BR.json"),
   ru: () => require("./quiz/ru.json"),
   tr: () => require("./quiz/tr.json"),
+});
+
+const REPLICA = lazy({
+  ar: () => require("./replica/ar.json"),
+  de: () => require("./replica/de.json"),
+  en: () => require("./replica/en.json"),
+  es: () => require("./replica/es.json"),
+  fr: () => require("./replica/fr.json"),
+  it: () => require("./replica/it.json"),
+  ko: () => require("./replica/ko.json"),
+  ku: () => require("./replica/ku.json"),
+  "pt-BR": () => require("./replica/pt-BR.json"),
+  ru: () => require("./replica/ru.json"),
+  tr: () => require("./replica/tr.json"),
 });
 
 module.exports = {
