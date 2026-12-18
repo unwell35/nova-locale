@@ -896,6 +896,7 @@
       "seeker_timeout_eliminated": "Seeker [user] was eliminated for not choosing a spot in time.",
       "already_hidden": "You have already chosen a hiding spot.",
       "unavailable_spot": "This spot is unavailable, please choose another one.",
+      "round_over": "This round is over.",
       "hide_selected": "You have hidden in the **[spot]** spot.",
       "eliminated": "[hiders] were found in **[spot]** and eliminated by [seeker]",
       "searched_success": "You have searched the **[spot]** spot.",
@@ -1297,11 +1298,12 @@
       "turn": "🎲 Turn: [user] [mark] · ends [timer]",
       "three_in_row": "🏆 [user] got three in a row!",
       "draw": "🤝 The board is full. It's a draw!",
-      "draw_again": "🔁 Draw! Same players play again, with X and O swapped ([count]/3).",
+      "draw_again": "🔁 Draw! Same players play again, with X and O swapped ([count]/[max]).",
+      "replays_option": "Draw replays: [count]",
       "no_move": "⏰ [user] didn't move in time.",
       "out": "☠️ [user] is out!",
       "random_winner": "🎲 3 draws in a row, so [user] wins by random pick.",
-      "status_draw": "Draw · again [count]/3",
+      "status_draw": "Draw · again [count]/[max]",
       "status_random": "3 draws · random winner",
       "status_no_move": "No move",
       "match_label": "Match [number]",
@@ -1339,6 +1341,7 @@
       "status_win_line": "🏆 [emoji] **[team]** wins!",
       "clue_button": "Give clue",
       "end_button": "End turn",
+      "play_button": "Play",
       "key_button": "Key",
       "key_title": "🔑 **Your key** (only you can see this)",
       "neutral_label": "Neutral",
@@ -1386,6 +1389,11 @@
       "lobby_menu": "See a lobby game's details",
       "mini_menu": "See a mini-game's details",
       "none": "No games are turned on in this server."
+    },
+    "start_event": {
+      "step_1": "Play a random mini-game every round",
+      "step_2": "Win a round to score a point",
+      "step_3": "Most points after the last round wins"
     },
     "perks": {
       "shop_button": "Shop",

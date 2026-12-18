@@ -811,7 +811,7 @@
   "COMMAND_EXAMPLE_REPLICA": "/game replica",
   "COMMAND_DESCRIPTION_ROCK_PAPER_SCISSORS": "Sasso, carta, forbici a eliminazione per 2–100 giocatori. Nelle partite grandi tutte le sfide si giocano insieme, poi gli ultimi 8 giocano una sfida alla volta. Se perdi una sfida sei fuori; vince l'ultimo giocatore rimasto.",
   "COMMAND_EXAMPLE_ROCK_PAPER_SCISSORS": "/game rock_paper_scissors",
-  "COMMAND_DESCRIPTION_XO_TOURNAMENT": "Tris a eliminazione per 2–16 giocatori, una sfida alla volta mentre gli altri guardano. Se perdi una sfida sei fuori; vince l'ultimo giocatore rimasto.",
+  "COMMAND_DESCRIPTION_XO_TOURNAMENT": "Tris a eliminazione per 2–30 giocatori, una sfida alla volta mentre gli altri guardano. Se perdi una sfida sei fuori; vince l'ultimo giocatore rimasto.",
   "COMMAND_EXAMPLE_XO_TOURNAMENT": "/game xo_tournament",
   "COMMAND_DESCRIPTION_CODENAMES": "Due squadre si sfidano su un tabellone di 5×5 parole, per 4–30 giocatori. Il capo spia di ogni squadra dà indizi di una sola parola con un numero. Trovate per primi le parole della vostra squadra, ma una parola trappola nascosta fa perdere la partita.",
   "COMMAND_EXAMPLE_CODENAMES": "/game codenames",

@@ -808,7 +808,7 @@
   "COMMAND_EXAMPLE_REPLICA": "/game replica",
   "COMMAND_DESCRIPTION_ROCK_PAPER_SCISSORS": "حجرة ورقة مقص بنظام الإقصاء لـ 2–100 لاعب. في الألعاب الكبيرة تُلعب كل المباريات في الوقت نفسه، ثم يلعب آخر 8 لاعبين مباراة واحدة في كل مرة. من يخسر مباراة يخرج، وآخر لاعب يبقى يفوز.",
   "COMMAND_EXAMPLE_ROCK_PAPER_SCISSORS": "/game rock_paper_scissors",
-  "COMMAND_DESCRIPTION_XO_TOURNAMENT": "XO بنظام الإقصاء لـ 2–16 لاعبًا، مباراة واحدة في كل مرة والباقون يشاهدون. من يخسر مباراة يخرج، وآخر لاعب يبقى يفوز.",
+  "COMMAND_DESCRIPTION_XO_TOURNAMENT": "XO بنظام الإقصاء لـ 2–30 لاعبًا، مباراة واحدة في كل مرة والباقون يشاهدون. من يخسر مباراة يخرج، وآخر لاعب يبقى يفوز.",
   "COMMAND_EXAMPLE_XO_TOURNAMENT": "/game xo_tournament",
   "COMMAND_DESCRIPTION_CODENAMES": "فريقان يتنافسان على لوحة من 5×5 كلمات، لـ 4–30 لاعبًا. قائد الجواسيس في كل فريق يعطي تلميحات من كلمة واحدة مع رقم. اعثروا على كلمات فريقكم أولًا، لكن كلمة فخ مخفية واحدة تُخسركم اللعبة.",
   "COMMAND_EXAMPLE_CODENAMES": "/game codenames",

@@ -810,7 +810,7 @@
   "COMMAND_EXAMPLE_REPLICA": "/game replica",
   "COMMAND_DESCRIPTION_ROCK_PAPER_SCISSORS": "Knockout rock paper scissors for 2–100 players. Big games run every match at once, then the last 8 play one match at a time. Lose a match and you're out; the last player left wins.",
   "COMMAND_EXAMPLE_ROCK_PAPER_SCISSORS": "/game rock_paper_scissors",
-  "COMMAND_DESCRIPTION_XO_TOURNAMENT": "Knockout XO for 2–16 players, one match at a time while the others watch. Lose a match and you're out; the last player left wins.",
+  "COMMAND_DESCRIPTION_XO_TOURNAMENT": "Knockout XO for 2–30 players, one match at a time while the others watch. Lose a match and you're out; the last player left wins.",
   "COMMAND_EXAMPLE_XO_TOURNAMENT": "/game xo_tournament",
   "COMMAND_DESCRIPTION_CODENAMES": "Two teams race on a 5×5 word board, for 4–30 players. Each team's spymaster gives one-word clues with a number. Find your team's words first, but one hidden trap word loses the game.",
   "COMMAND_EXAMPLE_CODENAMES": "/game codenames",

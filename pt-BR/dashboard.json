@@ -795,7 +795,7 @@
   "COMMAND_EXAMPLE_REPLICA": "/game replica",
   "COMMAND_DESCRIPTION_ROCK_PAPER_SCISSORS": "Pedra, papel e tesoura eliminatório para 2–100 jogadores. Em jogos grandes, todos os duelos acontecem ao mesmo tempo, e depois os últimos 8 jogam um duelo por vez. Perdeu um duelo, está fora; vence o último que sobrar.",
   "COMMAND_EXAMPLE_ROCK_PAPER_SCISSORS": "/game rock_paper_scissors",
-  "COMMAND_DESCRIPTION_XO_TOURNAMENT": "Jogo da velha eliminatório para 2–16 jogadores, um duelo por vez enquanto os outros assistem. Perdeu um duelo, está fora; vence o último que sobrar.",
+  "COMMAND_DESCRIPTION_XO_TOURNAMENT": "Jogo da velha eliminatório para 2–30 jogadores, um duelo por vez enquanto os outros assistem. Perdeu um duelo, está fora; vence o último que sobrar.",
   "COMMAND_EXAMPLE_XO_TOURNAMENT": "/game xo_tournament",
   "COMMAND_DESCRIPTION_CODENAMES": "Dois times disputam um tabuleiro de 5×5 palavras, para 4–30 jogadores. O mestre-espião de cada time dá dicas de uma só palavra com um número. Encontre primeiro as palavras do seu time, mas uma palavra-armadilha escondida faz perder o jogo.",
   "COMMAND_EXAMPLE_CODENAMES": "/game codenames",

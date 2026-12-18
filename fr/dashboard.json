@@ -798,7 +798,7 @@
   "COMMAND_EXAMPLE_REPLICA": "/game replica",
   "COMMAND_DESCRIPTION_ROCK_PAPER_SCISSORS": "Pierre-feuille-ciseaux à élimination pour 2 à 100 joueurs. Dans les grandes parties, tous les matchs se jouent en même temps, puis les 8 derniers jouent un match à la fois. Perdez un match et vous êtes éliminé ; le dernier joueur restant gagne.",
   "COMMAND_EXAMPLE_ROCK_PAPER_SCISSORS": "/game rock_paper_scissors",
-  "COMMAND_DESCRIPTION_XO_TOURNAMENT": "Morpion à élimination pour 2 à 16 joueurs, un match à la fois pendant que les autres regardent. Perdez un match et vous êtes éliminé ; le dernier joueur restant gagne.",
+  "COMMAND_DESCRIPTION_XO_TOURNAMENT": "Morpion à élimination pour 2 à 30 joueurs, un match à la fois pendant que les autres regardent. Perdez un match et vous êtes éliminé ; le dernier joueur restant gagne.",
   "COMMAND_EXAMPLE_XO_TOURNAMENT": "/game xo_tournament",
   "COMMAND_DESCRIPTION_CODENAMES": "Deux équipes s'affrontent sur une grille de 5×5 mots, pour 4 à 30 joueurs. Le maître-espion de chaque équipe donne des indices d'un seul mot avec un nombre. Trouvez les mots de votre équipe en premier, mais un mot piège caché fait perdre la partie.",
   "COMMAND_EXAMPLE_CODENAMES": "/game codenames",

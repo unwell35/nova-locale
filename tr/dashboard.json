@@ -798,7 +798,7 @@
   "COMMAND_EXAMPLE_REPLICA": "/game replica",
   "COMMAND_DESCRIPTION_ROCK_PAPER_SCISSORS": "2–100 oyuncu için eleme usulü Taş Kağıt Makas. Kalabalık oyunlarda tüm maçlar aynı anda oynanır, sonra son 8 oyuncu maçları tek tek oynar. Maçı kaybeden elenir; sona kalan oyuncu kazanır.",
   "COMMAND_EXAMPLE_ROCK_PAPER_SCISSORS": "/game rock_paper_scissors",
-  "COMMAND_DESCRIPTION_XO_TOURNAMENT": "2–16 oyuncu için eleme usulü XOX; maçlar tek tek oynanır, diğerleri izler. Maçı kaybeden elenir; sona kalan oyuncu kazanır.",
+  "COMMAND_DESCRIPTION_XO_TOURNAMENT": "2–30 oyuncu için eleme usulü XOX; maçlar tek tek oynanır, diğerleri izler. Maçı kaybeden elenir; sona kalan oyuncu kazanır.",
   "COMMAND_EXAMPLE_XO_TOURNAMENT": "/game xo_tournament",
   "COMMAND_DESCRIPTION_CODENAMES": "İki takım 5×5 kelimelik bir tahtada yarışır, 4–30 oyuncu için. Her takımın casus şefi sayıyla birlikte tek kelimelik ipuçları verir. Takımınızın kelimelerini ilk siz bulun, ama gizli bir tuzak kelime oyunu kaybettirir.",
   "COMMAND_EXAMPLE_CODENAMES": "/game codenames",

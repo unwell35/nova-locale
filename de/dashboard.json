@@ -798,7 +798,7 @@
   "COMMAND_EXAMPLE_REPLICA": "/game replica",
   "COMMAND_DESCRIPTION_ROCK_PAPER_SCISSORS": "Schere, Stein, Papier im K.-o.-System für 2–100 Spieler. In großen Runden laufen alle Matches gleichzeitig, danach spielen die letzten 8 ein Match nach dem anderen. Wer ein Match verliert, ist raus; der Letzte gewinnt.",
   "COMMAND_EXAMPLE_ROCK_PAPER_SCISSORS": "/game rock_paper_scissors",
-  "COMMAND_DESCRIPTION_XO_TOURNAMENT": "Tic-Tac-Toe im K.-o.-System für 2–16 Spieler, ein Match nach dem anderen, während die anderen zuschauen. Wer ein Match verliert, ist raus; der Letzte gewinnt.",
+  "COMMAND_DESCRIPTION_XO_TOURNAMENT": "Tic-Tac-Toe im K.-o.-System für 2–30 Spieler, ein Match nach dem anderen, während die anderen zuschauen. Wer ein Match verliert, ist raus; der Letzte gewinnt.",
   "COMMAND_EXAMPLE_XO_TOURNAMENT": "/game xo_tournament",
   "COMMAND_DESCRIPTION_CODENAMES": "Zwei Teams treten auf einem 5×5-Wortfeld gegeneinander an, für 4–30 Spieler. Der Geheimdienstchef jedes Teams gibt Hinweise aus einem Wort mit einer Zahl. Findet zuerst die Wörter eures Teams, aber ein verstecktes Fallenwort kostet das Spiel.",
   "COMMAND_EXAMPLE_CODENAMES": "/game codenames",

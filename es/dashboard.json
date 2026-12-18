@@ -798,7 +798,7 @@
   "COMMAND_EXAMPLE_REPLICA": "/game replica",
   "COMMAND_DESCRIPTION_ROCK_PAPER_SCISSORS": "Piedra, papel o tijera eliminatorio para 2–100 jugadores. En las partidas grandes, todos los duelos se juegan a la vez y luego los últimos 8 juegan un duelo a la vez. Si pierdes un duelo, quedas fuera; gana el último que quede.",
   "COMMAND_EXAMPLE_ROCK_PAPER_SCISSORS": "/game rock_paper_scissors",
-  "COMMAND_DESCRIPTION_XO_TOURNAMENT": "Tres en línea eliminatorio para 2–16 jugadores, un duelo a la vez mientras los demás miran. Si pierdes un duelo, quedas fuera; gana el último que quede.",
+  "COMMAND_DESCRIPTION_XO_TOURNAMENT": "Tres en línea eliminatorio para 2–30 jugadores, un duelo a la vez mientras los demás miran. Si pierdes un duelo, quedas fuera; gana el último que quede.",
   "COMMAND_EXAMPLE_XO_TOURNAMENT": "/game xo_tournament",
   "COMMAND_DESCRIPTION_CODENAMES": "Dos equipos compiten en un tablero de 5×5 palabras, para 4–30 jugadores. El jefe de espías de cada equipo da pistas de una sola palabra con un número. Encuentra primero las palabras de tu equipo, pero una palabra trampa oculta hace perder la partida.",
   "COMMAND_EXAMPLE_CODENAMES": "/game codenames",

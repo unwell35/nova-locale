@@ -810,7 +810,7 @@
   "COMMAND_EXAMPLE_REPLICA": "/game replica",
   "COMMAND_DESCRIPTION_ROCK_PAPER_SCISSORS": "2–100명이 참여하는 토너먼트식 가위바위보. 인원이 많으면 모든 경기가 동시에 진행되고, 마지막 8명은 한 경기씩 진행합니다. 경기에서 지면 탈락하며, 마지막까지 남은 플레이어가 승리합니다.",
   "COMMAND_EXAMPLE_ROCK_PAPER_SCISSORS": "/game rock_paper_scissors",
-  "COMMAND_DESCRIPTION_XO_TOURNAMENT": "2–16명이 참여하는 토너먼트식 틱택토. 한 번에 한 경기씩 진행되고 나머지는 관전합니다. 경기에서 지면 탈락하며, 마지막까지 남은 플레이어가 승리합니다.",
+  "COMMAND_DESCRIPTION_XO_TOURNAMENT": "2–30명이 참여하는 토너먼트식 틱택토. 한 번에 한 경기씩 진행되고 나머지는 관전합니다. 경기에서 지면 탈락하며, 마지막까지 남은 플레이어가 승리합니다.",
   "COMMAND_EXAMPLE_XO_TOURNAMENT": "/game xo_tournament",
   "COMMAND_DESCRIPTION_CODENAMES": "두 팀이 5×5 단어 보드에서 겨루는 게임으로, 4–30명이 플레이합니다. 각 팀의 스파이마스터가 숫자와 함께 한 단어 힌트를 줍니다. 자기 팀 단어를 먼저 찾아야 하지만, 숨겨진 함정 단어를 고르면 패배합니다.",
   "COMMAND_EXAMPLE_CODENAMES": "/game codenames",
