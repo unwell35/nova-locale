@@ -972,7 +972,9 @@
       "withdrawal_button_label": "Retrait",
       "inactive_user": "[user] a été exclu du jeu pour inactivité. La prochaine partie commencera dans quelques secondes...",
       "withdrawn_player": "[user] s'est retiré du jeu. La prochaine partie commencera dans quelques secondes…",
-      "player_kicked": "[user] a été expulsé du jeu. Le prochain tour commencera dans quelques secondes..."
+      "player_kicked": "[user] a été expulsé du jeu. Le prochain tour commencera dans quelques secondes...",
+      "player_number": "Joueur [number]",
+      "player_kicked_hidden": "Le joueur [number] était [user], et il a été expulsé du jeu. Le prochain tour commencera dans quelques secondes..."
     },
     "death_roulette": {
       "game_embed_title": "Roulette de la mort",
@@ -1363,6 +1365,128 @@
       "lobby_menu": "Voir les détails d'un jeu en lobby",
       "mini_menu": "Voir les détails d'un mini-jeu",
       "none": "Aucun jeu n'est activé sur ce serveur."
+    },
+    "perks": {
+      "shop_button": "Boutique",
+      "title": "Boutique d'atouts · [game]",
+      "balance": "Vos points de jeu : [points] 🪙",
+      "games_menu": "Choisissez un jeu",
+      "none": "Aucun atout n'est activé sur ce serveur.",
+      "none_for_game": "Aucun atout n'est activé pour ce jeu.",
+      "footer": "Vous pouvez détenir un atout par jeu. Activez-le avec le bouton 🛒 Boutique dans le lobby de ce jeu. Il n'est consommé que s'il se déclenche.",
+      "footer_lobby": "Vous pouvez détenir un atout par jeu. Activez-le ici avant le début de la partie. Il n'est consommé que s'il se déclenche.",
+      "buy_button": "Acheter",
+      "activate_button": "Activer",
+      "active_button": "Actif",
+      "owned_button": "Possédé",
+      "off_button": "Désactivé",
+      "bought": "Vous avez acheté [perk] pour [price] 🪙. Appuyez sur Activer pour l'utiliser dans cette partie.",
+      "bought_command": "Vous avez acheté [perk] pour [price] 🪙. Activez-le avec le bouton 🛒 Boutique dans le lobby du jeu.",
+      "already_holding": "Vous détenez déjà un atout pour ce jeu. Vous pourrez en acheter un autre une fois celui-ci utilisé.",
+      "not_enough_points": "[perk] coûte [price] 🪙, et vous avez [points] 🪙.",
+      "perk_off": "Cet atout est désactivé sur ce serveur.",
+      "busy": "Votre dernier achat est encore en cours. Réessayez dans un instant.",
+      "activated": "[perk] est activé pour cette partie. Il n'est consommé que s'il se déclenche.",
+      "lobby_closed": "Cette partie a déjà commencé, les atouts ne peuvent donc plus être activés.",
+      "active_elsewhere": "Votre atout est déjà activé dans une autre partie qui n'est pas terminée.",
+      "not_holding": "Vous ne détenez pas d'atout pour ce jeu.",
+      "not_your_shop": "Cette boutique appartient à quelqu'un d'autre. Utilisez /game perks pour ouvrir la vôtre.",
+      "next_round": "Le prochain tour commencera dans quelques secondes...",
+      "fifty_button": "50/50",
+      "no_fifty": "Vous n'avez pas le 50/50 pour ce jeu. Achetez-le dans la 🛒 Boutique avant le début de la partie.",
+      "fifty_used": "✂️ 50/50 ! La réponse est l'une de celles-ci : [answers]",
+      "hint_guess": "💡 Votre Indice a réduit les choix : le mot est l'un de ces 3.",
+      "triggered": {
+        "second_chance_kick": "❤️ Seconde chance ! [user] n'est pas expulsé et reste dans la partie.",
+        "second_chance_wheel": "❤️ Seconde chance ! [user] échappe à la roue et reste dans la partie.",
+        "second_chance_seat": "❤️ Seconde chance ! [user] reste dans la partie.",
+        "second_chance_replay": "❤️ Seconde chance pour [user] ! Le match sera rejoué.",
+        "reflect": "🔄 [user] a utilisé Miroir ! C'est [kicker] qui est expulsé à la place.",
+        "first_move": "🎯 [user] a utilisé Premier coup et joue ❌ en premier !",
+        "extra_time_moves": "⏳ [user] a du Temps bonus : 50 % de temps en plus à chaque coup.",
+        "second_chance_life": "❤️ Seconde chance ! [user] gagne une vie supplémentaire et reste dans la partie.",
+        "second_chance_answer": "❤️ Seconde chance ! [user] est sauvé d'une mauvaise réponse.",
+        "second_chance_slip": "❤️ [user] a été trouvé à la cachette [spot], mais sa Seconde chance lui permet de filer vers une nouvelle cachette !",
+        "extra_time_turns": "⏳ [user] a du Temps bonus : 50 % de temps en plus à chacun de ses tours.",
+        "extra_time_team": "⏳ Le Temps bonus de [user] donne à [team] 50 % de temps en plus à chaque tour.",
+        "double_points_answer": "✖️ Points doublés ! [user] gagne le double de points pour cette réponse.",
+        "double_points_round": "✖️ Points doublés ! La victoire de [user] compte double pour [emoji] [team] !",
+        "double_points_event": "✖️ Points doublés ! La manche gagnée par [user] compte double !",
+        "double_search": "👀 [user] a utilisé Double fouille et fouille un endroit de plus !",
+        "double_vote": "🗳️ Double vote ! Le vote de [user] a compté deux fois.",
+        "vest": "🦺 Gilet ! [user] survit à l'attaque de la nuit.",
+        "alibi": "🎭 Alibi ! [user] ne peut pas être éliminé par le vote.",
+        "lucky_charm": "🍀 [user] a un Porte-bonheur : sa part de la roue est réduite de moitié pour toute la partie."
+      },
+      "names": {
+        "second_chance": "Seconde chance",
+        "fifty_fifty": "50/50",
+        "double_points": "Points doublés",
+        "extra_time": "Temps bonus",
+        "hint": "Indice",
+        "double_search": "Double fouille",
+        "double_vote": "Double vote",
+        "reflect": "Miroir",
+        "vest": "Gilet",
+        "first_move": "Premier coup",
+        "lucky_charm": "Porte-bonheur",
+        "alibi": "Alibi"
+      },
+      "descriptions": {
+        "roulette": {
+          "second_chance": "Si vous êtes expulsé, vous restez dans la partie une fois.",
+          "reflect": "Si quelqu'un vous expulse, c'est cette personne qui sort à votre place."
+        },
+        "death_roulette": {
+          "second_chance": "Si la roue vous choisit, vous survivez une fois.",
+          "lucky_charm": "Votre part de la roue est réduite de moitié pour toute la partie."
+        },
+        "chairs": {
+          "second_chance": "Si vous ratez une chaise, vous restez dans la partie une fois."
+        },
+        "hide_seek": {
+          "second_chance": "Si vous êtes trouvé, vous filez vers une nouvelle cachette une fois.",
+          "double_search": "Quand vous cherchez, fouillez deux endroits en un seul tour."
+        },
+        "mafia": {
+          "double_vote": "Votre vote compte double lors d'un vote.",
+          "vest": "Vous survivez à une attaque de nuit.",
+          "alibi": "Vous ne pouvez pas être éliminé lors d'un vote."
+        },
+        "spy": {
+          "hint": "Si vous êtes démasqué en tant qu'espion, vous devinez le mot parmi 3 choix au lieu de 10.",
+          "double_vote": "Votre vote compte double lors d'un vote."
+        },
+        "quiz_show": {
+          "fifty_fifty": "Sur une question, deux mauvaises réponses sont masquées pour vous.",
+          "double_points": "Une bonne réponse vous rapporte le double de points."
+        },
+        "quiz_knockout": {
+          "second_chance": "Une mauvaise réponse ne vous élimine pas.",
+          "fifty_fifty": "Sur une question, deux mauvaises réponses sont masquées pour vous."
+        },
+        "teams": {
+          "double_points": "Une manche que vous gagnez compte double pour votre équipe."
+        },
+        "replica": {
+          "second_chance": "Vous gagnez une vie supplémentaire.",
+          "extra_time": "Vous avez 50 % de temps en plus à vos tours."
+        },
+        "rock_paper_scissors": {
+          "second_chance": "Si vous perdez un match, vous le rejouez une fois."
+        },
+        "xo_tournament": {
+          "second_chance": "Si vous perdez un match, vous le rejouez une fois.",
+          "extra_time": "Vous avez 50 % de temps en plus pour vos coups.",
+          "first_move": "Vous jouez X et commencez votre prochain match."
+        },
+        "codenames": {
+          "extra_time": "Quand vous êtes le maître-espion de votre équipe, vous avez 50 % de temps en plus pour votre indice."
+        },
+        "start_event": {
+          "double_points": "Une manche que vous gagnez compte double dans le score de l'événement."
+        }
+      }
     }
   },
   "backup": {
@@ -1817,7 +1941,9 @@
       "time_too_long": "La durée ne peut pas dépasser [days] jours",
       "invalid_date": "« [value] » n'est pas une date valide, utilisez par exemple [example]",
       "variable_not_top": "Seules les variables Nombre par membre ou Nombre par message ont un classement",
-      "variable_top_empty": "Aucune donnée pour ce classement pour l'instant"
+      "variable_top_empty": "Aucune donnée pour ce classement pour l'instant",
+      "not_a_number": "[token] vaut « [value] », ce n'est pas un nombre",
+      "divide_by_zero": "Impossible de diviser par 0"
     }
   }
 }

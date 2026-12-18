@@ -993,7 +993,9 @@
       "withdrawal_button_label": "Desistir",
       "inactive_user": "[user] foi eliminado do jogo por inatividade. A próxima rodada começa em alguns segundos...",
       "withdrawn_player": "[user] desistiu do jogo. A próxima rodada começa em alguns segundos...",
-      "player_kicked": "[user] foi eliminado do jogo. A próxima rodada começa em alguns segundos..."
+      "player_kicked": "[user] foi eliminado do jogo. A próxima rodada começa em alguns segundos...",
+      "player_number": "Jogador [number]",
+      "player_kicked_hidden": "O jogador [number] era [user] e foi eliminado do jogo. A próxima rodada começa em alguns segundos..."
     },
     "death_roulette": {
       "game_embed_title": "Roleta da Morte",
@@ -1384,6 +1386,128 @@
       "lobby_menu": "Ver os detalhes de um jogo de lobby",
       "mini_menu": "Ver os detalhes de um minijogo",
       "none": "Nenhum jogo está ativado neste servidor."
+    },
+    "perks": {
+      "shop_button": "Loja",
+      "title": "Loja de vantagens · [game]",
+      "balance": "Seus pontos de jogo: [points] 🪙",
+      "games_menu": "Escolha um jogo",
+      "none": "Nenhuma vantagem está ativada neste servidor.",
+      "none_for_game": "Nenhuma vantagem está ativada para este jogo.",
+      "footer": "Você pode ter uma vantagem por jogo. Ative-a pelo botão 🛒 Loja no lobby desse jogo. Ela só é gasta se for acionada.",
+      "footer_lobby": "Você pode ter uma vantagem por jogo. Ative-a aqui antes de o jogo começar. Ela só é gasta se for acionada.",
+      "buy_button": "Comprar",
+      "activate_button": "Ativar",
+      "active_button": "Ativa",
+      "owned_button": "Comprada",
+      "off_button": "Desativada",
+      "bought": "Você comprou [perk] por [price] 🪙. Aperte Ativar para usá-la nesta partida.",
+      "bought_command": "Você comprou [perk] por [price] 🪙. Ative-a pelo botão 🛒 Loja no lobby do jogo.",
+      "already_holding": "Você já tem uma vantagem para este jogo. Poderá comprar outra quando ela for usada.",
+      "not_enough_points": "[perk] custa [price] 🪙, e você tem [points] 🪙.",
+      "perk_off": "Esta vantagem está desativada neste servidor.",
+      "busy": "Sua última compra ainda está sendo processada. Tente de novo daqui a pouco.",
+      "activated": "[perk] está ativa nesta partida. Ela só é gasta se for acionada.",
+      "lobby_closed": "Esta partida já começou, então não dá mais para ativar vantagens.",
+      "active_elsewhere": "Sua vantagem já está ativa em outra partida que ainda não terminou.",
+      "not_holding": "Você não tem uma vantagem para este jogo.",
+      "not_your_shop": "Esta loja é de outra pessoa. Use /game perks para abrir a sua.",
+      "next_round": "A próxima rodada começa em alguns segundos...",
+      "fifty_button": "50/50",
+      "no_fifty": "Você não tem 50/50 para este jogo. Compre na 🛒 Loja antes de o jogo começar.",
+      "fifty_used": "✂️ 50/50! A resposta é uma destas: [answers]",
+      "hint_guess": "💡 Sua Dica diminuiu as opções: a palavra é uma destas 3.",
+      "triggered": {
+        "second_chance_kick": "❤️ Segunda Chance! [user] não foi eliminado e continua no jogo.",
+        "second_chance_wheel": "❤️ Segunda Chance! [user] escapou da roleta e continua no jogo.",
+        "second_chance_seat": "❤️ Segunda Chance! [user] continua no jogo.",
+        "second_chance_replay": "❤️ Segunda Chance para [user]! O duelo será jogado de novo.",
+        "reflect": "🔄 [user] usou Reflexo! [kicker] é eliminado no lugar.",
+        "first_move": "🎯 [user] usou Primeira Jogada e joga ❌ primeiro!",
+        "extra_time_moves": "⏳ [user] tem Tempo Extra: 50% a mais de tempo em cada jogada.",
+        "second_chance_life": "❤️ Segunda Chance! [user] ganhou uma vida extra e continua no jogo.",
+        "second_chance_answer": "❤️ Segunda Chance! [user] foi salvo de uma resposta errada.",
+        "second_chance_slip": "❤️ [user] foi encontrado no esconderijo [spot], mas, graças à Segunda Chance, escapou para um novo esconderijo!",
+        "extra_time_turns": "⏳ [user] tem Tempo Extra: 50% a mais de tempo em cada um dos seus turnos.",
+        "extra_time_team": "⏳ O Tempo Extra de [user] dá ao [team] 50% a mais de tempo em cada turno.",
+        "double_points_answer": "✖️ Pontos em Dobro! [user] ganhou o dobro de pontos por esta resposta.",
+        "double_points_round": "✖️ Pontos em Dobro! A vitória de [user] vale em dobro para [emoji] [team]!",
+        "double_points_event": "✖️ Pontos em Dobro! A rodada vencida por [user] vale em dobro!",
+        "double_search": "👀 [user] usou Busca Dupla e procura em mais um lugar!",
+        "double_vote": "🗳️ Voto Duplo! O voto de [user] valeu por dois.",
+        "vest": "🦺 Colete! [user] sobreviveu ao ataque noturno.",
+        "alibi": "🎭 Álibi! [user] não pôde ser eliminado na votação.",
+        "lucky_charm": "🍀 [user] tem um Amuleto da Sorte: sua fatia na roleta tem metade do tamanho durante o jogo todo."
+      },
+      "names": {
+        "second_chance": "Segunda Chance",
+        "fifty_fifty": "50/50",
+        "double_points": "Pontos em Dobro",
+        "extra_time": "Tempo Extra",
+        "hint": "Dica",
+        "double_search": "Busca Dupla",
+        "double_vote": "Voto Duplo",
+        "reflect": "Reflexo",
+        "vest": "Colete",
+        "first_move": "Primeira Jogada",
+        "lucky_charm": "Amuleto da Sorte",
+        "alibi": "Álibi"
+      },
+      "descriptions": {
+        "roulette": {
+          "second_chance": "Se você for eliminado, continua no jogo uma vez.",
+          "reflect": "Se alguém eliminar você, essa pessoa sai no seu lugar."
+        },
+        "death_roulette": {
+          "second_chance": "Se a roleta escolher você, você sobrevive uma vez.",
+          "lucky_charm": "Sua fatia na roleta tem metade do tamanho durante o jogo todo."
+        },
+        "chairs": {
+          "second_chance": "Se ficar sem cadeira, você continua no jogo uma vez."
+        },
+        "hide_seek": {
+          "second_chance": "Se for encontrado, você escapa para um novo esconderijo uma vez.",
+          "double_search": "Quando for sua vez de procurar, procure em dois lugares em um turno."
+        },
+        "mafia": {
+          "double_vote": "Seu voto vale por dois em uma votação.",
+          "vest": "Você sobrevive a um ataque noturno.",
+          "alibi": "Você não pode ser eliminado em uma votação."
+        },
+        "spy": {
+          "hint": "Se for descoberto como espião, você adivinha a palavra entre 3 opções em vez de 10.",
+          "double_vote": "Seu voto vale por dois em uma votação."
+        },
+        "quiz_show": {
+          "fifty_fifty": "Em uma pergunta, duas respostas erradas ficam ocultas para você.",
+          "double_points": "Uma resposta certa vale o dobro de pontos."
+        },
+        "quiz_knockout": {
+          "second_chance": "Uma resposta errada não tira você do jogo.",
+          "fifty_fifty": "Em uma pergunta, duas respostas erradas ficam ocultas para você."
+        },
+        "teams": {
+          "double_points": "Uma rodada que você vencer vale em dobro para o seu time."
+        },
+        "replica": {
+          "second_chance": "Você ganha uma vida extra.",
+          "extra_time": "Você tem 50% a mais de tempo nos seus turnos."
+        },
+        "rock_paper_scissors": {
+          "second_chance": "Se perder um duelo, você joga de novo uma vez."
+        },
+        "xo_tournament": {
+          "second_chance": "Se perder um duelo, você joga de novo uma vez.",
+          "extra_time": "Você tem 50% a mais de tempo para suas jogadas.",
+          "first_move": "Você joga com X e começa no seu próximo duelo."
+        },
+        "codenames": {
+          "extra_time": "Quando for o mestre-espião do seu time, você tem 50% a mais de tempo para dar a dica."
+        },
+        "start_event": {
+          "double_points": "Uma rodada que você vencer vale em dobro na pontuação do evento."
+        }
+      }
     }
   },
   "backup": {
@@ -1847,7 +1971,9 @@
       "time_too_long": "O tempo pode ser de no máximo [days] dias",
       "invalid_date": "“[value]” não é uma data válida, use algo como [example]",
       "variable_not_top": "Só variáveis Número por membro ou Número por mensagem têm ranking",
-      "variable_top_empty": "Ainda não há dados para este ranking"
+      "variable_top_empty": "Ainda não há dados para este ranking",
+      "not_a_number": "[token] é \"[value]\", não é um número",
+      "divide_by_zero": "Não é possível dividir por 0"
     }
   }
 }

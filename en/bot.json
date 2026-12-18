@@ -991,7 +991,9 @@
       "withdrawal_button_label": "Withdrawal",
       "inactive_user": "[user] has been kicked out of the game for inactivity. The next round will start in a few seconds...",
       "withdrawn_player": "[user] has withdrawn from the game. The next round will start in a few seconds...",
-      "player_kicked": "[user] has been kicked out of the game. The next round will start in a few seconds..."
+      "player_kicked": "[user] has been kicked out of the game. The next round will start in a few seconds...",
+      "player_number": "Player [number]",
+      "player_kicked_hidden": "Player [number] was [user], and they've been kicked out of the game. The next round will start in a few seconds..."
     },
     "death_roulette": {
       "game_embed_title": "Death Roulette",
@@ -1382,6 +1384,128 @@
       "lobby_menu": "See a lobby game's details",
       "mini_menu": "See a mini-game's details",
       "none": "No games are turned on in this server."
+    },
+    "perks": {
+      "shop_button": "Shop",
+      "title": "Perks shop · [game]",
+      "balance": "Your game points: [points] 🪙",
+      "games_menu": "Choose a game",
+      "none": "No perks are turned on in this server.",
+      "none_for_game": "No perks are turned on for this game.",
+      "footer": "You can hold one perk per game. Turn it on with the 🛒 Shop button in that game's lobby. It's used up only if it triggers.",
+      "footer_lobby": "You can hold one perk per game. Turn it on here before the game starts. It's used up only if it triggers.",
+      "buy_button": "Buy",
+      "activate_button": "Activate",
+      "active_button": "Active",
+      "owned_button": "Owned",
+      "off_button": "Turned off",
+      "bought": "You bought [perk] for [price] 🪙. Press Activate to use it in this game.",
+      "bought_command": "You bought [perk] for [price] 🪙. Turn it on with the 🛒 Shop button in the game's lobby.",
+      "already_holding": "You already hold a perk for this game. You can buy another once it's used.",
+      "not_enough_points": "[perk] costs [price] 🪙, and you have [points] 🪙.",
+      "perk_off": "This perk is turned off in this server.",
+      "busy": "Your last purchase is still going through. Try again in a moment.",
+      "activated": "[perk] is on for this game. It's used up only if it triggers.",
+      "lobby_closed": "This game has already started, so perks can't be turned on now.",
+      "active_elsewhere": "Your perk is already on in another game that hasn't finished.",
+      "not_holding": "You don't hold a perk for this game.",
+      "not_your_shop": "This shop belongs to someone else. Use /game perks to open your own.",
+      "next_round": "The next round will start in a few seconds...",
+      "fifty_button": "50/50",
+      "no_fifty": "You don't have 50/50 for this game. Buy it in the 🛒 Shop before the game starts.",
+      "fifty_used": "✂️ 50/50! The answer is one of these: [answers]",
+      "hint_guess": "💡 Your Hint narrowed it down: the word is one of these 3.",
+      "triggered": {
+        "second_chance_kick": "❤️ [user]'s Second Chance blocked the kick! They stay in the game.",
+        "second_chance_wheel": "❤️ [user]'s Second Chance saved them from the wheel! They stay in the game.",
+        "second_chance_seat": "❤️ [user]'s Second Chance kept them in the game!",
+        "second_chance_replay": "❤️ [user]'s Second Chance! The match will be played again.",
+        "reflect": "🔄 [user] used Reflect! [kicker] is kicked out instead.",
+        "first_move": "🎯 [user] used First Move and plays ❌ first!",
+        "extra_time_moves": "⏳ [user] has Extra Time: 50% more time on every move.",
+        "second_chance_life": "❤️ [user]'s Second Chance gave them an extra life! They stay in the game.",
+        "second_chance_answer": "❤️ [user]'s Second Chance saved them from a wrong answer!",
+        "second_chance_slip": "❤️ [user] was found at spot [spot], but their Second Chance let them slip away to a new spot!",
+        "extra_time_turns": "⏳ [user] has Extra Time: 50% more time on each of their turns.",
+        "extra_time_team": "⏳ [user]'s Extra Time gives [team] 50% more time on every turn.",
+        "double_points_answer": "✖️ [user]'s Double Points doubled their points for this answer!",
+        "double_points_round": "✖️ [user]'s Double Points made this win count twice for [emoji] [team]!",
+        "double_points_event": "✖️ [user]'s Double Points made this round win count twice!",
+        "double_search": "👀 [user] used Double Search and checks one more spot!",
+        "double_vote": "🗳️ [user]'s Double Vote counted twice!",
+        "vest": "🦺 [user]'s Vest stopped the night kill! They survive.",
+        "alibi": "🎭 [user]'s Alibi kept them from being voted out!",
+        "lucky_charm": "🍀 [user] has a Lucky Charm: their slice of the wheel is half size for the whole game."
+      },
+      "names": {
+        "second_chance": "Second Chance",
+        "fifty_fifty": "50/50",
+        "double_points": "Double Points",
+        "extra_time": "Extra Time",
+        "hint": "Hint",
+        "double_search": "Double Search",
+        "double_vote": "Double Vote",
+        "reflect": "Reflect",
+        "vest": "Vest",
+        "first_move": "First Move",
+        "lucky_charm": "Lucky Charm",
+        "alibi": "Alibi"
+      },
+      "descriptions": {
+        "roulette": {
+          "second_chance": "If you're kicked, you stay in the game once.",
+          "reflect": "If someone kicks you, they're out instead."
+        },
+        "death_roulette": {
+          "second_chance": "If the wheel picks you, you survive once.",
+          "lucky_charm": "Your slice of the wheel is half size for the whole game."
+        },
+        "chairs": {
+          "second_chance": "If you miss a seat, you stay in the game once."
+        },
+        "hide_seek": {
+          "second_chance": "If you're found, you slip away to a new spot once.",
+          "double_search": "As the seeker, check two spots in one turn."
+        },
+        "mafia": {
+          "double_vote": "Your vote counts twice in one vote.",
+          "vest": "You survive one night kill.",
+          "alibi": "You can't be voted out in one vote."
+        },
+        "spy": {
+          "hint": "If you're caught as the spy, your word guess has 3 choices instead of 10.",
+          "double_vote": "Your vote counts twice in one vote."
+        },
+        "quiz_show": {
+          "fifty_fifty": "On one question, two wrong answers are hidden for you.",
+          "double_points": "One correct answer gives you double points."
+        },
+        "quiz_knockout": {
+          "second_chance": "One wrong answer doesn't knock you out.",
+          "fifty_fifty": "On one question, two wrong answers are hidden for you."
+        },
+        "teams": {
+          "double_points": "One round you win counts double for your team."
+        },
+        "replica": {
+          "second_chance": "You get one extra life.",
+          "extra_time": "You get 50% more time on your turns."
+        },
+        "rock_paper_scissors": {
+          "second_chance": "If you lose a match, you replay it once."
+        },
+        "xo_tournament": {
+          "second_chance": "If you lose a match, you replay it once.",
+          "extra_time": "You get 50% more time for your moves.",
+          "first_move": "You play X and move first in your next match."
+        },
+        "codenames": {
+          "extra_time": "When you're your team's spymaster, you get 50% more time for your clue."
+        },
+        "start_event": {
+          "double_points": "One round you win counts double in the event's score."
+        }
+      }
     }
   },
   "backup": {
@@ -1845,7 +1969,9 @@
       "time_too_long": "The time can be at most [days] days",
       "invalid_date": "\"[value]\" isn't a date, use something like [example]",
       "variable_not_top": "Only member or message Number variables have a top",
-      "variable_top_empty": "There is no data for this top yet"
+      "variable_top_empty": "There is no data for this top yet",
+      "not_a_number": "[token] is \"[value]\", not a number",
+      "divide_by_zero": "Can't divide by 0"
     }
   }
 }

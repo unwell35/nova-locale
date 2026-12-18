@@ -993,7 +993,9 @@
       "withdrawal_button_label": "기권",
       "inactive_user": "[user]님이 비활성 상태로 인해 게임에서 추방되었습니다. 잠시 후 다음 라운드가 시작됩니다...",
       "withdrawn_player": "[user]님이 기권했습니다. 잠시 후 다음 라운드가 시작됩니다...",
-      "player_kicked": "[user]님이 게임에서 추방되었습니다. 잠시 후 다음 라운드가 시작됩니다..."
+      "player_kicked": "[user]님이 게임에서 추방되었습니다. 잠시 후 다음 라운드가 시작됩니다...",
+      "player_number": "플레이어 [number]",
+      "player_kicked_hidden": "플레이어 [number]은(는) [user]님이었으며, 게임에서 추방되었습니다. 잠시 후 다음 라운드가 시작됩니다..."
     },
     "death_roulette": {
       "game_embed_title": "죽음의 룰렛",
@@ -1384,6 +1386,128 @@
       "lobby_menu": "로비 게임 정보 보기",
       "mini_menu": "미니게임 정보 보기",
       "none": "이 서버에서 켜진 게임이 없습니다."
+    },
+    "perks": {
+      "shop_button": "상점",
+      "title": "퍼크 상점 · [game]",
+      "balance": "내 게임 포인트: [points] 🪙",
+      "games_menu": "게임을 선택하세요",
+      "none": "이 서버에서 켜진 퍼크가 없습니다.",
+      "none_for_game": "이 게임에 켜진 퍼크가 없습니다.",
+      "footer": "게임마다 퍼크를 하나씩 보유할 수 있습니다. 해당 게임 로비의 🛒 상점 버튼으로 켜세요. 발동될 때만 소모됩니다.",
+      "footer_lobby": "게임마다 퍼크를 하나씩 보유할 수 있습니다. 게임이 시작되기 전에 여기서 켜세요. 발동될 때만 소모됩니다.",
+      "buy_button": "구매",
+      "activate_button": "활성화",
+      "active_button": "활성",
+      "owned_button": "보유 중",
+      "off_button": "꺼짐",
+      "bought": "[perk]을(를) [price] 🪙에 구매했습니다. 이 게임에서 사용하려면 활성화를 누르세요.",
+      "bought_command": "[perk]을(를) [price] 🪙에 구매했습니다. 게임 로비의 🛒 상점 버튼으로 켜세요.",
+      "already_holding": "이 게임의 퍼크를 이미 보유하고 있습니다. 사용한 후에 다른 퍼크를 살 수 있습니다.",
+      "not_enough_points": "[perk]은(는) [price] 🪙이고, 보유 포인트는 [points] 🪙입니다.",
+      "perk_off": "이 퍼크는 이 서버에서 꺼져 있습니다.",
+      "busy": "이전 구매가 아직 처리 중입니다. 잠시 후 다시 시도하세요.",
+      "activated": "이 게임에서 [perk]이(가) 켜졌습니다. 발동될 때만 소모됩니다.",
+      "lobby_closed": "이 게임은 이미 시작되어 지금은 퍼크를 켤 수 없습니다.",
+      "active_elsewhere": "퍼크가 아직 끝나지 않은 다른 게임에서 이미 켜져 있습니다.",
+      "not_holding": "이 게임의 퍼크를 보유하고 있지 않습니다.",
+      "not_your_shop": "다른 사람의 상점입니다. /game perks로 내 상점을 여세요.",
+      "next_round": "잠시 후 다음 라운드가 시작됩니다...",
+      "fifty_button": "50/50",
+      "no_fifty": "이 게임의 50/50이 없습니다. 게임이 시작되기 전에 🛒 상점에서 구매하세요.",
+      "fifty_used": "✂️ 50/50! 정답은 이 중 하나입니다: [answers]",
+      "hint_guess": "💡 힌트 덕분에 범위가 좁혀졌습니다: 단어는 이 3개 중 하나입니다.",
+      "triggered": {
+        "second_chance_kick": "❤️ [user]님의 두 번째 기회가 추방을 막았습니다! 게임에 계속 남습니다.",
+        "second_chance_wheel": "❤️ [user]님의 두 번째 기회가 룰렛에서 구해 주었습니다! 게임에 계속 남습니다.",
+        "second_chance_seat": "❤️ [user]님의 두 번째 기회로 게임에 계속 남습니다!",
+        "second_chance_replay": "❤️ [user]님의 두 번째 기회! 경기를 다시 합니다.",
+        "reflect": "🔄 [user]님이 반사를 사용했습니다! 대신 [kicker]님이 추방됩니다.",
+        "first_move": "🎯 [user]님이 선공을 사용해 ❌로 먼저 둡니다!",
+        "extra_time_moves": "⏳ [user]님의 추가 시간: 모든 수에 시간이 50% 더 주어집니다.",
+        "second_chance_life": "❤️ [user]님의 두 번째 기회로 목숨이 하나 늘었습니다! 게임에 계속 남습니다.",
+        "second_chance_answer": "❤️ [user]님의 두 번째 기회가 오답을 막아 주었습니다!",
+        "second_chance_slip": "❤️ [user]님이 [spot]번 장소에서 발견됐지만, 두 번째 기회로 새 장소로 빠져나갔습니다!",
+        "extra_time_turns": "⏳ [user]님의 추가 시간: 자기 차례마다 시간이 50% 더 주어집니다.",
+        "extra_time_team": "⏳ [user]님의 추가 시간으로 [team]은 매 차례 시간이 50% 더 주어집니다.",
+        "double_points_answer": "✖️ [user]님의 점수 두 배로 이번 답의 점수가 두 배가 되었습니다!",
+        "double_points_round": "✖️ [user]님의 점수 두 배로 이번 승리가 [emoji] [team]에 두 번 집계됩니다!",
+        "double_points_event": "✖️ [user]님의 점수 두 배로 이번 라운드 승리가 두 번 집계됩니다!",
+        "double_search": "👀 [user]님이 두 번 찾기를 사용해 한 곳을 더 찾습니다!",
+        "double_vote": "🗳️ [user]님의 두 배 투표로 표가 두 번 집계되었습니다!",
+        "vest": "🦺 [user]님의 방탄조끼가 밤의 공격을 막았습니다! 살아남습니다.",
+        "alibi": "🎭 [user]님의 알리바이로 투표 추방을 피했습니다!",
+        "lucky_charm": "🍀 [user]님에게 행운의 부적이 있습니다: 게임 내내 룰렛에서 차지하는 칸이 절반 크기입니다."
+      },
+      "names": {
+        "second_chance": "두 번째 기회",
+        "fifty_fifty": "50/50",
+        "double_points": "점수 두 배",
+        "extra_time": "추가 시간",
+        "hint": "힌트",
+        "double_search": "두 번 찾기",
+        "double_vote": "두 배 투표",
+        "reflect": "반사",
+        "vest": "방탄조끼",
+        "first_move": "선공",
+        "lucky_charm": "행운의 부적",
+        "alibi": "알리바이"
+      },
+      "descriptions": {
+        "roulette": {
+          "second_chance": "추방되어도 한 번은 게임에 남습니다.",
+          "reflect": "누군가 나를 추방하면 대신 그 사람이 탈락합니다."
+        },
+        "death_roulette": {
+          "second_chance": "룰렛이 나를 골라도 한 번은 살아남습니다.",
+          "lucky_charm": "게임 내내 룰렛에서 내 칸이 절반 크기입니다."
+        },
+        "chairs": {
+          "second_chance": "의자를 놓쳐도 한 번은 게임에 남습니다."
+        },
+        "hide_seek": {
+          "second_chance": "들켜도 한 번은 새 장소로 빠져나갑니다.",
+          "double_search": "술래일 때 한 차례에 두 곳을 찾습니다."
+        },
+        "mafia": {
+          "double_vote": "한 번의 투표에서 내 표가 두 번 집계됩니다.",
+          "vest": "밤의 공격을 한 번 버팁니다.",
+          "alibi": "한 번의 투표에서 추방되지 않습니다."
+        },
+        "spy": {
+          "hint": "스파이로 들키면 단어를 맞힐 때 선택지가 10개 대신 3개입니다.",
+          "double_vote": "한 번의 투표에서 내 표가 두 번 집계됩니다."
+        },
+        "quiz_show": {
+          "fifty_fifty": "한 문제에서 오답 두 개가 나에게만 숨겨집니다.",
+          "double_points": "정답 한 번의 점수가 두 배가 됩니다."
+        },
+        "quiz_knockout": {
+          "second_chance": "한 번 틀려도 탈락하지 않습니다.",
+          "fifty_fifty": "한 문제에서 오답 두 개가 나에게만 숨겨집니다."
+        },
+        "teams": {
+          "double_points": "내가 이긴 라운드 하나가 팀에 두 번 집계됩니다."
+        },
+        "replica": {
+          "second_chance": "목숨이 하나 더 생깁니다.",
+          "extra_time": "내 차례에 시간이 50% 더 주어집니다."
+        },
+        "rock_paper_scissors": {
+          "second_chance": "경기에서 지면 한 번 다시 겨룹니다."
+        },
+        "xo_tournament": {
+          "second_chance": "경기에서 지면 한 번 다시 겨룹니다.",
+          "extra_time": "내 수에 시간이 50% 더 주어집니다.",
+          "first_move": "다음 경기에서 X로 먼저 둡니다."
+        },
+        "codenames": {
+          "extra_time": "팀의 스파이마스터일 때 힌트 시간이 50% 더 주어집니다."
+        },
+        "start_event": {
+          "double_points": "내가 이긴 라운드 하나가 이벤트 점수에 두 번 집계됩니다."
+        }
+      }
     }
   },
   "backup": {
@@ -1848,7 +1972,9 @@
       "time_too_long": "시간은 최대 [days]일까지 설정할 수 있습니다",
       "invalid_date": "“[value]”은(는) 올바른 날짜가 아닙니다. [example]처럼 입력해 주세요",
       "variable_not_top": "순위는 멤버별 숫자 또는 메시지별 숫자 변수에만 있습니다",
-      "variable_top_empty": "이 순위에는 아직 데이터가 없습니다"
+      "variable_top_empty": "이 순위에는 아직 데이터가 없습니다",
+      "not_a_number": "[token]의 값 \"[value]\"은(는) 숫자가 아닙니다",
+      "divide_by_zero": "0으로 나눌 수 없습니다"
     }
   }
 }

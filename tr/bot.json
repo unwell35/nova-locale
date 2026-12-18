@@ -993,7 +993,9 @@
       "withdrawal_button_label": "Çekil",
       "inactive_user": "[user], hareketsizlik nedeniyle oyundan atıldı. Sonraki tur birkaç saniye içinde başlayacak...",
       "withdrawn_player": "[user] oyundan çekildi. Sonraki tur birkaç saniye içinde başlayacak...",
-      "player_kicked": "[user] oyundan atıldı. Sonraki tur birkaç saniye içinde başlayacak..."
+      "player_kicked": "[user] oyundan atıldı. Sonraki tur birkaç saniye içinde başlayacak...",
+      "player_number": "Oyuncu [number]",
+      "player_kicked_hidden": "Oyuncu [number], [user] idi ve oyundan atıldı. Sonraki tur birkaç saniye içinde başlayacak..."
     },
     "death_roulette": {
       "game_embed_title": "Ölüm Ruleti",
@@ -1384,6 +1386,128 @@
       "lobby_menu": "Bir lobi oyununun ayrıntılarını gör",
       "mini_menu": "Bir mini oyunun ayrıntılarını gör",
       "none": "Bu sunucuda açık oyun yok."
+    },
+    "perks": {
+      "shop_button": "Market",
+      "title": "Avantaj marketi · [game]",
+      "balance": "Oyun puanların: [points] 🪙",
+      "games_menu": "Bir oyun seç",
+      "none": "Bu sunucuda açık avantaj yok.",
+      "none_for_game": "Bu oyun için açık avantaj yok.",
+      "footer": "Her oyun için bir avantajın olabilir. Onu o oyunun lobisindeki 🛒 Market butonuyla aç. Sadece tetiklenirse harcanır.",
+      "footer_lobby": "Her oyun için bir avantajın olabilir. Oyun başlamadan önce onu buradan aç. Sadece tetiklenirse harcanır.",
+      "buy_button": "Satın al",
+      "activate_button": "Etkinleştir",
+      "active_button": "Etkin",
+      "owned_button": "Sende",
+      "off_button": "Kapalı",
+      "bought": "[perk] avantajını [price] 🪙 karşılığında aldın. Bu oyunda kullanmak için Etkinleştir'e bas.",
+      "bought_command": "[perk] avantajını [price] 🪙 karşılığında aldın. Oyunun lobisindeki 🛒 Market butonuyla aç.",
+      "already_holding": "Bu oyun için zaten bir avantajın var. O kullanılınca yenisini alabilirsin.",
+      "not_enough_points": "[perk] [price] 🪙 tutuyor, sende ise [points] 🪙 var.",
+      "perk_off": "Bu avantaj bu sunucuda kapalı.",
+      "busy": "Son satın alman hâlâ işleniyor. Birazdan tekrar dene.",
+      "activated": "[perk] bu oyun için açık. Sadece tetiklenirse harcanır.",
+      "lobby_closed": "Bu oyun zaten başladı, bu yüzden artık avantaj açılamaz.",
+      "active_elsewhere": "Avantajın, henüz bitmemiş başka bir oyunda zaten açık.",
+      "not_holding": "Bu oyun için bir avantajın yok.",
+      "not_your_shop": "Bu market başka birine ait. Kendi marketini açmak için /game perks kullan.",
+      "next_round": "Sonraki tur birkaç saniye içinde başlayacak...",
+      "fifty_button": "50/50",
+      "no_fifty": "Bu oyun için 50/50 avantajın yok. Oyun başlamadan önce 🛒 Market'ten satın al.",
+      "fifty_used": "✂️ 50/50! Cevap bunlardan biri: [answers]",
+      "hint_guess": "💡 İpucu seçenekleri daralttı: kelime bu 3 seçenekten biri.",
+      "triggered": {
+        "second_chance_kick": "❤️ İkinci Şans! [user] atılmadı ve oyunda kalıyor.",
+        "second_chance_wheel": "❤️ İkinci Şans! [user] çarktan kurtuldu ve oyunda kalıyor.",
+        "second_chance_seat": "❤️ İkinci Şans! [user] oyunda kalıyor.",
+        "second_chance_replay": "❤️ İkinci Şans devrede ([user])! Maç yeniden oynanacak.",
+        "reflect": "🔄 [user] Yansıtma kullandı! Onun yerine [kicker] oyundan atıldı.",
+        "first_move": "🎯 [user] İlk Hamle kullandı ve ❌ ile ilk oynuyor!",
+        "extra_time_moves": "⏳ [user] için Ek Süre: her hamlede %50 daha fazla süre.",
+        "second_chance_life": "❤️ İkinci Şans! [user] ekstra bir can kazandı ve oyunda kalıyor.",
+        "second_chance_answer": "❤️ İkinci Şans! [user] yanlış bir cevaptan kurtuldu.",
+        "second_chance_slip": "❤️ [user] [spot] numaralı yerde bulundu, ama İkinci Şans sayesinde yeni bir yere kaçtı!",
+        "extra_time_turns": "⏳ [user] için Ek Süre: her sırasında %50 daha fazla süre.",
+        "extra_time_team": "⏳ [user] sayesinde Ek Süre: [team] her sırada %50 daha fazla süre alıyor.",
+        "double_points_answer": "✖️ Çift Puan! [user] bu cevaptan iki kat puan aldı.",
+        "double_points_round": "✖️ Çift Puan! Bu galibiyet [emoji] [team] için iki kat sayıldı ([user])!",
+        "double_points_event": "✖️ Çift Puan! Bu tur galibiyeti iki kat sayıldı ([user])!",
+        "double_search": "👀 [user] Çift Arama kullandı ve bir yere daha bakıyor!",
+        "double_vote": "🗳️ Çift Oy! Oy iki kez sayıldı ([user]).",
+        "vest": "🦺 Yelek! [user] gece saldırısından sağ kurtuldu.",
+        "alibi": "🎭 Mazeret! [user] oylamayla atılamadı.",
+        "lucky_charm": "🍀 [user] için Uğur Tılsımı: çarktaki dilimi tüm oyun boyunca yarı boyutta."
+      },
+      "names": {
+        "second_chance": "İkinci Şans",
+        "fifty_fifty": "50/50",
+        "double_points": "Çift Puan",
+        "extra_time": "Ek Süre",
+        "hint": "İpucu",
+        "double_search": "Çift Arama",
+        "double_vote": "Çift Oy",
+        "reflect": "Yansıtma",
+        "vest": "Yelek",
+        "first_move": "İlk Hamle",
+        "lucky_charm": "Uğur Tılsımı",
+        "alibi": "Mazeret"
+      },
+      "descriptions": {
+        "roulette": {
+          "second_chance": "Atılırsan bir kez oyunda kalırsın.",
+          "reflect": "Biri seni atarsa, senin yerine o kişi elenir."
+        },
+        "death_roulette": {
+          "second_chance": "Çark seni seçerse bir kez hayatta kalırsın.",
+          "lucky_charm": "Çarktaki dilimin tüm oyun boyunca yarı boyutta olur."
+        },
+        "chairs": {
+          "second_chance": "Sandalye kapamazsan bir kez oyunda kalırsın."
+        },
+        "hide_seek": {
+          "second_chance": "Bulunursan bir kez yeni bir yere kaçarsın.",
+          "double_search": "Arayan sen olduğunda tek sırada iki yere bak."
+        },
+        "mafia": {
+          "double_vote": "Bir oylamada oyun iki kez sayılır.",
+          "vest": "Bir gece saldırısından sağ kurtulursun.",
+          "alibi": "Bir oylamada oylanarak atılamazsın."
+        },
+        "spy": {
+          "hint": "Casus olarak yakalanırsan, kelime tahmininde 10 yerine 3 seçeneğin olur.",
+          "double_vote": "Bir oylamada oyun iki kez sayılır."
+        },
+        "quiz_show": {
+          "fifty_fifty": "Bir soruda, iki yanlış cevap senin için gizlenir.",
+          "double_points": "Bir doğru cevap sana iki kat puan getirir."
+        },
+        "quiz_knockout": {
+          "second_chance": "Bir yanlış cevap seni elemez.",
+          "fifty_fifty": "Bir soruda, iki yanlış cevap senin için gizlenir."
+        },
+        "teams": {
+          "double_points": "Kazandığın bir tur takımın için iki kat sayılır."
+        },
+        "replica": {
+          "second_chance": "Ekstra bir can kazanırsın.",
+          "extra_time": "Sıralarında %50 daha fazla süren olur."
+        },
+        "rock_paper_scissors": {
+          "second_chance": "Bir maçı kaybedersen, onu bir kez yeniden oynarsın."
+        },
+        "xo_tournament": {
+          "second_chance": "Bir maçı kaybedersen, onu bir kez yeniden oynarsın.",
+          "extra_time": "Hamlelerin için %50 daha fazla süren olur.",
+          "first_move": "Sonraki maçında X ile oynar ve ilk hamleyi yaparsın."
+        },
+        "codenames": {
+          "extra_time": "Takımının casus şefi olduğunda, ipucun için %50 daha fazla süren olur."
+        },
+        "start_event": {
+          "double_points": "Kazandığın bir tur, etkinlik puanında iki kat sayılır."
+        }
+      }
     }
   },
   "backup": {
@@ -1847,7 +1971,9 @@
       "time_too_long": "Süre en fazla [days] gün olabilir",
       "invalid_date": "“[value]” geçerli bir tarih değil, [example] gibi bir şey kullan",
       "variable_not_top": "Yalnızca Üye başına sayı veya Mesaj başına sayı değişkenlerinin sıralaması olur",
-      "variable_top_empty": "Bu sıralama için henüz veri yok"
+      "variable_top_empty": "Bu sıralama için henüz veri yok",
+      "not_a_number": "[token] değeri \"[value]\", bir sayı değil",
+      "divide_by_zero": "0'a bölünemez"
     }
   }
 }
