@@ -803,6 +803,8 @@
       "fast_click_description": "Quem clicar mais rápido no botão verde vence!",
       "sort_numbers_description": "Reorganize um conjunto de números aleatórios em ordem crescente",
       "join_game_button": "Entrar no Jogo",
+      "joined_game": "Você entrou no jogo!",
+      "joined_team": "Você entrou no [team]!",
       "already_in_game": "Você já está nesse jogo.",
       "select_minigame": "Selecione um mini-game",
       "no_minigames_selected": "Nenhum mini-game selecionado",

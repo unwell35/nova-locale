@@ -801,6 +801,8 @@
       "fast_click_description": "Fast one clicks green button wins!",
       "sort_numbers_description": "Rearrange a set of random numbers into ascending order",
       "join_game_button": "Join Game",
+      "joined_game": "You've joined the game!",
+      "joined_team": "You've joined [team]!",
       "already_in_game": "You're already in this game.",
       "select_minigame": "Please select a mini-game",
       "no_minigames_selected": "No mini-games selected",

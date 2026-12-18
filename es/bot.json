@@ -783,6 +783,8 @@
       "fast_click_description": "¡Gana quien haga clic primero en el botón verde!",
       "sort_numbers_description": "Ordena una serie de números aleatorios de menor a mayor",
       "join_game_button": "Unirse a la partida",
+      "joined_game": "¡Te uniste a la partida!",
+      "joined_team": "¡Te uniste a un equipo: [team]!",
       "already_in_game": "Ya estás en esta partida.",
       "select_minigame": "Selecciona un minijuego",
       "no_minigames_selected": "No hay minijuegos seleccionados",

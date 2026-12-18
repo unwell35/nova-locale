@@ -781,6 +781,8 @@
       "fast_click_description": "Le premier à cliquer sur le bouton vert gagne !",
       "sort_numbers_description": "Remettez une série de nombres aléatoires dans l'ordre croissant",
       "join_game_button": "Rejoindre la partie",
+      "joined_game": "Vous avez rejoint la partie !",
+      "joined_team": "Équipe rejointe : [team] !",
       "already_in_game": "Vous êtes déjà dans ce jeu.",
       "select_minigame": "Veuillez sélectionner un mini-jeu",
       "no_minigames_selected": "Aucun mini-jeu sélectionné",

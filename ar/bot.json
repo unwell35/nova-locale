@@ -803,6 +803,8 @@
       "fast_click_description": "أول من يضغط على الزر الأخضر يفوز!",
       "sort_numbers_description": "أعد ترتيب مجموعة من الأرقام العشوائية من الأصغر إلى الأكبر",
       "join_game_button": "انضم إلى اللعبة",
+      "joined_game": "لقد انضممت إلى اللعبة!",
+      "joined_team": "لقد انضممت إلى [team]!",
       "already_in_game": "أنت بالفعل في هذه اللعبة.",
       "select_minigame": "يرجى اختيار لعبة مصغرة",
       "no_minigames_selected": "لم يتم اختيار أي ألعاب مصغرة",

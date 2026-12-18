@@ -803,6 +803,8 @@
       "fast_click_description": "Wer zuerst den grünen Button klickt, gewinnt!",
       "sort_numbers_description": "Ordne eine Reihe zufälliger Zahlen in aufsteigender Reihenfolge",
       "join_game_button": "Spiel beitreten",
+      "joined_game": "Du bist dem Spiel beigetreten!",
+      "joined_team": "Du bist [team] beigetreten!",
       "already_in_game": "Du bist bereits in diesem Spiel.",
       "select_minigame": "Bitte wähle ein Minispiel aus",
       "no_minigames_selected": "Keine Minispiele ausgewählt",

@@ -803,6 +803,8 @@
       "fast_click_description": "녹색 버튼을 가장 빨리 누르는 사람이 승리합니다!",
       "sort_numbers_description": "무작위 숫자를 오름차순으로 정렬하세요",
       "join_game_button": "게임 참여",
+      "joined_game": "게임에 참여했습니다!",
+      "joined_team": "[team]에 참여했습니다!",
       "already_in_game": "이미 게임에 참여 중입니다.",
       "select_minigame": "미니게임을 선택해 주세요",
       "no_minigames_selected": "선택된 미니게임이 없습니다",

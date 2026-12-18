@@ -803,6 +803,8 @@
       "fast_click_description": "Yeşil butona en hızlı tıklayan kazanır!",
       "sort_numbers_description": "Rastgele sayı grubunu küçükten büyüğe sırala",
       "join_game_button": "Oyuna Katıl",
+      "joined_game": "Oyuna katıldın!",
+      "joined_team": "Katıldığın takım: [team]!",
       "already_in_game": "Zaten bu oyundasın.",
       "select_minigame": "Lütfen bir mini oyun seç",
       "no_minigames_selected": "Mini oyun seçilmedi",

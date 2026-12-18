@@ -800,6 +800,8 @@
       "fast_click_description": "Clicca velocemente sul pulsante verde per vincere!",
       "sort_numbers_description": "Riordina una serie di numeri casuali in ordine crescente",
       "join_game_button": "Partecipa al gioco",
+      "joined_game": "Sei entrato nella partita!",
+      "joined_team": "Ora sei in questa squadra: [team]!",
       "already_in_game": "Sei già in questo gioco.",
       "select_minigame": "Seleziona un mini-gioco",
       "no_minigames_selected": "Nessun mini-gioco selezionato",

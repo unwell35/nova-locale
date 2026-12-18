@@ -783,6 +783,8 @@
       "fast_click_description": "Побеждает тот, кто первым нажмёт зелёную кнопку!",
       "sort_numbers_description": "Расставь случайные числа по возрастанию",
       "join_game_button": "Присоединиться",
+      "joined_game": "Ты присоединился к игре!",
+      "joined_team": "Ты вступил в команду [team]!",
       "already_in_game": "Ты уже в игре.",
       "select_minigame": "Выбери мини-игру",
       "no_minigames_selected": "Мини-игры не выбраны",
