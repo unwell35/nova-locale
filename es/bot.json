@@ -1330,6 +1330,8 @@
       "spymaster_button": "Ser jefe de espías",
       "spymaster_join_first": "Primero únete a un equipo y luego podrás ser su jefe de espías.",
       "spymaster_taken": "[team] ya tiene jefe de espías: [user].",
+      "spymaster_on": "🕵️ ¡Ahora eres jefe de espías: [team]!",
+      "spymaster_off": "Ya no eres jefe de espías: [team].",
       "more_players": "+[count] más",
       "team_too_small": "Cada equipo necesita al menos [count] jugadores, así que la partida no puede empezar.",
       "started": "🎮 ¡Empieza **Nombres en clave**! [first] va primero con **[first_count]** palabras; [second] tiene **[second_count]**.",
@@ -1380,6 +1382,53 @@
       "reason_trap": "[team] eligió la trampa.",
       "team_wins": "¡[team] gana!",
       "winner": "🏆 [emoji] ¡**[team]** gana **Nombres en clave**!"
+    },
+    "lobby": {
+      "settings_group": "Ajustes del juego",
+      "settings_title": "Ajustes de [game]",
+      "replays": "Repeticiones por empate",
+      "all_selected": "Todo ([count])",
+      "pick_at_least_one": "Elige al menos una opción"
+    },
+    "who_am_i": {
+      "game_name": "Quién soy",
+      "game_description": "**1.** Únete a la partida con el botón de abajo.\n**2.** Todos reciben una palabra secreta que solo los demás jugadores pueden ver. De tu palabra solo conoces la categoría.\n**3.** En tu turno, haz una pregunta de sí o no en el chat o adivina tu palabra. Los demás responden Sí, No o A veces.\n**4.** Gana el primero que adivine su propia palabra.",
+      "step_1": "Todos reciben una palabra que solo ven los demás",
+      "step_2": "En tu turno, pregunta sí/no o adivina tu palabra",
+      "step_3": "Los demás responden Sí, No o A veces",
+      "step_4": "Gana el primero que adivine su palabra",
+      "game_started": "🎮 | **¡La partida empezó!** [rounds] rondas. Pulsa **Mi tarjeta** para ver tu categoría y las palabras de los demás.",
+      "turn_order": "📋 | [users]",
+      "round_start": "🔁 | **Ronda [round]/[rounds]**",
+      "turn": "🎤 | [user], te toca: haz una pregunta de sí o no en el chat o pulsa **Adivinar**. [timer]",
+      "my_card_button": "Mi tarjeta",
+      "guess_button": "Adivinar",
+      "your_category": "🔑 | Tu palabra es de la categoría **[category]**.",
+      "hint_line": "💡 | Tu palabra empieza por **[letter]** y tiene **[count]** letras.",
+      "hint_line_words": "💡 | Tu palabra empieza por **[letter]** y tiene **[count]** letras en **[words]** palabras.",
+      "others_title": "👥 | **Las palabras de los demás:**",
+      "answer_prompt": "🗳️ | Responde la pregunta de [user]. [timer]",
+      "answer_yes": "Sí",
+      "answer_no": "No",
+      "answer_sometimes": "A veces",
+      "answer_saved": "Tu respuesta: **[answer]**. Puedes cambiarla hasta que se acabe el tiempo.",
+      "own_question": "No puedes responder tu propia pregunta.",
+      "answer_closed": "Las respuestas a esta pregunta están cerradas.",
+      "not_your_turn": "No es tu turno de adivinar.",
+      "guess_title": "Adivina tu palabra",
+      "guess_label": "Tu palabra",
+      "guess_closed": "Tu turno terminó.",
+      "no_answers": "Sin respuestas",
+      "round_label": "Ronda",
+      "history_label": "Preguntas anteriores",
+      "guess_wrong": "❌ | [user] falló.",
+      "guess_right": "✅ | ¡[user] adivinó su palabra: **[word]**!",
+      "turn_missed": "⏰ | [user] perdió su turno.",
+      "removed_inactive": "💤 | [user] perdió 2 turnos seguidos y queda fuera de la partida.",
+      "words_title": "🔑 | **Las palabras eran:**",
+      "winner": "👑 | ¡[user] gana **Quién soy**!",
+      "no_one_guessed": "🏁 | **Nadie adivinó su palabra.**",
+      "not_enough_players": "🚫 | **No quedan suficientes jugadores, así que la partida terminó sin ganador.**"
     },
     "games_list": {
       "title": "Juegos",
@@ -1516,6 +1565,10 @@
         },
         "codenames": {
           "extra_time": "Cuando eres el jefe de espías de tu equipo, tienes 50 % más de tiempo para dar tu pista."
+        },
+        "who_am_i": {
+          "hint": "Mi tarjeta muestra la primera letra de tu palabra y cuántas letras tiene.",
+          "extra_time": "Tienes 50 % más de tiempo en tus turnos."
         },
         "start_event": {
           "double_points": "Una ronda que ganes cuenta doble en la puntuación del evento."

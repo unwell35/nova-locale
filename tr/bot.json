@@ -1351,6 +1351,8 @@
       "spymaster_button": "Casus şefi ol",
       "spymaster_join_first": "Önce bir takıma katıl, sonra o takımın casus şefi olabilirsin.",
       "spymaster_taken": "[team] için casus şefi zaten belli: [user].",
+      "spymaster_on": "🕵️ Artık casus şefisin: [team]!",
+      "spymaster_off": "Artık casus şefi değilsin: [team].",
       "more_players": "+[count] kişi daha",
       "team_too_small": "Her takımda en az [count] oyuncu olmalı, bu yüzden oyun başlayamıyor.",
       "started": "🎮 **Kod Adları** başlıyor! İlk başlayan: [first] (**[first_count]** kelime) · [second]: **[second_count]** kelime.",
@@ -1401,6 +1403,53 @@
       "reason_trap": "[team] tuzağı seçti.",
       "team_wins": "[team] kazandı!",
       "winner": "🏆 [emoji] **[team]** **Kod Adları** oyununu kazandı!"
+    },
+    "lobby": {
+      "settings_group": "Oyun ayarları",
+      "settings_title": "[game] ayarları",
+      "replays": "Beraberlikte tekrar",
+      "all_selected": "Tümü ([count])",
+      "pick_at_least_one": "En az birini seç"
+    },
+    "who_am_i": {
+      "game_name": "Ben Kimim",
+      "game_description": "**1.** Aşağıdaki butona tıklayarak oyuna katıl.\n**2.** Herkes, sadece diğer oyuncuların görebildiği gizli bir kelime alır. Kendi kelimenin sadece kategorisini bilirsin.\n**3.** Sıran gelince sohbete evet/hayır sorusu yaz ya da kelimeni tahmin et. Diğerleri Evet, Hayır veya Bazen diye cevaplar.\n**4.** Kendi kelimesini ilk bilen oyuncu kazanır.",
+      "step_1": "Herkes, sadece diğerlerinin gördüğü bir kelime alır",
+      "step_2": "Sıran gelince evet/hayır sor ya da kelimeni tahmin et",
+      "step_3": "Diğerleri Evet, Hayır veya Bazen der",
+      "step_4": "Kendi kelimesini ilk bilen kazanır",
+      "game_started": "🎮 | **Oyun başladı!** [rounds] tur. Kategorini ve diğerlerinin kelimelerini görmek için **Kartım** butonuna bas.",
+      "turn_order": "📋 | [users]",
+      "round_start": "🔁 | **Tur [round]/[rounds]**",
+      "turn": "🎤 | [user], sıra sende: sohbete evet/hayır sorusu yaz ya da **Tahmin et** butonuna bas. [timer]",
+      "my_card_button": "Kartım",
+      "guess_button": "Tahmin et",
+      "your_category": "🔑 | Kelimen **[category]** kategorisinde.",
+      "hint_line": "💡 | Kelimen **[letter]** harfiyle başlıyor ve **[count]** harfli.",
+      "hint_line_words": "💡 | Kelimen **[letter]** harfiyle başlıyor, **[words]** kelimede **[count]** harf var.",
+      "others_title": "👥 | **Diğerlerinin kelimeleri:**",
+      "answer_prompt": "🗳️ | Soruyu cevapla ([user]). [timer]",
+      "answer_yes": "Evet",
+      "answer_no": "Hayır",
+      "answer_sometimes": "Bazen",
+      "answer_saved": "Cevabın: **[answer]**. Süre bitene kadar değiştirebilirsin.",
+      "own_question": "Kendi soruna cevap veremezsin.",
+      "answer_closed": "Bu sorunun cevapları kapandı.",
+      "not_your_turn": "Tahmin sırası sende değil.",
+      "guess_title": "Kelimeni tahmin et",
+      "guess_label": "Kelimen",
+      "guess_closed": "Sıran bitti.",
+      "no_answers": "Cevap yok",
+      "round_label": "Tur",
+      "history_label": "Önceki sorular",
+      "guess_wrong": "❌ | [user] yanlış tahmin etti.",
+      "guess_right": "✅ | [user] kendi kelimesini bildi: **[word]**!",
+      "turn_missed": "⏰ | [user] sırasını kaçırdı.",
+      "removed_inactive": "💤 | [user] üst üste 2 sırasını kaçırdı ve oyundan çıktı.",
+      "words_title": "🔑 | **Kelimeler şunlardı:**",
+      "winner": "👑 | **Ben Kimim** oyununu [user] kazandı!",
+      "no_one_guessed": "🏁 | **Kimse kendi kelimesini bilemedi.**",
+      "not_enough_players": "🚫 | **Yeterli oyuncu kalmadı, bu yüzden oyun kazanansız bitti.**"
     },
     "games_list": {
       "title": "Oyunlar",
@@ -1537,6 +1586,10 @@
         },
         "codenames": {
           "extra_time": "Takımının casus şefi olduğunda, ipucun için %50 daha fazla süren olur."
+        },
+        "who_am_i": {
+          "hint": "Kartım, kelimenin ilk harfini ve kaç harfli olduğunu gösterir.",
+          "extra_time": "Sıralarında %50 daha fazla süren olur."
         },
         "start_event": {
           "double_points": "Kazandığın bir tur, etkinlik puanında iki kat sayılır."

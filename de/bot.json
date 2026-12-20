@@ -1351,6 +1351,8 @@
       "spymaster_button": "Geheimdienstchef werden",
       "spymaster_join_first": "Tritt zuerst einem Team bei, dann kannst du sein Geheimdienstchef werden.",
       "spymaster_taken": "[team] hat schon einen Geheimdienstchef: [user].",
+      "spymaster_on": "🕵️ Du bist jetzt Geheimdienstchef von [team]!",
+      "spymaster_off": "Du bist nicht mehr Geheimdienstchef von [team].",
       "more_players": "+[count] weitere",
       "team_too_small": "Jedes Team braucht mindestens [count] Spieler, deshalb kann das Spiel nicht starten.",
       "started": "🎮 **Decknamen** startet! [first] beginnt mit **[first_count]** Wörtern, [second] hat **[second_count]**.",
@@ -1401,6 +1403,53 @@
       "reason_trap": "[team] hat die Falle erwischt.",
       "team_wins": "[team] gewinnt!",
       "winner": "🏆 [emoji] **[team]** gewinnt **Decknamen**!"
+    },
+    "lobby": {
+      "settings_group": "Spieleinstellungen",
+      "settings_title": "Einstellungen: [game]",
+      "replays": "Wiederholungen bei Unentschieden",
+      "all_selected": "Alle [count]",
+      "pick_at_least_one": "Wähl mindestens eins aus"
+    },
+    "who_am_i": {
+      "game_name": "Wer bin ich",
+      "game_description": "**1.** Klick unten auf den Button, um mitzuspielen.\n**2.** Jeder bekommt ein geheimes Wort, das nur die anderen sehen können. Von deinem eigenen Wort kennst du nur die Kategorie.\n**3.** Wenn du dran bist, stell im Chat eine Ja/Nein-Frage oder rate dein Wort. Die anderen antworten mit Ja, Nein oder Manchmal.\n**4.** Wer zuerst sein eigenes Wort errät, gewinnt.",
+      "step_1": "Jeder bekommt ein geheimes Wort, das nur die anderen sehen",
+      "step_2": "Stell eine Ja/Nein-Frage oder rate dein Wort",
+      "step_3": "Die anderen antworten mit Ja, Nein oder Manchmal",
+      "step_4": "Wer zuerst sein eigenes Wort errät, gewinnt",
+      "game_started": "🎮 | **Das Spiel hat begonnen!** [rounds] Runden. Drück auf **Meine Karte**, um deine Kategorie und die Wörter der anderen zu sehen.",
+      "turn_order": "📋 | [users]",
+      "round_start": "🔁 | **Runde [round]/[rounds]**",
+      "turn": "🎤 | [user], du bist dran: Stell im Chat eine Ja/Nein-Frage oder drück auf **Raten**. [timer]",
+      "my_card_button": "Meine Karte",
+      "guess_button": "Raten",
+      "your_category": "🔑 | Dein Wort gehört zur Kategorie **[category]**.",
+      "hint_line": "💡 | Dein Wort beginnt mit **[letter]** und hat **[count]** Buchstaben.",
+      "hint_line_words": "💡 | Dein Wort beginnt mit **[letter]** und hat **[count]** Buchstaben in **[words]** Wörtern.",
+      "others_title": "👥 | **Die Wörter der anderen:**",
+      "answer_prompt": "🗳️ | Beantworte die Frage von [user]. [timer]",
+      "answer_yes": "Ja",
+      "answer_no": "Nein",
+      "answer_sometimes": "Manchmal",
+      "answer_saved": "Deine Antwort: **[answer]**. Du kannst sie ändern, bis die Zeit abläuft.",
+      "own_question": "Du kannst deine eigene Frage nicht beantworten.",
+      "answer_closed": "Die Antworten auf diese Frage sind geschlossen.",
+      "not_your_turn": "Du bist gerade nicht mit Raten dran.",
+      "guess_title": "Rate dein Wort",
+      "guess_label": "Dein Wort",
+      "guess_closed": "Dein Zug ist vorbei.",
+      "no_answers": "Keine Antworten",
+      "round_label": "Runde",
+      "history_label": "Frühere Fragen",
+      "guess_wrong": "❌ | [user] hat falsch geraten.",
+      "guess_right": "✅ | [user] hat das eigene Wort erraten: **[word]**!",
+      "turn_missed": "⏰ | [user] hat den Zug verpasst.",
+      "removed_inactive": "💤 | [user] hat 2 Züge in Folge verpasst und ist raus.",
+      "words_title": "🔑 | **Die Wörter waren:**",
+      "winner": "👑 | [user] gewinnt **Wer bin ich**!",
+      "no_one_guessed": "🏁 | **Niemand hat sein Wort erraten.**",
+      "not_enough_players": "🚫 | **Es sind nicht mehr genug Spieler übrig, deshalb endet das Spiel ohne Sieger.**"
     },
     "games_list": {
       "title": "Spiele",
@@ -1537,6 +1586,10 @@
         },
         "codenames": {
           "extra_time": "Als Geheimdienstchef deines Teams hast du 50 % mehr Zeit für deinen Hinweis."
+        },
+        "who_am_i": {
+          "hint": "Meine Karte zeigt den ersten Buchstaben deines Worts und wie viele Buchstaben es hat.",
+          "extra_time": "Du hast 50 % mehr Zeit in deinen Zügen."
         },
         "start_event": {
           "double_points": "Eine Runde, die du gewinnst, zählt in der Event-Wertung doppelt."

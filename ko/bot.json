@@ -1351,6 +1351,8 @@
       "spymaster_button": "스파이마스터 되기",
       "spymaster_join_first": "먼저 팀에 참여해야 그 팀의 스파이마스터가 될 수 있습니다.",
       "spymaster_taken": "[team]에는 이미 스파이마스터가 있습니다: [user].",
+      "spymaster_on": "🕵️ 이제 [team]의 스파이마스터입니다!",
+      "spymaster_off": "더 이상 [team]의 스파이마스터가 아닙니다.",
       "more_players": "외 [count]명",
       "team_too_small": "각 팀에 최소 [count]명이 필요해서 게임을 시작할 수 없습니다.",
       "started": "🎮 **코드네임** 시작! [first] 선공, 찾을 단어 **[first_count]**개 · [second] **[second_count]**개.",
@@ -1401,6 +1403,53 @@
       "reason_trap": "[team]이 함정을 골랐습니다.",
       "team_wins": "[team] 승리!",
       "winner": "🏆 [emoji] **[team]**이 **코드네임**에서 승리했습니다!"
+    },
+    "lobby": {
+      "settings_group": "게임 설정",
+      "settings_title": "[game] 설정",
+      "replays": "무승부 재대결",
+      "all_selected": "전체 [count]개",
+      "pick_at_least_one": "하나 이상 선택하세요"
+    },
+    "who_am_i": {
+      "game_name": "나는 누구일까",
+      "game_description": "**1.** 아래 버튼을 눌러 게임에 참여하세요.\n**2.** 모두 비밀 단어를 받으며, 이 단어는 다른 플레이어만 볼 수 있습니다. 내 단어는 카테고리만 알 수 있습니다.\n**3.** 내 차례가 되면 채팅으로 예/아니요 질문을 하거나 내 단어를 맞혀 보세요. 다른 플레이어는 예, 아니요, 가끔으로 답합니다.\n**4.** 자기 단어를 가장 먼저 맞힌 플레이어가 승리합니다.",
+      "step_1": "모두 다른 사람만 볼 수 있는 비밀 단어를 받습니다",
+      "step_2": "내 차례에 예/아니요 질문을 하거나 단어를 맞히세요",
+      "step_3": "다른 플레이어는 예, 아니요, 가끔으로 답합니다",
+      "step_4": "자기 단어를 가장 먼저 맞히면 승리",
+      "game_started": "🎮 | **게임이 시작되었습니다!** [rounds]라운드. **내 카드**를 눌러 내 카테고리와 다른 사람들의 단어를 확인하세요.",
+      "turn_order": "📋 | [users]",
+      "round_start": "🔁 | **[round]/[rounds]라운드**",
+      "turn": "🎤 | [user]님 차례입니다: 채팅으로 예/아니요 질문을 하거나 **맞히기**를 누르세요. [timer]",
+      "my_card_button": "내 카드",
+      "guess_button": "맞히기",
+      "your_category": "🔑 | 내 단어의 카테고리는 **[category]**입니다.",
+      "hint_line": "💡 | 내 단어는 **[letter]**(으)로 시작하고 **[count]**글자입니다.",
+      "hint_line_words": "💡 | 내 단어는 **[letter]**(으)로 시작하고, **[words]**단어에 **[count]**글자입니다.",
+      "others_title": "👥 | **다른 사람들의 단어:**",
+      "answer_prompt": "🗳️ | [user]님의 질문에 답하세요. [timer]",
+      "answer_yes": "예",
+      "answer_no": "아니요",
+      "answer_sometimes": "가끔",
+      "answer_saved": "내 답: **[answer]**. 시간이 끝나기 전까지 바꿀 수 있습니다.",
+      "own_question": "자신의 질문에는 답할 수 없습니다.",
+      "answer_closed": "이 질문에 대한 답변이 마감되었습니다.",
+      "not_your_turn": "지금은 맞힐 차례가 아닙니다.",
+      "guess_title": "내 단어 맞히기",
+      "guess_label": "내 단어",
+      "guess_closed": "내 차례가 끝났습니다.",
+      "no_answers": "답변 없음",
+      "round_label": "라운드",
+      "history_label": "이전 질문",
+      "guess_wrong": "❌ | [user]님이 틀렸습니다.",
+      "guess_right": "✅ | [user]님이 자기 단어를 맞혔습니다: **[word]**!",
+      "turn_missed": "⏰ | [user]님이 차례를 놓쳤습니다.",
+      "removed_inactive": "💤 | [user]님이 2번 연속 차례를 놓쳐 게임에서 탈락했습니다.",
+      "words_title": "🔑 | **단어 공개:**",
+      "winner": "👑 | [user]님이 **나는 누구일까**에서 승리했습니다!",
+      "no_one_guessed": "🏁 | **아무도 자기 단어를 맞히지 못했습니다.**",
+      "not_enough_players": "🚫 | **남은 플레이어가 부족해 승자 없이 게임이 끝났습니다.**"
     },
     "games_list": {
       "title": "게임",
@@ -1537,6 +1586,10 @@
         },
         "codenames": {
           "extra_time": "팀의 스파이마스터일 때 힌트 시간이 50% 더 주어집니다."
+        },
+        "who_am_i": {
+          "hint": "내 카드에 내 단어의 첫 글자와 글자 수가 표시됩니다.",
+          "extra_time": "내 차례에 시간이 50% 더 주어집니다."
         },
         "start_event": {
           "double_points": "내가 이긴 라운드 하나가 이벤트 점수에 두 번 집계됩니다."

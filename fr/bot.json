@@ -1330,6 +1330,8 @@
       "spymaster_button": "Devenir maître-espion",
       "spymaster_join_first": "Rejoignez d'abord une équipe, vous pourrez ensuite en devenir le maître-espion.",
       "spymaster_taken": "[team] a déjà un maître-espion : [user].",
+      "spymaster_on": "🕵️ Vous êtes maintenant maître-espion : [team] !",
+      "spymaster_off": "Vous n'êtes plus maître-espion : [team].",
       "more_players": "+[count] autres",
       "team_too_small": "Chaque équipe doit avoir au moins [count] joueurs, la partie ne peut donc pas commencer.",
       "started": "🎮 **Noms de code** commence ! [first] joue en premier avec **[first_count]** mots ; [second] en a **[second_count]**.",
@@ -1380,6 +1382,53 @@
       "reason_trap": "[team] est tombée sur le piège.",
       "team_wins": "[team] gagne !",
       "winner": "🏆 [emoji] **[team]** remporte **Noms de code** !"
+    },
+    "lobby": {
+      "settings_group": "Paramètres du jeu",
+      "settings_title": "Paramètres : [game]",
+      "replays": "Rejeux après un nul",
+      "all_selected": "Les [count]",
+      "pick_at_least_one": "Sélectionnez au moins une option"
+    },
+    "who_am_i": {
+      "game_name": "Qui suis-je",
+      "game_description": "**1.** Rejoignez la partie en cliquant sur le bouton ci-dessous.\n**2.** Chacun reçoit un mot secret que seuls les autres joueurs peuvent voir. Vous ne connaissez que la catégorie de votre propre mot.\n**3.** À votre tour, posez une question fermée dans le chat ou devinez votre mot. Les autres répondent Oui, Non ou Parfois.\n**4.** Le premier joueur qui devine son propre mot gagne.",
+      "step_1": "Chacun a un mot secret que seuls les autres voient",
+      "step_2": "À votre tour, posez une question ou devinez votre mot",
+      "step_3": "Les autres répondent Oui, Non ou Parfois",
+      "step_4": "Le premier à deviner son propre mot gagne",
+      "game_started": "🎮 | **La partie a commencé !** [rounds] manches. Appuyez sur **Ma carte** pour voir votre catégorie et les mots des autres.",
+      "turn_order": "📋 | [users]",
+      "round_start": "🔁 | **Manche [round]/[rounds]**",
+      "turn": "🎤 | [user], à vous : posez une question fermée dans le chat ou appuyez sur **Deviner**. [timer]",
+      "my_card_button": "Ma carte",
+      "guess_button": "Deviner",
+      "your_category": "🔑 | Votre mot est dans la catégorie **[category]**.",
+      "hint_line": "💡 | Votre mot commence par **[letter]** et compte **[count]** lettres.",
+      "hint_line_words": "💡 | Votre mot commence par **[letter]** et compte **[count]** lettres en **[words]** mots.",
+      "others_title": "👥 | **Les mots des autres :**",
+      "answer_prompt": "🗳️ | Répondez à la question de [user]. [timer]",
+      "answer_yes": "Oui",
+      "answer_no": "Non",
+      "answer_sometimes": "Parfois",
+      "answer_saved": "Votre réponse : **[answer]**. Vous pouvez la modifier jusqu'à la fin du temps.",
+      "own_question": "Vous ne pouvez pas répondre à votre propre question.",
+      "answer_closed": "Les réponses à cette question sont fermées.",
+      "not_your_turn": "Ce n'est pas votre tour de deviner.",
+      "guess_title": "Devinez votre mot",
+      "guess_label": "Votre mot",
+      "guess_closed": "Votre tour est terminé.",
+      "no_answers": "Aucune réponse",
+      "round_label": "Manche",
+      "history_label": "Questions précédentes",
+      "guess_wrong": "❌ | [user] s'est trompé.",
+      "guess_right": "✅ | [user] a deviné son mot : **[word]** !",
+      "turn_missed": "⏰ | [user] a manqué son tour.",
+      "removed_inactive": "💤 | [user] a manqué 2 tours d'affilée et est éliminé de la partie.",
+      "words_title": "🔑 | **Les mots étaient :**",
+      "winner": "👑 | [user] remporte **Qui suis-je** !",
+      "no_one_guessed": "🏁 | **Personne n'a deviné son mot.**",
+      "not_enough_players": "🚫 | **Il ne reste pas assez de joueurs, la partie se termine donc sans gagnant.**"
     },
     "games_list": {
       "title": "Jeux",
@@ -1516,6 +1565,10 @@
         },
         "codenames": {
           "extra_time": "Quand vous êtes le maître-espion de votre équipe, vous avez 50 % de temps en plus pour votre indice."
+        },
+        "who_am_i": {
+          "hint": "Ma carte affiche la première lettre de votre mot et son nombre de lettres.",
+          "extra_time": "Vous avez 50 % de temps en plus à vos tours."
         },
         "start_event": {
           "double_points": "Une manche que vous gagnez compte double dans le score de l'événement."

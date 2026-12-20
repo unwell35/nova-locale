@@ -1347,6 +1347,8 @@
       "spymaster_button": "Diventa capo spia",
       "spymaster_join_first": "Prima entra in una squadra, poi potrai diventarne il capo spia.",
       "spymaster_taken": "[team] ha già un capo spia: [user].",
+      "spymaster_on": "🕵️ Ora sei il capo spia: [team]!",
+      "spymaster_off": "Non sei più il capo spia: [team].",
       "more_players": "+[count] altri",
       "team_too_small": "Ogni squadra ha bisogno di almeno [count] giocatori, quindi la partita non può iniziare.",
       "started": "🎮 Inizia **Nomi in codice**! [first] parte per prima con **[first_count]** parole; [second] ne ha **[second_count]**.",
@@ -1397,6 +1399,53 @@
       "reason_trap": "[team] ha scelto la trappola.",
       "team_wins": "[team] vince!",
       "winner": "🏆 [emoji] **[team]** vince **Nomi in codice**!"
+    },
+    "lobby": {
+      "settings_group": "Impostazioni di gioco",
+      "settings_title": "Impostazioni: [game]",
+      "replays": "Rigiocate dopo un pareggio",
+      "all_selected": "Tutti ([count])",
+      "pick_at_least_one": "Seleziona almeno un'opzione"
+    },
+    "who_am_i": {
+      "game_name": "Chi sono",
+      "game_description": "**1.** Partecipa al gioco cliccando il pulsante qui sotto.\n**2.** Tutti ricevono una parola segreta che solo gli altri giocatori possono vedere. Della tua parola conosci solo la categoria.\n**3.** Al tuo turno, fai una domanda sì/no in chat o indovina la tua parola. Gli altri rispondono Sì, No o A volte.\n**4.** Vince il primo che indovina la propria parola.",
+      "step_1": "Tutti ricevono una parola che solo gli altri vedono",
+      "step_2": "Al tuo turno, fai una domanda sì/no o indovina",
+      "step_3": "Gli altri rispondono Sì, No o A volte",
+      "step_4": "Vince il primo che indovina la propria parola",
+      "game_started": "🎮 | **La partita è iniziata!** [rounds] round. Premi **La mia carta** per vedere la tua categoria e le parole degli altri.",
+      "turn_order": "📋 | [users]",
+      "round_start": "🔁 | **Round [round]/[rounds]**",
+      "turn": "🎤 | [user], tocca a te: fai una domanda sì/no in chat o premi **Indovina**. [timer]",
+      "my_card_button": "La mia carta",
+      "guess_button": "Indovina",
+      "your_category": "🔑 | La tua parola è nella categoria **[category]**.",
+      "hint_line": "💡 | La tua parola inizia con **[letter]** e ha **[count]** lettere.",
+      "hint_line_words": "💡 | La tua parola inizia con **[letter]** e ha **[count]** lettere in **[words]** parole.",
+      "others_title": "👥 | **Le parole degli altri:**",
+      "answer_prompt": "🗳️ | Rispondi alla domanda di [user]. [timer]",
+      "answer_yes": "Sì",
+      "answer_no": "No",
+      "answer_sometimes": "A volte",
+      "answer_saved": "La tua risposta: **[answer]**. Puoi cambiarla finché il tempo non scade.",
+      "own_question": "Non puoi rispondere alla tua domanda.",
+      "answer_closed": "Le risposte a questa domanda sono chiuse.",
+      "not_your_turn": "Non è il tuo turno per indovinare.",
+      "guess_title": "Indovina la tua parola",
+      "guess_label": "La tua parola",
+      "guess_closed": "Il tuo turno è finito.",
+      "no_answers": "Nessuna risposta",
+      "round_label": "Round",
+      "history_label": "Domande precedenti",
+      "guess_wrong": "❌ | [user] ha sbagliato.",
+      "guess_right": "✅ | [user] ha indovinato la sua parola: **[word]**!",
+      "turn_missed": "⏰ | [user] ha saltato il turno.",
+      "removed_inactive": "💤 | [user] ha saltato 2 turni di fila ed è fuori dalla partita.",
+      "words_title": "🔑 | **Le parole erano:**",
+      "winner": "👑 | [user] vince **Chi sono**!",
+      "no_one_guessed": "🏁 | **Nessuno ha indovinato la sua parola.**",
+      "not_enough_players": "🚫 | **Non sono rimasti abbastanza giocatori, quindi la partita è finita senza vincitori.**"
     },
     "games_list": {
       "title": "Giochi",
@@ -1533,6 +1582,10 @@
         },
         "codenames": {
           "extra_time": "Quando sei il capo spia della tua squadra, hai il 50% di tempo in più per il tuo indizio."
+        },
+        "who_am_i": {
+          "hint": "La mia carta mostra la prima lettera della tua parola e quante lettere ha.",
+          "extra_time": "Hai il 50% di tempo in più nei tuoi turni."
         },
         "start_event": {
           "double_points": "Un round che vinci vale doppio nel punteggio dell'evento."

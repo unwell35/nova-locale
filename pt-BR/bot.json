@@ -1351,6 +1351,8 @@
       "spymaster_button": "Ser mestre-espião",
       "spymaster_join_first": "Entre em um time primeiro, depois você pode ser o mestre-espião dele.",
       "spymaster_taken": "O [team] já tem um mestre-espião: [user].",
+      "spymaster_on": "🕵️ Agora você é o mestre-espião do [team]!",
+      "spymaster_off": "Você não é mais o mestre-espião do [team].",
       "more_players": "+[count] outros",
       "team_too_small": "Cada time precisa de pelo menos [count] jogadores, então o jogo não pode começar.",
       "started": "🎮 **Codinomes** começou! [first] começa com **[first_count]** palavras; [second] tem **[second_count]**.",
@@ -1401,6 +1403,53 @@
       "reason_trap": "O [team] escolheu a armadilha.",
       "team_wins": "[team] vence!",
       "winner": "🏆 [emoji] **[team]** vence **Codinomes**!"
+    },
+    "lobby": {
+      "settings_group": "Configurações do jogo",
+      "settings_title": "Configurações: [game]",
+      "replays": "Repetições após empate",
+      "all_selected": "Todos ([count])",
+      "pick_at_least_one": "Escolha pelo menos uma opção"
+    },
+    "who_am_i": {
+      "game_name": "Quem Sou Eu",
+      "game_description": "**1.** Entre no jogo clicando no botão abaixo.\n**2.** Todo mundo recebe uma palavra secreta que só os outros jogadores podem ver. Da sua palavra, você só sabe a categoria.\n**3.** Na sua vez, faça uma pergunta de sim ou não no chat ou tente adivinhar sua palavra. Os outros respondem Sim, Não ou Às vezes.\n**4.** Vence o primeiro jogador que adivinhar a própria palavra.",
+      "step_1": "Todos recebem uma palavra que só os outros veem",
+      "step_2": "Na sua vez, pergunte sim/não ou adivinhe sua palavra",
+      "step_3": "Os outros respondem Sim, Não ou Às vezes",
+      "step_4": "Vence quem adivinhar a própria palavra primeiro",
+      "game_started": "🎮 | **O jogo começou!** [rounds] rodadas. Aperte **Minha carta** para ver sua categoria e as palavras dos outros.",
+      "turn_order": "📋 | [users]",
+      "round_start": "🔁 | **Rodada [round]/[rounds]**",
+      "turn": "🎤 | [user], é a sua vez: faça uma pergunta de sim ou não no chat ou aperte **Adivinhar**. [timer]",
+      "my_card_button": "Minha carta",
+      "guess_button": "Adivinhar",
+      "your_category": "🔑 | Sua palavra está na categoria **[category]**.",
+      "hint_line": "💡 | Sua palavra começa com **[letter]** e tem **[count]** letras.",
+      "hint_line_words": "💡 | Sua palavra começa com **[letter]** e tem **[count]** letras em **[words]** palavras.",
+      "others_title": "👥 | **As palavras dos outros:**",
+      "answer_prompt": "🗳️ | Responda à pergunta de [user]. [timer]",
+      "answer_yes": "Sim",
+      "answer_no": "Não",
+      "answer_sometimes": "Às vezes",
+      "answer_saved": "Sua resposta: **[answer]**. Você pode mudá-la até o tempo acabar.",
+      "own_question": "Você não pode responder à sua própria pergunta.",
+      "answer_closed": "As respostas para esta pergunta foram encerradas.",
+      "not_your_turn": "Não é a sua vez de adivinhar.",
+      "guess_title": "Adivinhe sua palavra",
+      "guess_label": "Sua palavra",
+      "guess_closed": "Sua vez acabou.",
+      "no_answers": "Sem respostas",
+      "round_label": "Rodada",
+      "history_label": "Perguntas anteriores",
+      "guess_wrong": "❌ | [user] errou o palpite.",
+      "guess_right": "✅ | [user] adivinhou a própria palavra: **[word]**!",
+      "turn_missed": "⏰ | [user] perdeu a vez.",
+      "removed_inactive": "💤 | [user] perdeu 2 vezes seguidas e está fora do jogo.",
+      "words_title": "🔑 | **As palavras eram:**",
+      "winner": "👑 | [user] vence **Quem Sou Eu**!",
+      "no_one_guessed": "🏁 | **Ninguém adivinhou a própria palavra.**",
+      "not_enough_players": "🚫 | **Não sobraram jogadores suficientes, então o jogo acabou sem vencedor.**"
     },
     "games_list": {
       "title": "Jogos",
@@ -1537,6 +1586,10 @@
         },
         "codenames": {
           "extra_time": "Quando for o mestre-espião do seu time, você tem 50% a mais de tempo para dar a dica."
+        },
+        "who_am_i": {
+          "hint": "Minha carta mostra a primeira letra da sua palavra e quantas letras ela tem.",
+          "extra_time": "Você tem 50% a mais de tempo nos seus turnos."
         },
         "start_event": {
           "double_points": "Uma rodada que você vencer vale em dobro na pontuação do evento."
