@@ -1465,6 +1465,37 @@
       "no_one_guessed": "🏁 | **No one guessed their word.**",
       "not_enough_players": "🚫 | **Not enough players are left, so the game ended with no winner.**"
     },
+    "shatter_bridge": {
+      "game_name": "Shatter Bridge",
+      "game_description": "**1.** Join the game by clicking the button below.\n**2.** Players line up in a random order to cross a glass bridge. Every step has a left and a right panel: one holds, one shatters.\n**3.** The player at the front picks Left or Right. A safe pick moves them forward; a wrong pick breaks the panel and they fall.\n**4.** Players behind walk the panels that are already known. Everyone who reaches the other side wins.",
+      "step_1": "Line up in a random order on a glass bridge",
+      "step_2": "The front player picks the left or right panel",
+      "step_3": "One panel holds, the other shatters",
+      "step_4": "Everyone who reaches the other side wins",
+      "game_will_start": "The bridge is ready. The game starts in a few seconds...",
+      "pick_time_key": "Pick time",
+      "pick_time_option": "[seconds] seconds",
+      "step_label": "Step",
+      "front_label": "At the front",
+      "queue_label": "Waiting",
+      "fallen_label": "Fell",
+      "crossed_label": "Crossed",
+      "left": "Left",
+      "right": "Right",
+      "game_started": "🌉 | **[steps] steps to cross.** Pick Left or Right: one panel holds, one shatters.",
+      "status": "🌉 | Step **[step]/[steps]**",
+      "turn": "🪟 | [user], pick the left or right panel. [timer]",
+      "safe": "✅ | [user] picked **[side]** on step [step]. It held!",
+      "fell": "💥 | [user] picked **[side]** on step [step]. It shattered and they fell!",
+      "timeout": "⏰ | [user] didn't pick in time and is out of the game.",
+      "crossed": "🏁 | **Made it across:** [users]",
+      "no_survivors": "🏁 | **Nobody made it across.**",
+      "path": "🌉 | The safe panels were: [path]",
+      "winner": "👑 | [user] wins **Shatter Bridge**!",
+      "not_your_turn": "It's not your turn. Wait until you're at the front of the bridge.",
+      "pick_closed": "This pick is closed.",
+      "peek_result": "👁️ | The safe panel on step **[step]** is **[side]**."
+    },
     "games_list": {
       "title": "Games",
       "subtitle": "Click a command to start a game. Pick one below to see its details.",
@@ -1534,7 +1565,8 @@
         "double_vote": "🗳️ [user]'s Double Vote counted twice!",
         "vest": "🦺 [user]'s Vest stopped the night kill! They survive.",
         "alibi": "🎭 [user]'s Alibi kept them from being voted out!",
-        "lucky_charm": "🍀 [user] has a Lucky Charm: their slice of the wheel is half size for the whole game."
+        "lucky_charm": "🍀 [user] has a Lucky Charm: their slice of the wheel is half size for the whole game.",
+        "second_chance_step": "❤️ [user]'s Second Chance! The panel shattered, but they held on and keep going."
       },
       "names": {
         "second_chance": "Second Chance",
@@ -1548,7 +1580,8 @@
         "vest": "Vest",
         "first_move": "First Move",
         "lucky_charm": "Lucky Charm",
-        "alibi": "Alibi"
+        "alibi": "Alibi",
+        "peek": "Peek"
       },
       "descriptions": {
         "roulette": {
@@ -1604,6 +1637,10 @@
         "who_am_i": {
           "hint": "Your guess list starts with 6 words instead of 10.",
           "extra_time": "You get 50% more time on your turns."
+        },
+        "shatter_bridge": {
+          "second_chance": "If your panel shatters, you don't fall: the step is revealed and you keep going.",
+          "peek": "Once, see privately which panel is safe on the step in front of you."
         },
         "start_event": {
           "double_points": "One round you win counts double in the event's score."

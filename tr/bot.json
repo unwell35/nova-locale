@@ -1467,6 +1467,37 @@
       "no_one_guessed": "🏁 | **Kimse kendi kelimesini bilemedi.**",
       "not_enough_players": "🚫 | **Yeterli oyuncu kalmadı, bu yüzden oyun kazanansız bitti.**"
     },
+    "shatter_bridge": {
+      "game_name": "Kırılgan Köprü",
+      "game_description": "**1.** Aşağıdaki butona tıklayarak oyuna katıl.\n**2.** Oyuncular cam bir köprüyü geçmek için rastgele sıraya girer. Her adımda bir sol, bir sağ panel vardır: biri dayanır, diğeri kırılır.\n**3.** En öndeki oyuncu Sol ya da Sağ seçer. Doğru seçim onu ilerletir; yanlış seçimde panel kırılır ve düşer.\n**4.** Arkadaki oyuncular bilinen panellerin üzerinden yürür. Karşıya ulaşan herkes kazanır.",
+      "step_1": "Cam bir köprüde rastgele sıraya girin",
+      "step_2": "En öndeki oyuncu sol ya da sağ paneli seçer",
+      "step_3": "Bir panel dayanır, diğeri kırılır",
+      "step_4": "Karşıya ulaşan herkes kazanır",
+      "game_will_start": "Köprü hazır. Oyun birkaç saniye içinde başlayacak...",
+      "pick_time_key": "Seçim süresi",
+      "pick_time_option": "[seconds] saniye",
+      "step_label": "Adım",
+      "front_label": "En önde",
+      "queue_label": "Bekleyenler",
+      "fallen_label": "Düşenler",
+      "crossed_label": "Geçenler",
+      "left": "Sol",
+      "right": "Sağ",
+      "game_started": "🌉 | **Karşıya geçmek için [steps] adım.** Sol ya da Sağ seç: bir panel dayanır, diğeri kırılır.",
+      "status": "🌉 | Adım **[step]/[steps]**",
+      "turn": "🪟 | [user], sol ya da sağ paneli seç. [timer]",
+      "safe": "✅ | [user], [step]. adımda **[side]** seçti. Dayandı!",
+      "fell": "💥 | [user], [step]. adımda **[side]** seçti. Panel kırıldı ve düştü!",
+      "timeout": "⏰ | [user] zamanında seçim yapmadı ve oyundan elendi.",
+      "crossed": "🏁 | **Karşıya geçenler:** [users]",
+      "no_survivors": "🏁 | **Kimse karşıya geçemedi.**",
+      "path": "🌉 | Güvenli paneller şunlardı: [path]",
+      "winner": "👑 | **Kırılgan Köprü** oyununu [user] kazandı!",
+      "not_your_turn": "Sıra sende değil. Köprünün en önüne gelene kadar bekle.",
+      "pick_closed": "Bu seçim kapandı.",
+      "peek_result": "👁️ | **[step]**. adımdaki güvenli panel: **[side]**."
+    },
     "games_list": {
       "title": "Oyunlar",
       "subtitle": "Bir oyun başlatmak için bir komuta tıkla. Ayrıntılarını görmek için aşağıdan bir oyun seç.",
@@ -1536,7 +1567,8 @@
         "double_vote": "🗳️ Çift Oy! Oy iki kez sayıldı ([user]).",
         "vest": "🦺 Yelek! [user] gece saldırısından sağ kurtuldu.",
         "alibi": "🎭 Mazeret! [user] oylamayla atılamadı.",
-        "lucky_charm": "🍀 [user] için Uğur Tılsımı: çarktaki dilimi tüm oyun boyunca yarı boyutta."
+        "lucky_charm": "🍀 [user] için Uğur Tılsımı: çarktaki dilimi tüm oyun boyunca yarı boyutta.",
+        "second_chance_step": "❤️ İkinci Şans! Panel kırıldı ama [user] tutundu ve devam ediyor."
       },
       "names": {
         "second_chance": "İkinci Şans",
@@ -1550,7 +1582,8 @@
         "vest": "Yelek",
         "first_move": "İlk Hamle",
         "lucky_charm": "Uğur Tılsımı",
-        "alibi": "Mazeret"
+        "alibi": "Mazeret",
+        "peek": "Göz Atma"
       },
       "descriptions": {
         "roulette": {
@@ -1606,6 +1639,10 @@
         "who_am_i": {
           "hint": "Tahmin listen 10 yerine 6 kelimeyle başlar.",
           "extra_time": "Sıralarında %50 daha fazla süren olur."
+        },
+        "shatter_bridge": {
+          "second_chance": "Panelin kırılırsa düşmezsin: adım ortaya çıkar ve devam edersin.",
+          "peek": "Bir kez, önündeki adımda hangi panelin güvenli olduğunu gizlice gör."
         },
         "start_event": {
           "double_points": "Kazandığın bir tur, etkinlik puanında iki kat sayılır."

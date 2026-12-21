@@ -1446,6 +1446,37 @@
       "no_one_guessed": "🏁 | **Nadie adivinó su palabra.**",
       "not_enough_players": "🚫 | **No quedan suficientes jugadores, así que la partida terminó sin ganador.**"
     },
+    "shatter_bridge": {
+      "game_name": "Puente frágil",
+      "game_description": "**1.** Únete a la partida con el botón de abajo.\n**2.** Los jugadores se ponen en fila en orden aleatorio para cruzar un puente de cristal. Cada paso tiene un panel izquierdo y uno derecho: uno aguanta y el otro se rompe.\n**3.** El jugador de delante elige Izquierda o Derecha. Si acierta, avanza; si falla, el panel se rompe y cae.\n**4.** Los de atrás pisan los paneles que ya se conocen. Ganan todos los que llegan al otro lado.",
+      "step_1": "Ponte en fila al azar en un puente de cristal",
+      "step_2": "El primero elige el panel izquierdo o derecho",
+      "step_3": "Un panel aguanta y el otro se rompe",
+      "step_4": "Ganan todos los que llegan al otro lado",
+      "game_will_start": "El puente está listo. La partida empieza en unos segundos...",
+      "pick_time_key": "Tiempo para elegir",
+      "pick_time_option": "[seconds] segundos",
+      "step_label": "Paso",
+      "front_label": "Delante",
+      "queue_label": "Esperando",
+      "fallen_label": "Cayeron",
+      "crossed_label": "Cruzaron",
+      "left": "Izquierda",
+      "right": "Derecha",
+      "game_started": "🌉 | **[steps] pasos para cruzar.** Elige Izquierda o Derecha: un panel aguanta y el otro se rompe.",
+      "status": "🌉 | Paso **[step]/[steps]**",
+      "turn": "🪟 | [user], elige el panel izquierdo o derecho. [timer]",
+      "safe": "✅ | [user] eligió **[side]** en el paso [step]. ¡Aguantó!",
+      "fell": "💥 | [user] eligió **[side]** en el paso [step]. ¡Se rompió y cayó!",
+      "timeout": "⏰ | [user] no eligió a tiempo y queda fuera de la partida.",
+      "crossed": "🏁 | **Llegaron al otro lado:** [users]",
+      "no_survivors": "🏁 | **Nadie llegó al otro lado.**",
+      "path": "🌉 | Los paneles seguros eran: [path]",
+      "winner": "👑 | ¡[user] gana **Puente frágil**!",
+      "not_your_turn": "No es tu turno. Espera hasta estar al frente del puente.",
+      "pick_closed": "Esta elección está cerrada.",
+      "peek_result": "👁️ | El panel seguro del paso **[step]** es **[side]**."
+    },
     "games_list": {
       "title": "Juegos",
       "subtitle": "Haz clic en un comando para empezar un juego. Elige uno abajo para ver sus detalles.",
@@ -1515,7 +1546,8 @@
         "double_vote": "🗳️ ¡Voto doble! El voto de [user] contó dos veces.",
         "vest": "🦺 ¡Chaleco! [user] sobrevive al ataque nocturno.",
         "alibi": "🎭 ¡Coartada! [user] no pudo ser expulsado en la votación.",
-        "lucky_charm": "🍀 [user] tiene un Amuleto de la suerte: su parte de la ruleta es la mitad de grande durante toda la partida."
+        "lucky_charm": "🍀 [user] tiene un Amuleto de la suerte: su parte de la ruleta es la mitad de grande durante toda la partida.",
+        "second_chance_step": "❤️ ¡Segunda oportunidad! El panel se rompió, pero [user] se agarró y sigue adelante."
       },
       "names": {
         "second_chance": "Segunda oportunidad",
@@ -1529,7 +1561,8 @@
         "vest": "Chaleco",
         "first_move": "Primera jugada",
         "lucky_charm": "Amuleto de la suerte",
-        "alibi": "Coartada"
+        "alibi": "Coartada",
+        "peek": "Vistazo"
       },
       "descriptions": {
         "roulette": {
@@ -1585,6 +1618,10 @@
         "who_am_i": {
           "hint": "Tu lista de opciones empieza con 6 palabras en vez de 10.",
           "extra_time": "Tienes 50 % más de tiempo en tus turnos."
+        },
+        "shatter_bridge": {
+          "second_chance": "Si tu panel se rompe, no caes: el paso se revela y sigues adelante.",
+          "peek": "Una vez, ve en privado qué panel es seguro en el paso de delante."
         },
         "start_event": {
           "double_points": "Una ronda que ganes cuenta doble en la puntuación del evento."

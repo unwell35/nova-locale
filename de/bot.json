@@ -1467,6 +1467,37 @@
       "no_one_guessed": "🏁 | **Niemand hat sein Wort erraten.**",
       "not_enough_players": "🚫 | **Es sind nicht mehr genug Spieler übrig, deshalb endet das Spiel ohne Sieger.**"
     },
+    "shatter_bridge": {
+      "game_name": "Splitterbrücke",
+      "game_description": "**1.** Klick unten auf den Button, um mitzuspielen.\n**2.** Die Spieler stellen sich in zufälliger Reihenfolge auf, um eine Glasbrücke zu überqueren. Jede Stufe hat eine linke und eine rechte Platte: Eine hält, eine zersplittert.\n**3.** Der Spieler vorne wählt Links oder Rechts. Eine sichere Wahl bringt ihn weiter, eine falsche zerbricht die Platte und er stürzt.\n**4.** Die Spieler dahinter gehen über die bereits bekannten Platten. Alle, die die andere Seite erreichen, gewinnen.",
+      "step_1": "Stellt euch zufällig auf einer Glasbrücke auf",
+      "step_2": "Der Vorderste wählt die linke oder rechte Platte",
+      "step_3": "Eine Platte hält, die andere zersplittert",
+      "step_4": "Alle, die die andere Seite erreichen, gewinnen",
+      "game_will_start": "Die Brücke ist bereit. Das Spiel startet in ein paar Sekunden...",
+      "pick_time_key": "Wahlzeit",
+      "pick_time_option": "[seconds] Sekunden",
+      "step_label": "Stufe",
+      "front_label": "Vorne",
+      "queue_label": "Wartend",
+      "fallen_label": "Gestürzt",
+      "crossed_label": "Geschafft",
+      "left": "Links",
+      "right": "Rechts",
+      "game_started": "🌉 | **[steps] Stufen bis zur anderen Seite.** Wähl Links oder Rechts: Eine Platte hält, eine zersplittert.",
+      "status": "🌉 | Stufe **[step]/[steps]**",
+      "turn": "🪟 | [user], wähl die linke oder rechte Platte. [timer]",
+      "safe": "✅ | [user] hat auf Stufe [step] **[side]** gewählt. Sie hält!",
+      "fell": "💥 | [user] hat auf Stufe [step] **[side]** gewählt. Sie ist zersplittert – Absturz!",
+      "timeout": "⏰ | [user] hat nicht rechtzeitig gewählt und ist raus.",
+      "crossed": "🏁 | **Auf die andere Seite geschafft:** [users]",
+      "no_survivors": "🏁 | **Niemand hat es auf die andere Seite geschafft.**",
+      "path": "🌉 | Die sicheren Platten waren: [path]",
+      "winner": "👑 | [user] gewinnt **Splitterbrücke**!",
+      "not_your_turn": "Du bist nicht dran. Warte, bis du vorne auf der Brücke stehst.",
+      "pick_closed": "Diese Wahl ist geschlossen.",
+      "peek_result": "👁️ | Die sichere Platte auf Stufe **[step]** ist **[side]**."
+    },
     "games_list": {
       "title": "Spiele",
       "subtitle": "Klick auf einen Befehl, um ein Spiel zu starten. Wähl unten eins aus, um die Details zu sehen.",
@@ -1536,7 +1567,8 @@
         "double_vote": "🗳️ Doppelte Stimme! Die Stimme von [user] zählte doppelt.",
         "vest": "🦺 Weste! [user] hat den nächtlichen Angriff überlebt.",
         "alibi": "🎭 Alibi! [user] konnte nicht rausgewählt werden.",
-        "lucky_charm": "🍀 [user] hat einen Glücksbringer: Das eigene Feld auf dem Rad ist das ganze Spiel über nur halb so groß."
+        "lucky_charm": "🍀 [user] hat einen Glücksbringer: Das eigene Feld auf dem Rad ist das ganze Spiel über nur halb so groß.",
+        "second_chance_step": "❤️ Zweite Chance! Die Platte ist zersplittert, aber [user] hält sich fest und geht weiter."
       },
       "names": {
         "second_chance": "Zweite Chance",
@@ -1550,7 +1582,8 @@
         "vest": "Weste",
         "first_move": "Erster Zug",
         "lucky_charm": "Glücksbringer",
-        "alibi": "Alibi"
+        "alibi": "Alibi",
+        "peek": "Blick"
       },
       "descriptions": {
         "roulette": {
@@ -1606,6 +1639,10 @@
         "who_am_i": {
           "hint": "Deine Rateliste beginnt mit 6 statt 10 Wörtern.",
           "extra_time": "Du hast 50 % mehr Zeit in deinen Zügen."
+        },
+        "shatter_bridge": {
+          "second_chance": "Zersplittert deine Platte, stürzt du nicht: Die Stufe wird aufgedeckt und du gehst weiter.",
+          "peek": "Sieh einmal heimlich, welche Platte auf der Stufe vor dir sicher ist."
         },
         "start_event": {
           "double_points": "Eine Runde, die du gewinnst, zählt in der Event-Wertung doppelt."

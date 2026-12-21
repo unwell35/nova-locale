@@ -1467,6 +1467,37 @@
       "no_one_guessed": "🏁 | **Ninguém adivinhou a própria palavra.**",
       "not_enough_players": "🚫 | **Não sobraram jogadores suficientes, então o jogo acabou sem vencedor.**"
     },
+    "shatter_bridge": {
+      "game_name": "Ponte Frágil",
+      "game_description": "**1.** Entre no jogo clicando no botão abaixo.\n**2.** Os jogadores fazem fila em ordem aleatória para atravessar uma ponte de vidro. Cada passo tem uma placa à esquerda e outra à direita: uma aguenta, a outra se estilhaça.\n**3.** O jogador da frente escolhe Esquerda ou Direita. Se acertar, avança; se errar, a placa quebra e ele cai.\n**4.** Os jogadores de trás pisam nas placas já descobertas. Todos que chegam ao outro lado vencem.",
+      "step_1": "Façam fila aleatória numa ponte de vidro",
+      "step_2": "O primeiro da fila escolhe a placa da esquerda ou direita",
+      "step_3": "Uma placa aguenta, a outra se estilhaça",
+      "step_4": "Todos que chegam ao outro lado vencem",
+      "game_will_start": "A ponte está pronta. O jogo começa em alguns segundos...",
+      "pick_time_key": "Tempo de escolha",
+      "pick_time_option": "[seconds] segundos",
+      "step_label": "Passo",
+      "front_label": "Na frente",
+      "queue_label": "Esperando",
+      "fallen_label": "Caíram",
+      "crossed_label": "Atravessaram",
+      "left": "Esquerda",
+      "right": "Direita",
+      "game_started": "🌉 | **[steps] passos para atravessar.** Escolha Esquerda ou Direita: uma placa aguenta, a outra se estilhaça.",
+      "status": "🌉 | Passo **[step]/[steps]**",
+      "turn": "🪟 | [user], escolha a placa da esquerda ou da direita. [timer]",
+      "safe": "✅ | [user] escolheu **[side]** no passo [step]. Aguentou!",
+      "fell": "💥 | [user] escolheu **[side]** no passo [step]. Estilhaçou e caiu!",
+      "timeout": "⏰ | [user] não escolheu a tempo e está fora do jogo.",
+      "crossed": "🏁 | **Atravessaram:** [users]",
+      "no_survivors": "🏁 | **Ninguém conseguiu atravessar.**",
+      "path": "🌉 | As placas seguras eram: [path]",
+      "winner": "👑 | [user] vence **Ponte Frágil**!",
+      "not_your_turn": "Não é a sua vez. Espere até estar na frente da ponte.",
+      "pick_closed": "Esta escolha foi encerrada.",
+      "peek_result": "👁️ | A placa segura no passo **[step]** é **[side]**."
+    },
     "games_list": {
       "title": "Jogos",
       "subtitle": "Clique em um comando para começar um jogo. Escolha um abaixo para ver os detalhes.",
@@ -1536,7 +1567,8 @@
         "double_vote": "🗳️ Voto Duplo! O voto de [user] valeu por dois.",
         "vest": "🦺 Colete! [user] sobreviveu ao ataque noturno.",
         "alibi": "🎭 Álibi! [user] não pôde ser eliminado na votação.",
-        "lucky_charm": "🍀 [user] tem um Amuleto da Sorte: sua fatia na roleta tem metade do tamanho durante o jogo todo."
+        "lucky_charm": "🍀 [user] tem um Amuleto da Sorte: sua fatia na roleta tem metade do tamanho durante o jogo todo.",
+        "second_chance_step": "❤️ Segunda Chance! A placa se estilhaçou, mas [user] se segurou e continua."
       },
       "names": {
         "second_chance": "Segunda Chance",
@@ -1550,7 +1582,8 @@
         "vest": "Colete",
         "first_move": "Primeira Jogada",
         "lucky_charm": "Amuleto da Sorte",
-        "alibi": "Álibi"
+        "alibi": "Álibi",
+        "peek": "Espiada"
       },
       "descriptions": {
         "roulette": {
@@ -1606,6 +1639,10 @@
         "who_am_i": {
           "hint": "Sua lista de palpites começa com 6 palavras em vez de 10.",
           "extra_time": "Você tem 50% a mais de tempo nos seus turnos."
+        },
+        "shatter_bridge": {
+          "second_chance": "Se sua placa se estilhaçar, você não cai: o passo é revelado e você continua.",
+          "peek": "Uma vez, veja em segredo qual placa é segura no passo à sua frente."
         },
         "start_event": {
           "double_points": "Uma rodada que você vencer vale em dobro na pontuação do evento."

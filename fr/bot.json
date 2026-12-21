@@ -1446,6 +1446,37 @@
       "no_one_guessed": "🏁 | **Personne n'a deviné son mot.**",
       "not_enough_players": "🚫 | **Il ne reste pas assez de joueurs, la partie se termine donc sans gagnant.**"
     },
+    "shatter_bridge": {
+      "game_name": "Pont fragile",
+      "game_description": "**1.** Rejoignez la partie en cliquant sur le bouton ci-dessous.\n**2.** Les joueurs se placent dans un ordre aléatoire pour traverser un pont de verre. Chaque marche a une dalle à gauche et une à droite : l'une tient, l'autre se brise.\n**3.** Le joueur en tête choisit Gauche ou Droite. Un bon choix le fait avancer ; un mauvais brise la dalle et il tombe.\n**4.** Les joueurs derrière marchent sur les dalles déjà connues. Tous ceux qui atteignent l'autre côté gagnent.",
+      "step_1": "Placez-vous au hasard sur un pont de verre",
+      "step_2": "Le joueur en tête choisit la dalle gauche ou droite",
+      "step_3": "Une dalle tient, l'autre se brise",
+      "step_4": "Tous ceux qui atteignent l'autre côté gagnent",
+      "game_will_start": "Le pont est prêt. La partie commence dans quelques secondes...",
+      "pick_time_key": "Temps de choix",
+      "pick_time_option": "[seconds] secondes",
+      "step_label": "Marche",
+      "front_label": "En tête",
+      "queue_label": "En attente",
+      "fallen_label": "Tombés",
+      "crossed_label": "Arrivés",
+      "left": "Gauche",
+      "right": "Droite",
+      "game_started": "🌉 | **[steps] marches à traverser.** Choisissez Gauche ou Droite : une dalle tient, l'autre se brise.",
+      "status": "🌉 | Marche **[step]/[steps]**",
+      "turn": "🪟 | [user], choisissez la dalle gauche ou droite. [timer]",
+      "safe": "✅ | [user] a choisi **[side]** sur la marche [step]. Elle a tenu !",
+      "fell": "💥 | [user] a choisi **[side]** sur la marche [step]. Elle s'est brisée, c'est la chute !",
+      "timeout": "⏰ | [user] n'a pas choisi à temps et est éliminé de la partie.",
+      "crossed": "🏁 | **Ont traversé :** [users]",
+      "no_survivors": "🏁 | **Personne n'a réussi à traverser.**",
+      "path": "🌉 | Les dalles sûres étaient : [path]",
+      "winner": "👑 | [user] remporte **Pont fragile** !",
+      "not_your_turn": "Ce n'est pas votre tour. Attendez d'être en tête du pont.",
+      "pick_closed": "Ce choix est fermé.",
+      "peek_result": "👁️ | La dalle sûre de la marche **[step]** est **[side]**."
+    },
     "games_list": {
       "title": "Jeux",
       "subtitle": "Cliquez sur une commande pour lancer un jeu. Choisissez-en un ci-dessous pour voir ses détails.",
@@ -1515,7 +1546,8 @@
         "double_vote": "🗳️ Double vote ! Le vote de [user] a compté deux fois.",
         "vest": "🦺 Gilet ! [user] survit à l'attaque de la nuit.",
         "alibi": "🎭 Alibi ! [user] ne peut pas être éliminé par le vote.",
-        "lucky_charm": "🍀 [user] a un Porte-bonheur : sa part de la roue est réduite de moitié pour toute la partie."
+        "lucky_charm": "🍀 [user] a un Porte-bonheur : sa part de la roue est réduite de moitié pour toute la partie.",
+        "second_chance_step": "❤️ Seconde chance ! La dalle s'est brisée, mais [user] s'est rattrapé et continue."
       },
       "names": {
         "second_chance": "Seconde chance",
@@ -1529,7 +1561,8 @@
         "vest": "Gilet",
         "first_move": "Premier coup",
         "lucky_charm": "Porte-bonheur",
-        "alibi": "Alibi"
+        "alibi": "Alibi",
+        "peek": "Coup d'œil"
       },
       "descriptions": {
         "roulette": {
@@ -1585,6 +1618,10 @@
         "who_am_i": {
           "hint": "Votre liste de mots commence avec 6 mots au lieu de 10.",
           "extra_time": "Vous avez 50 % de temps en plus à vos tours."
+        },
+        "shatter_bridge": {
+          "second_chance": "Si votre dalle se brise, vous ne tombez pas : la marche est révélée et vous continuez.",
+          "peek": "Une fois, voyez en privé quelle dalle est sûre sur la marche devant vous."
         },
         "start_event": {
           "double_points": "Une manche que vous gagnez compte double dans le score de l'événement."

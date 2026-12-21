@@ -1463,6 +1463,37 @@
       "no_one_guessed": "🏁 | **Nessuno ha indovinato la sua parola.**",
       "not_enough_players": "🚫 | **Non sono rimasti abbastanza giocatori, quindi la partita è finita senza vincitori.**"
     },
+    "shatter_bridge": {
+      "game_name": "Ponte fragile",
+      "game_description": "**1.** Partecipa al gioco cliccando il pulsante qui sotto.\n**2.** I giocatori si mettono in fila in ordine casuale per attraversare un ponte di vetro. Ogni gradino ha un pannello a sinistra e uno a destra: uno regge, l'altro si frantuma.\n**3.** Il giocatore in testa sceglie Sinistra o Destra. Se sceglie bene avanza; se sbaglia il pannello si rompe e cade.\n**4.** I giocatori dietro camminano sui pannelli già scoperti. Vince chiunque raggiunga l'altra parte.",
+      "step_1": "Mettetevi in fila a caso su un ponte di vetro",
+      "step_2": "Chi è in testa sceglie il pannello sinistro o destro",
+      "step_3": "Un pannello regge, l'altro si frantuma",
+      "step_4": "Vince chiunque raggiunga l'altra parte",
+      "game_will_start": "Il ponte è pronto. La partita inizia tra pochi secondi...",
+      "pick_time_key": "Tempo per scegliere",
+      "pick_time_option": "[seconds] secondi",
+      "step_label": "Gradino",
+      "front_label": "In testa",
+      "queue_label": "In attesa",
+      "fallen_label": "Caduti",
+      "crossed_label": "Arrivati",
+      "left": "Sinistra",
+      "right": "Destra",
+      "game_started": "🌉 | **[steps] gradini da attraversare.** Scegli Sinistra o Destra: un pannello regge, l'altro si frantuma.",
+      "status": "🌉 | Gradino **[step]/[steps]**",
+      "turn": "🪟 | [user], scegli il pannello sinistro o destro. [timer]",
+      "safe": "✅ | [user] ha scelto **[side]** sul gradino [step]. Ha retto!",
+      "fell": "💥 | [user] ha scelto **[side]** sul gradino [step]. Si è frantumato: caduta!",
+      "timeout": "⏰ | [user] non ha scelto in tempo ed è fuori dalla partita.",
+      "crossed": "🏁 | **Hanno attraversato:** [users]",
+      "no_survivors": "🏁 | **Nessuno è arrivato dall'altra parte.**",
+      "path": "🌉 | I pannelli sicuri erano: [path]",
+      "winner": "👑 | [user] vince **Ponte fragile**!",
+      "not_your_turn": "Non è il tuo turno. Aspetta di essere in testa al ponte.",
+      "pick_closed": "Questa scelta è chiusa.",
+      "peek_result": "👁️ | Il pannello sicuro sul gradino **[step]** è **[side]**."
+    },
     "games_list": {
       "title": "Giochi",
       "subtitle": "Clicca un comando per avviare un gioco. Scegline uno qui sotto per vederne i dettagli.",
@@ -1532,7 +1563,8 @@
         "double_vote": "🗳️ Doppio voto! Il voto di [user] è valso doppio.",
         "vest": "🦺 Giubbotto! [user] sopravvive all'attacco notturno.",
         "alibi": "🎭 Alibi! [user] non può essere eliminato con il voto.",
-        "lucky_charm": "🍀 [user] ha un Portafortuna: il suo spicchio della ruota è grande la metà per tutta la partita."
+        "lucky_charm": "🍀 [user] ha un Portafortuna: il suo spicchio della ruota è grande la metà per tutta la partita.",
+        "second_chance_step": "❤️ Seconda possibilità! Il pannello si è frantumato, ma [user] si è aggrappato e va avanti."
       },
       "names": {
         "second_chance": "Seconda possibilità",
@@ -1546,7 +1578,8 @@
         "vest": "Giubbotto",
         "first_move": "Prima mossa",
         "lucky_charm": "Portafortuna",
-        "alibi": "Alibi"
+        "alibi": "Alibi",
+        "peek": "Sbirciata"
       },
       "descriptions": {
         "roulette": {
@@ -1602,6 +1635,10 @@
         "who_am_i": {
           "hint": "La tua lista di scelte parte da 6 parole invece di 10.",
           "extra_time": "Hai il 50% di tempo in più nei tuoi turni."
+        },
+        "shatter_bridge": {
+          "second_chance": "Se il tuo pannello si frantuma, non cadi: il gradino viene svelato e vai avanti.",
+          "peek": "Una volta, vedi in privato quale pannello è sicuro sul gradino davanti a te."
         },
         "start_event": {
           "double_points": "Un round che vinci vale doppio nel punteggio dell'evento."
