@@ -1411,6 +1411,21 @@
       "all_selected": "전체 [count]개",
       "pick_at_least_one": "하나 이상 선택하세요"
     },
+    "game_channels": {
+      "added": "이제 [channel]의 게임에 서버 이름과 사진이 표시됩니다.",
+      "already_added": "[channel]은(는) 이미 게임 채널입니다.",
+      "removed": "[channel]은(는) 더 이상 게임 채널이 아닙니다.",
+      "not_added": "[channel]은(는) 게임 채널이 아닙니다.",
+      "list": "게임 채널: [channels]",
+      "list_empty": "아직 게임 채널이 없습니다.",
+      "max_reached": "게임 채널은 최대 [max]개까지 추가할 수 있습니다.",
+      "limit_reached": "[channel]이(가) Discord의 연동 한도(15개)에 도달했습니다. 채널 설정에서 하나를 삭제한 뒤 다시 시도하세요.",
+      "none_setup": "아직 게임 채널이 없습니다. [command]로 이 채널을 추가하세요.",
+      "none_member": "아직 게임 채널이 없습니다. 관리자에게 [command]로 이 채널을 추가해 달라고 요청하세요.",
+      "not_listed_setup": "이 채널은 게임 채널이 아닙니다. [command]로 추가하세요.",
+      "not_listed_member": "게임은 [channel]에서 진행됩니다. 여기서 플레이하고 싶다면 관리자에게 이 채널을 추가해 달라고 요청하세요.",
+      "not_listed_member_hidden": "이 채널은 게임 채널이 아닙니다. 여기서 플레이하고 싶다면 관리자에게 추가해 달라고 요청하세요."
+    },
     "who_am_i": {
       "game_name": "나는 누구일까",
       "game_description": "**1.** 아래 버튼을 눌러 게임에 참여하세요.\n**2.** 모두 비밀 단어를 받으며, 이 단어는 다른 플레이어만 볼 수 있습니다. 내 단어는 카테고리만 알 수 있습니다.\n**3.** 내 차례가 되면 채팅으로 예/아니요 질문을 하거나 내 단어를 맞혀 보세요. 다른 플레이어는 예, 아니요, 가끔으로 답합니다.\n**4.** 자기 단어를 가장 먼저 맞힌 플레이어가 승리합니다.",
@@ -1424,9 +1439,7 @@
       "turn": "🎤 | [user]님 차례입니다: 채팅으로 예/아니요 질문을 하거나 **맞히기**를 누르세요. [timer]",
       "my_card_button": "내 카드",
       "guess_button": "맞히기",
-      "your_category": "🔑 | 내 단어의 카테고리는 **[category]**입니다.",
-      "hint_line": "💡 | 내 단어는 **[letter]**(으)로 시작하고 **[count]**글자입니다.",
-      "hint_line_words": "💡 | 내 단어는 **[letter]**(으)로 시작하고, **[words]**단어에 **[count]**글자입니다.",
+      "your_category": "내 단어의 카테고리는 **[category]**입니다.",
       "others_title": "👥 | **다른 사람들의 단어:**",
       "answer_prompt": "🗳️ | [user]님의 질문에 답하세요. [timer]",
       "answer_yes": "예",
@@ -1436,8 +1449,11 @@
       "own_question": "자신의 질문에는 답할 수 없습니다.",
       "answer_closed": "이 질문에 대한 답변이 마감되었습니다.",
       "not_your_turn": "지금은 맞힐 차례가 아닙니다.",
-      "guess_title": "내 단어 맞히기",
-      "guess_label": "내 단어",
+      "guess_choose": "🎯 | 내 단어를 고르세요. 잘못 고르면 차례가 끝납니다.",
+      "guess_hint": "💡 | 힌트로 이 목록에서 오답 4개가 제거되었습니다.",
+      "pick_saved": "🎯 | **[word]**을(를) 골랐습니다.",
+      "clue_halfway": "✂️ | **중간 지점:** 모든 추측 목록에서 오답이 제거되었습니다.",
+      "clue_last": "✂️ | **마지막 라운드:** 모든 추측 목록에서 오답이 더 제거되었습니다.",
       "guess_closed": "내 차례가 끝났습니다.",
       "no_answers": "답변 없음",
       "round_label": "라운드",
@@ -1588,7 +1604,7 @@
           "extra_time": "팀의 스파이마스터일 때 힌트 시간이 50% 더 주어집니다."
         },
         "who_am_i": {
-          "hint": "내 카드에 내 단어의 첫 글자와 글자 수가 표시됩니다.",
+          "hint": "추측 목록이 10개 대신 6개 단어로 시작합니다.",
           "extra_time": "내 차례에 시간이 50% 더 주어집니다."
         },
         "start_event": {

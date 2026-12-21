@@ -1409,6 +1409,21 @@
       "all_selected": "All [count]",
       "pick_at_least_one": "Pick at least one"
     },
+    "game_channels": {
+      "added": "Games in [channel] will now show the server's name and picture.",
+      "already_added": "[channel] is already a game channel.",
+      "removed": "[channel] is no longer a game channel.",
+      "not_added": "[channel] is not a game channel.",
+      "list": "Game channels: [channels]",
+      "list_empty": "There are no game channels yet.",
+      "max_reached": "You can add up to [max] game channels.",
+      "limit_reached": "[channel] has reached Discord's limit of 15 integrations. Remove one in the channel's settings and try again.",
+      "none_setup": "There are no game channels yet. Use [command] to add this channel.",
+      "none_member": "There are no game channels yet. Ask an admin to add this channel with [command].",
+      "not_listed_setup": "This channel is not a game channel. Add it with [command].",
+      "not_listed_member": "Games are played in [channel]. Ask an admin to add this channel if you want to play here.",
+      "not_listed_member_hidden": "This channel is not a game channel. Ask an admin to add it if you want to play here."
+    },
     "who_am_i": {
       "game_name": "Who Am I",
       "game_description": "**1.** Join the game by clicking the button below.\n**2.** Everyone gets a secret word that only the other players can see. You only know your own word's category.\n**3.** On your turn, ask a yes/no question in the chat or guess your word. The others answer Yes, No or Sometimes.\n**4.** The first player to guess their own word wins.",
@@ -1422,9 +1437,7 @@
       "turn": "🎤 | [user], it's your turn: ask a yes/no question in the chat, or press **Guess**. [timer]",
       "my_card_button": "My card",
       "guess_button": "Guess",
-      "your_category": "🔑 | Your word is in **[category]**.",
-      "hint_line": "💡 | Your word starts with **[letter]** and has **[count]** letters.",
-      "hint_line_words": "💡 | Your word starts with **[letter]** and has **[count]** letters in **[words]** words.",
+      "your_category": "Your word is in **[category]**.",
       "others_title": "👥 | **Everyone else's words:**",
       "answer_prompt": "🗳️ | Answer [user]'s question. [timer]",
       "answer_yes": "Yes",
@@ -1434,8 +1447,11 @@
       "own_question": "You can't answer your own question.",
       "answer_closed": "Answers for this question are closed.",
       "not_your_turn": "It's not your turn to guess.",
-      "guess_title": "Guess your word",
-      "guess_label": "Your word",
+      "guess_choose": "🎯 | Pick your word. A wrong pick ends your turn.",
+      "guess_hint": "💡 | Your Hint took 4 wrong words off this list.",
+      "pick_saved": "🎯 | You picked **[word]**.",
+      "clue_halfway": "✂️ | **Halfway:** wrong words were taken off every guess list.",
+      "clue_last": "✂️ | **Last round:** more wrong words were taken off every guess list.",
       "guess_closed": "Your turn is over.",
       "no_answers": "No answers",
       "round_label": "Round",
@@ -1586,7 +1602,7 @@
           "extra_time": "When you're your team's spymaster, you get 50% more time for your clue."
         },
         "who_am_i": {
-          "hint": "My card shows the first letter of your word and how many letters it has.",
+          "hint": "Your guess list starts with 6 words instead of 10.",
           "extra_time": "You get 50% more time on your turns."
         },
         "start_event": {

@@ -1390,6 +1390,21 @@
       "all_selected": "Todo ([count])",
       "pick_at_least_one": "Elige al menos una opción"
     },
+    "game_channels": {
+      "added": "Los juegos en [channel] ahora mostrarán el nombre y la imagen del servidor.",
+      "already_added": "[channel] ya es un canal de juegos.",
+      "removed": "[channel] ya no es un canal de juegos.",
+      "not_added": "[channel] no es un canal de juegos.",
+      "list": "Canales de juegos: [channels]",
+      "list_empty": "Todavía no hay canales de juegos.",
+      "max_reached": "Puedes añadir hasta [max] canales de juegos.",
+      "limit_reached": "[channel] llegó al límite de Discord de 15 integraciones. Quita una en los ajustes del canal y vuelve a intentarlo.",
+      "none_setup": "Todavía no hay canales de juegos. Usa [command] para añadir este canal.",
+      "none_member": "Todavía no hay canales de juegos. Pide a un admin que añada este canal con [command].",
+      "not_listed_setup": "Este canal no es un canal de juegos. Añádelo con [command].",
+      "not_listed_member": "Los juegos se juegan en [channel]. Pide a un admin que añada este canal si quieres jugar aquí.",
+      "not_listed_member_hidden": "Este canal no es un canal de juegos. Pide a un admin que lo añada si quieres jugar aquí."
+    },
     "who_am_i": {
       "game_name": "Quién soy",
       "game_description": "**1.** Únete a la partida con el botón de abajo.\n**2.** Todos reciben una palabra secreta que solo los demás jugadores pueden ver. De tu palabra solo conoces la categoría.\n**3.** En tu turno, haz una pregunta de sí o no en el chat o adivina tu palabra. Los demás responden Sí, No o A veces.\n**4.** Gana el primero que adivine su propia palabra.",
@@ -1403,9 +1418,7 @@
       "turn": "🎤 | [user], te toca: haz una pregunta de sí o no en el chat o pulsa **Adivinar**. [timer]",
       "my_card_button": "Mi tarjeta",
       "guess_button": "Adivinar",
-      "your_category": "🔑 | Tu palabra es de la categoría **[category]**.",
-      "hint_line": "💡 | Tu palabra empieza por **[letter]** y tiene **[count]** letras.",
-      "hint_line_words": "💡 | Tu palabra empieza por **[letter]** y tiene **[count]** letras en **[words]** palabras.",
+      "your_category": "Tu palabra es de la categoría **[category]**.",
       "others_title": "👥 | **Las palabras de los demás:**",
       "answer_prompt": "🗳️ | Responde la pregunta de [user]. [timer]",
       "answer_yes": "Sí",
@@ -1415,8 +1428,11 @@
       "own_question": "No puedes responder tu propia pregunta.",
       "answer_closed": "Las respuestas a esta pregunta están cerradas.",
       "not_your_turn": "No es tu turno de adivinar.",
-      "guess_title": "Adivina tu palabra",
-      "guess_label": "Tu palabra",
+      "guess_choose": "🎯 | Elige tu palabra. Si fallas, se acaba tu turno.",
+      "guess_hint": "💡 | Tu Pista quitó 4 palabras incorrectas de esta lista.",
+      "pick_saved": "🎯 | Elegiste **[word]**.",
+      "clue_halfway": "✂️ | **Mitad de la partida:** se quitaron palabras incorrectas de todas las listas.",
+      "clue_last": "✂️ | **Última ronda:** se quitaron más palabras incorrectas de todas las listas.",
       "guess_closed": "Tu turno terminó.",
       "no_answers": "Sin respuestas",
       "round_label": "Ronda",
@@ -1567,7 +1583,7 @@
           "extra_time": "Cuando eres el jefe de espías de tu equipo, tienes 50 % más de tiempo para dar tu pista."
         },
         "who_am_i": {
-          "hint": "Mi tarjeta muestra la primera letra de tu palabra y cuántas letras tiene.",
+          "hint": "Tu lista de opciones empieza con 6 palabras en vez de 10.",
           "extra_time": "Tienes 50 % más de tiempo en tus turnos."
         },
         "start_event": {

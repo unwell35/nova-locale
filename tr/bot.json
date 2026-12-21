@@ -1411,6 +1411,21 @@
       "all_selected": "Tümü ([count])",
       "pick_at_least_one": "En az birini seç"
     },
+    "game_channels": {
+      "added": "[channel] kanalındaki oyunlar artık sunucunun adını ve resmini gösterecek.",
+      "already_added": "[channel] zaten bir oyun kanalı.",
+      "removed": "[channel] artık bir oyun kanalı değil.",
+      "not_added": "[channel] bir oyun kanalı değil.",
+      "list": "Oyun kanalları: [channels]",
+      "list_empty": "Henüz oyun kanalı yok.",
+      "max_reached": "En fazla [max] oyun kanalı ekleyebilirsin.",
+      "limit_reached": "[channel], Discord'un 15 entegrasyon sınırına ulaştı. Kanal ayarlarından birini kaldırıp tekrar dene.",
+      "none_setup": "Henüz oyun kanalı yok. Bu kanalı eklemek için [command] kullan.",
+      "none_member": "Henüz oyun kanalı yok. Bu kanalı [command] ile eklemesi için bir yöneticiye sor.",
+      "not_listed_setup": "Bu kanal bir oyun kanalı değil. [command] ile ekle.",
+      "not_listed_member": "Oyunlar [channel] kanalında oynanıyor. Burada oynamak istiyorsan bu kanalı eklemesi için bir yöneticiye sor.",
+      "not_listed_member_hidden": "Bu kanal bir oyun kanalı değil. Burada oynamak istiyorsan eklemesi için bir yöneticiye sor."
+    },
     "who_am_i": {
       "game_name": "Ben Kimim",
       "game_description": "**1.** Aşağıdaki butona tıklayarak oyuna katıl.\n**2.** Herkes, sadece diğer oyuncuların görebildiği gizli bir kelime alır. Kendi kelimenin sadece kategorisini bilirsin.\n**3.** Sıran gelince sohbete evet/hayır sorusu yaz ya da kelimeni tahmin et. Diğerleri Evet, Hayır veya Bazen diye cevaplar.\n**4.** Kendi kelimesini ilk bilen oyuncu kazanır.",
@@ -1424,9 +1439,7 @@
       "turn": "🎤 | [user], sıra sende: sohbete evet/hayır sorusu yaz ya da **Tahmin et** butonuna bas. [timer]",
       "my_card_button": "Kartım",
       "guess_button": "Tahmin et",
-      "your_category": "🔑 | Kelimen **[category]** kategorisinde.",
-      "hint_line": "💡 | Kelimen **[letter]** harfiyle başlıyor ve **[count]** harfli.",
-      "hint_line_words": "💡 | Kelimen **[letter]** harfiyle başlıyor, **[words]** kelimede **[count]** harf var.",
+      "your_category": "Kelimen **[category]** kategorisinde.",
       "others_title": "👥 | **Diğerlerinin kelimeleri:**",
       "answer_prompt": "🗳️ | Soruyu cevapla ([user]). [timer]",
       "answer_yes": "Evet",
@@ -1436,8 +1449,11 @@
       "own_question": "Kendi soruna cevap veremezsin.",
       "answer_closed": "Bu sorunun cevapları kapandı.",
       "not_your_turn": "Tahmin sırası sende değil.",
-      "guess_title": "Kelimeni tahmin et",
-      "guess_label": "Kelimen",
+      "guess_choose": "🎯 | Kelimeni seç. Yanlış seçim sıranı bitirir.",
+      "guess_hint": "💡 | İpucu bu listeden 4 yanlış kelimeyi çıkardı.",
+      "pick_saved": "🎯 | **[word]** kelimesini seçtin.",
+      "clue_halfway": "✂️ | **Yarı yol:** her tahmin listesinden yanlış kelimeler çıkarıldı.",
+      "clue_last": "✂️ | **Son tur:** her tahmin listesinden daha fazla yanlış kelime çıkarıldı.",
       "guess_closed": "Sıran bitti.",
       "no_answers": "Cevap yok",
       "round_label": "Tur",
@@ -1588,7 +1604,7 @@
           "extra_time": "Takımının casus şefi olduğunda, ipucun için %50 daha fazla süren olur."
         },
         "who_am_i": {
-          "hint": "Kartım, kelimenin ilk harfini ve kaç harfli olduğunu gösterir.",
+          "hint": "Tahmin listen 10 yerine 6 kelimeyle başlar.",
           "extra_time": "Sıralarında %50 daha fazla süren olur."
         },
         "start_event": {

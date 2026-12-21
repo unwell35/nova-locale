@@ -1411,6 +1411,21 @@
       "all_selected": "Alle [count]",
       "pick_at_least_one": "Wähl mindestens eins aus"
     },
+    "game_channels": {
+      "added": "Spiele in [channel] zeigen jetzt den Namen und das Bild des Servers.",
+      "already_added": "[channel] ist schon ein Spielkanal.",
+      "removed": "[channel] ist kein Spielkanal mehr.",
+      "not_added": "[channel] ist kein Spielkanal.",
+      "list": "Spielkanäle: [channels]",
+      "list_empty": "Es gibt noch keine Spielkanäle.",
+      "max_reached": "Du kannst bis zu [max] Spielkanäle hinzufügen.",
+      "limit_reached": "[channel] hat das Discord-Limit von 15 Integrationen erreicht. Entferne eine in den Kanaleinstellungen und versuch es noch mal.",
+      "none_setup": "Es gibt noch keine Spielkanäle. Nutze [command], um diesen Kanal hinzuzufügen.",
+      "none_member": "Es gibt noch keine Spielkanäle. Bitte einen Admin, diesen Kanal mit [command] hinzuzufügen.",
+      "not_listed_setup": "Dieser Kanal ist kein Spielkanal. Füge ihn mit [command] hinzu.",
+      "not_listed_member": "Gespielt wird in [channel]. Bitte einen Admin, diesen Kanal hinzuzufügen, wenn du hier spielen willst.",
+      "not_listed_member_hidden": "Dieser Kanal ist kein Spielkanal. Bitte einen Admin, ihn hinzuzufügen, wenn du hier spielen willst."
+    },
     "who_am_i": {
       "game_name": "Wer bin ich",
       "game_description": "**1.** Klick unten auf den Button, um mitzuspielen.\n**2.** Jeder bekommt ein geheimes Wort, das nur die anderen sehen können. Von deinem eigenen Wort kennst du nur die Kategorie.\n**3.** Wenn du dran bist, stell im Chat eine Ja/Nein-Frage oder rate dein Wort. Die anderen antworten mit Ja, Nein oder Manchmal.\n**4.** Wer zuerst sein eigenes Wort errät, gewinnt.",
@@ -1424,9 +1439,7 @@
       "turn": "🎤 | [user], du bist dran: Stell im Chat eine Ja/Nein-Frage oder drück auf **Raten**. [timer]",
       "my_card_button": "Meine Karte",
       "guess_button": "Raten",
-      "your_category": "🔑 | Dein Wort gehört zur Kategorie **[category]**.",
-      "hint_line": "💡 | Dein Wort beginnt mit **[letter]** und hat **[count]** Buchstaben.",
-      "hint_line_words": "💡 | Dein Wort beginnt mit **[letter]** und hat **[count]** Buchstaben in **[words]** Wörtern.",
+      "your_category": "Dein Wort gehört zur Kategorie **[category]**.",
       "others_title": "👥 | **Die Wörter der anderen:**",
       "answer_prompt": "🗳️ | Beantworte die Frage von [user]. [timer]",
       "answer_yes": "Ja",
@@ -1436,8 +1449,11 @@
       "own_question": "Du kannst deine eigene Frage nicht beantworten.",
       "answer_closed": "Die Antworten auf diese Frage sind geschlossen.",
       "not_your_turn": "Du bist gerade nicht mit Raten dran.",
-      "guess_title": "Rate dein Wort",
-      "guess_label": "Dein Wort",
+      "guess_choose": "🎯 | Wähl dein Wort. Eine falsche Wahl beendet deinen Zug.",
+      "guess_hint": "💡 | Dein Tipp hat 4 falsche Wörter von dieser Liste entfernt.",
+      "pick_saved": "🎯 | Du hast **[word]** gewählt.",
+      "clue_halfway": "✂️ | **Halbzeit:** Von jeder Rateliste wurden falsche Wörter entfernt.",
+      "clue_last": "✂️ | **Letzte Runde:** Von jeder Rateliste wurden weitere falsche Wörter entfernt.",
       "guess_closed": "Dein Zug ist vorbei.",
       "no_answers": "Keine Antworten",
       "round_label": "Runde",
@@ -1588,7 +1604,7 @@
           "extra_time": "Als Geheimdienstchef deines Teams hast du 50 % mehr Zeit für deinen Hinweis."
         },
         "who_am_i": {
-          "hint": "Meine Karte zeigt den ersten Buchstaben deines Worts und wie viele Buchstaben es hat.",
+          "hint": "Deine Rateliste beginnt mit 6 statt 10 Wörtern.",
           "extra_time": "Du hast 50 % mehr Zeit in deinen Zügen."
         },
         "start_event": {
