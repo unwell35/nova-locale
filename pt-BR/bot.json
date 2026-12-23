@@ -1409,7 +1409,9 @@
       "settings_title": "Configurações: [game]",
       "replays": "Repetições após empate",
       "all_selected": "Todos ([count])",
-      "pick_at_least_one": "Escolha pelo menos uma opção"
+      "pick_at_least_one": "Escolha pelo menos uma opção",
+      "start_now": "Começar agora",
+      "start_min_players": "Pelo menos [min] jogadores precisam entrar antes de o jogo começar."
     },
     "game_channels": {
       "added": "Os jogos em [channel] agora vão mostrar o nome e a foto do servidor.",
@@ -1497,6 +1499,40 @@
       "not_your_turn": "Não é a sua vez. Espere até estar na frente da ponte.",
       "pick_closed": "Esta escolha foi encerrada.",
       "peek_result": "👁️ | A placa segura no passo **[step]** é **[side]**."
+    },
+    "globe_hunt": {
+      "game_name": "Adivinhe o País",
+      "game_description": "**1.** Entre no jogo clicando no botão abaixo.\n**2.** Cada rodada mostra uma foto ou um clipe real de algum lugar do mundo.\n**3.** Digite o nome do país no chat. Só o seu primeiro palpite conta, e palpites mais rápidos valem um pouco mais.\n**4.** O país certo vale a pontuação máxima, e um errado ainda pontua se estiver perto. Vence quem tiver mais pontos depois da última rodada.",
+      "step_1": "Veja uma foto real de qualquer lugar do mundo",
+      "step_2": "Digite o país no chat",
+      "step_3": "Quanto mais perto, mais pontos",
+      "step_4": "Vence quem tiver mais pontos no fim",
+      "game_will_start": "As fotos estão prontas. O jogo começa em alguns segundos...",
+      "round_time_key": "Tempo da rodada",
+      "round_time_option": "[seconds] segundos",
+      "round_label": "Rodada [round]/[total]",
+      "round_word": "Rodada",
+      "question": "Digite o país no chat",
+      "distance": "[km] km",
+      "more_guesses": "+[count] outros",
+      "no_guesses": "Ninguém deu palpite",
+      "credit": "Foto: [author] · [license] · [source]",
+      "answer": "📍 | Era **[country]**.",
+      "final_results": "Resultado final",
+      "more_players": "+[count] outros jogadores",
+      "no_winner": "🏁 | **Ninguém fez pontos.**",
+      "winners_tie": "👑 | [users] empatam com **[points]** pontos!",
+      "winner": "👑 | [user] vence **Adivinhe o País** com **[points]** pontos!",
+      "no_photos": "Não consegui carregar as fotos deste jogo. Tente de novo mais tarde.",
+      "round_closed": "Esta rodada acabou.",
+      "already_guessed": "Você já deu seu palpite nesta rodada.",
+      "hint_result": "💡 | Este lugar fica na **[continent]**.",
+      "continent_europe": "Europa",
+      "continent_asia": "Ásia",
+      "continent_africa": "África",
+      "continent_north_america": "América do Norte",
+      "continent_south_america": "América do Sul",
+      "continent_oceania": "Oceania"
     },
     "games_list": {
       "title": "Jogos",
@@ -1643,6 +1679,9 @@
         "shatter_bridge": {
           "second_chance": "Se sua placa se estilhaçar, você não cai: o passo é revelado e você continua.",
           "peek": "Uma vez, veja em segredo qual placa é segura no passo à sua frente."
+        },
+        "guess_country": {
+          "hint": "Uma vez, um botão de Dica mostra só para você de qual continente é a foto."
         },
         "start_event": {
           "double_points": "Uma rodada que você vencer vale em dobro na pontuação do evento."

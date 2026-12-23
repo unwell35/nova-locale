@@ -1407,7 +1407,9 @@
       "settings_title": "[game] settings",
       "replays": "Draw replays",
       "all_selected": "All [count]",
-      "pick_at_least_one": "Pick at least one"
+      "pick_at_least_one": "Pick at least one",
+      "start_now": "Start now",
+      "start_min_players": "At least [min] players must join before the game can start."
     },
     "game_channels": {
       "added": "Games in [channel] will now show the server's name and picture.",
@@ -1495,6 +1497,40 @@
       "not_your_turn": "It's not your turn. Wait until you're at the front of the bridge.",
       "pick_closed": "This pick is closed.",
       "peek_result": "👁️ | The safe panel on step **[step]** is **[side]**."
+    },
+    "globe_hunt": {
+      "game_name": "Guess the Country",
+      "game_description": "**1.** Join the game by clicking the button below.\n**2.** Each round shows a real photo or clip from somewhere in the world.\n**3.** Type the country's name in chat. Only your first guess counts, and faster guesses earn a bit more.\n**4.** The right country gets full points, and a wrong one still scores if it's close. Most points after the last round wins.",
+      "step_1": "Look at a real photo from anywhere",
+      "step_2": "Type the country in chat",
+      "step_3": "The closer your guess, the more points",
+      "step_4": "Most points after the last round wins",
+      "game_will_start": "The photos are ready. The game starts in a few seconds...",
+      "round_time_key": "Round time",
+      "round_time_option": "[seconds] seconds",
+      "round_label": "Round [round]/[total]",
+      "round_word": "Round",
+      "question": "Type the country in chat",
+      "distance": "[km] km",
+      "more_guesses": "+[count] more",
+      "no_guesses": "Nobody guessed",
+      "credit": "Photo: [author] · [license] · [source]",
+      "answer": "📍 | It was **[country]**.",
+      "final_results": "Final results",
+      "more_players": "+[count] more players",
+      "no_winner": "🏁 | **Nobody scored any points.**",
+      "winners_tie": "👑 | [users] tie with **[points]** points!",
+      "winner": "👑 | [user] wins **Guess the Country** with **[points]** points!",
+      "no_photos": "I couldn't load the photos for this game. Please try again later.",
+      "round_closed": "This round is over.",
+      "already_guessed": "You already guessed this round.",
+      "hint_result": "💡 | This place is in **[continent]**.",
+      "continent_europe": "Europe",
+      "continent_asia": "Asia",
+      "continent_africa": "Africa",
+      "continent_north_america": "North America",
+      "continent_south_america": "South America",
+      "continent_oceania": "Oceania"
     },
     "games_list": {
       "title": "Games",
@@ -1641,6 +1677,9 @@
         "shatter_bridge": {
           "second_chance": "If your panel shatters, you don't fall: the step is revealed and you keep going.",
           "peek": "Once, see privately which panel is safe on the step in front of you."
+        },
+        "guess_country": {
+          "hint": "Once, a Hint button privately shows you which continent the photo is from."
         },
         "start_event": {
           "double_points": "One round you win counts double in the event's score."

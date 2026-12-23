@@ -1405,7 +1405,9 @@
       "settings_title": "Impostazioni: [game]",
       "replays": "Rigiocate dopo un pareggio",
       "all_selected": "Tutti ([count])",
-      "pick_at_least_one": "Seleziona almeno un'opzione"
+      "pick_at_least_one": "Seleziona almeno un'opzione",
+      "start_now": "Inizia ora",
+      "start_min_players": "Devono entrare almeno [min] giocatori prima che la partita possa iniziare."
     },
     "game_channels": {
       "added": "I giochi in [channel] ora mostreranno il nome e l'immagine del server.",
@@ -1493,6 +1495,40 @@
       "not_your_turn": "Non è il tuo turno. Aspetta di essere in testa al ponte.",
       "pick_closed": "Questa scelta è chiusa.",
       "peek_result": "👁️ | Il pannello sicuro sul gradino **[step]** è **[side]**."
+    },
+    "globe_hunt": {
+      "game_name": "Indovina il paese",
+      "game_description": "**1.** Partecipa al gioco cliccando il pulsante qui sotto.\n**2.** Ogni round mostra una vera foto o un clip da qualche parte nel mondo.\n**3.** Scrivi il nome del paese in chat. Conta solo il tuo primo tentativo, e le risposte più veloci valgono un po' di più.\n**4.** Il paese giusto vale tutti i punti, e anche uno sbagliato fa punti se è vicino. Vince chi ha più punti dopo l'ultimo round.",
+      "step_1": "Guarda una vera foto da qualsiasi parte del mondo",
+      "step_2": "Scrivi il paese in chat",
+      "step_3": "Più sei vicino, più punti fai",
+      "step_4": "Vince chi ha più punti alla fine",
+      "game_will_start": "Le foto sono pronte. La partita inizia tra pochi secondi...",
+      "round_time_key": "Durata del round",
+      "round_time_option": "[seconds] secondi",
+      "round_label": "Round [round]/[total]",
+      "round_word": "Round",
+      "question": "Scrivi il paese in chat",
+      "distance": "[km] km",
+      "more_guesses": "+[count] altri",
+      "no_guesses": "Nessuno ha risposto",
+      "credit": "Foto: [author] · [license] · [source]",
+      "answer": "📍 | Era **[country]**.",
+      "final_results": "Risultati finali",
+      "more_players": "+[count] altri giocatori",
+      "no_winner": "🏁 | **Nessuno ha fatto punti.**",
+      "winners_tie": "👑 | [users] sono a pari merito con **[points]** punti!",
+      "winner": "👑 | [user] vince **Indovina il paese** con **[points]** punti!",
+      "no_photos": "Non sono riuscito a caricare le foto per questa partita. Riprova più tardi.",
+      "round_closed": "Questo round è finito.",
+      "already_guessed": "Hai già risposto in questo round.",
+      "hint_result": "💡 | Questo posto si trova in **[continent]**.",
+      "continent_europe": "Europa",
+      "continent_asia": "Asia",
+      "continent_africa": "Africa",
+      "continent_north_america": "America del Nord",
+      "continent_south_america": "America del Sud",
+      "continent_oceania": "Oceania"
     },
     "games_list": {
       "title": "Giochi",
@@ -1639,6 +1675,9 @@
         "shatter_bridge": {
           "second_chance": "Se il tuo pannello si frantuma, non cadi: il gradino viene svelato e vai avanti.",
           "peek": "Una volta, vedi in privato quale pannello è sicuro sul gradino davanti a te."
+        },
+        "guess_country": {
+          "hint": "Una volta, un pulsante Suggerimento ti mostra in privato da quale continente viene la foto."
         },
         "start_event": {
           "double_points": "Un round che vinci vale doppio nel punteggio dell'evento."

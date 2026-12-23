@@ -1409,7 +1409,9 @@
       "settings_title": "[game] ayarları",
       "replays": "Beraberlikte tekrar",
       "all_selected": "Tümü ([count])",
-      "pick_at_least_one": "En az birini seç"
+      "pick_at_least_one": "En az birini seç",
+      "start_now": "Şimdi başlat",
+      "start_min_players": "Oyunun başlayabilmesi için en az [min] oyuncunun katılması gerekiyor."
     },
     "game_channels": {
       "added": "[channel] kanalındaki oyunlar artık sunucunun adını ve resmini gösterecek.",
@@ -1497,6 +1499,40 @@
       "not_your_turn": "Sıra sende değil. Köprünün en önüne gelene kadar bekle.",
       "pick_closed": "Bu seçim kapandı.",
       "peek_result": "👁️ | **[step]**. adımdaki güvenli panel: **[side]**."
+    },
+    "globe_hunt": {
+      "game_name": "Ülkeyi Tahmin Et",
+      "game_description": "**1.** Aşağıdaki butona tıklayarak oyuna katıl.\n**2.** Her tur, dünyanın bir yerinden gerçek bir fotoğraf ya da video gösterir.\n**3.** Ülkenin adını sohbete yaz. Sadece ilk tahminin sayılır, daha hızlı tahminler biraz daha fazla puan getirir.\n**4.** Doğru ülke tam puan getirir, yanlış bir ülke de yakınsa puan kazandırır. Son turdan sonra en çok puanı olan kazanır.",
+      "step_1": "Dünyanın herhangi bir yerinden gerçek bir fotoğrafa bak",
+      "step_2": "Ülkeyi sohbete yaz",
+      "step_3": "Tahminin ne kadar yakınsa o kadar puan",
+      "step_4": "Son turdan sonra en çok puanı olan kazanır",
+      "game_will_start": "Fotoğraflar hazır. Oyun birkaç saniye içinde başlayacak...",
+      "round_time_key": "Tur süresi",
+      "round_time_option": "[seconds] saniye",
+      "round_label": "Tur [round]/[total]",
+      "round_word": "Tur",
+      "question": "Ülkeyi sohbete yaz",
+      "distance": "[km] km",
+      "more_guesses": "+[count] kişi daha",
+      "no_guesses": "Kimse tahmin etmedi",
+      "credit": "Fotoğraf: [author] · [license] · [source]",
+      "answer": "📍 | Cevap **[country]** idi.",
+      "final_results": "Final sonuçları",
+      "more_players": "+[count] oyuncu daha",
+      "no_winner": "🏁 | **Kimse puan alamadı.**",
+      "winners_tie": "👑 | [users] **[points]** puanla berabere!",
+      "winner": "👑 | **Ülkeyi Tahmin Et** oyununu [user] **[points]** puanla kazandı!",
+      "no_photos": "Bu oyun için fotoğrafları yükleyemedim. Lütfen daha sonra tekrar dene.",
+      "round_closed": "Bu tur bitti.",
+      "already_guessed": "Bu turda zaten tahmin ettin.",
+      "hint_result": "💡 | Bu yer şu kıtada: **[continent]**.",
+      "continent_europe": "Avrupa",
+      "continent_asia": "Asya",
+      "continent_africa": "Afrika",
+      "continent_north_america": "Kuzey Amerika",
+      "continent_south_america": "Güney Amerika",
+      "continent_oceania": "Okyanusya"
     },
     "games_list": {
       "title": "Oyunlar",
@@ -1643,6 +1679,9 @@
         "shatter_bridge": {
           "second_chance": "Panelin kırılırsa düşmezsin: adım ortaya çıkar ve devam edersin.",
           "peek": "Bir kez, önündeki adımda hangi panelin güvenli olduğunu gizlice gör."
+        },
+        "guess_country": {
+          "hint": "Bir kez, İpucu butonu fotoğrafın hangi kıtadan olduğunu sadece sana gösterir."
         },
         "start_event": {
           "double_points": "Kazandığın bir tur, etkinlik puanında iki kat sayılır."

@@ -1388,7 +1388,9 @@
       "settings_title": "Ajustes de [game]",
       "replays": "Repeticiones por empate",
       "all_selected": "Todo ([count])",
-      "pick_at_least_one": "Elige al menos una opción"
+      "pick_at_least_one": "Elige al menos una opción",
+      "start_now": "Empezar ahora",
+      "start_min_players": "Tienen que unirse al menos [min] jugadores para que la partida pueda empezar."
     },
     "game_channels": {
       "added": "Los juegos en [channel] ahora mostrarán el nombre y la imagen del servidor.",
@@ -1476,6 +1478,40 @@
       "not_your_turn": "No es tu turno. Espera hasta estar al frente del puente.",
       "pick_closed": "Esta elección está cerrada.",
       "peek_result": "👁️ | El panel seguro del paso **[step]** es **[side]**."
+    },
+    "globe_hunt": {
+      "game_name": "Adivina el país",
+      "game_description": "**1.** Únete a la partida con el botón de abajo.\n**2.** Cada ronda muestra una foto o un clip real de algún lugar del mundo.\n**3.** Escribe el nombre del país en el chat. Solo cuenta tu primer intento, y las respuestas más rápidas dan un poco más.\n**4.** El país correcto da todos los puntos, y uno incorrecto también suma si está cerca. Gana quien tenga más puntos después de la última ronda.",
+      "step_1": "Mira una foto real de cualquier parte del mundo",
+      "step_2": "Escribe el país en el chat",
+      "step_3": "Cuanto más cerca, más puntos",
+      "step_4": "Gana quien tenga más puntos al final",
+      "game_will_start": "Las fotos están listas. La partida empieza en unos segundos...",
+      "round_time_key": "Tiempo por ronda",
+      "round_time_option": "[seconds] segundos",
+      "round_label": "Ronda [round]/[total]",
+      "round_word": "Ronda",
+      "question": "Escribe el país en el chat",
+      "distance": "[km] km",
+      "more_guesses": "+[count] más",
+      "no_guesses": "Nadie respondió",
+      "credit": "Foto: [author] · [license] · [source]",
+      "answer": "📍 | Era **[country]**.",
+      "final_results": "Resultados finales",
+      "more_players": "+[count] jugadores más",
+      "no_winner": "🏁 | **Nadie sumó puntos.**",
+      "winners_tie": "👑 | ¡[users] empatan con **[points]** puntos!",
+      "winner": "👑 | ¡[user] gana **Adivina el país** con **[points]** puntos!",
+      "no_photos": "No pude cargar las fotos de esta partida. Inténtalo de nuevo más tarde.",
+      "round_closed": "Esta ronda ya terminó.",
+      "already_guessed": "Ya respondiste en esta ronda.",
+      "hint_result": "💡 | Este lugar está en **[continent]**.",
+      "continent_europe": "Europa",
+      "continent_asia": "Asia",
+      "continent_africa": "África",
+      "continent_north_america": "América del Norte",
+      "continent_south_america": "América del Sur",
+      "continent_oceania": "Oceanía"
     },
     "games_list": {
       "title": "Juegos",
@@ -1622,6 +1658,9 @@
         "shatter_bridge": {
           "second_chance": "Si tu panel se rompe, no caes: el paso se revela y sigues adelante.",
           "peek": "Una vez, ve en privado qué panel es seguro en el paso de delante."
+        },
+        "guess_country": {
+          "hint": "Una vez, un botón de Pista te muestra en privado de qué continente es la foto."
         },
         "start_event": {
           "double_points": "Una ronda que ganes cuenta doble en la puntuación del evento."

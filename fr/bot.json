@@ -1388,7 +1388,9 @@
       "settings_title": "Paramètres : [game]",
       "replays": "Rejeux après un nul",
       "all_selected": "Les [count]",
-      "pick_at_least_one": "Sélectionnez au moins une option"
+      "pick_at_least_one": "Sélectionnez au moins une option",
+      "start_now": "Commencer maintenant",
+      "start_min_players": "Au moins [min] joueurs doivent rejoindre la partie avant qu'elle puisse commencer."
     },
     "game_channels": {
       "added": "Les jeux dans [channel] afficheront désormais le nom et l'image du serveur.",
@@ -1476,6 +1478,40 @@
       "not_your_turn": "Ce n'est pas votre tour. Attendez d'être en tête du pont.",
       "pick_closed": "Ce choix est fermé.",
       "peek_result": "👁️ | La dalle sûre de la marche **[step]** est **[side]**."
+    },
+    "globe_hunt": {
+      "game_name": "Devine le pays",
+      "game_description": "**1.** Rejoignez la partie en cliquant sur le bouton ci-dessous.\n**2.** Chaque manche montre une vraie photo ou un clip pris quelque part dans le monde.\n**3.** Écrivez le nom du pays dans le chat. Seule votre première réponse compte, et les réponses rapides rapportent un peu plus.\n**4.** Le bon pays rapporte tous les points, et un mauvais pays marque quand même s'il est proche. Le joueur qui a le plus de points après la dernière manche gagne.",
+      "step_1": "Regardez une vraie photo prise n'importe où",
+      "step_2": "Écrivez le pays dans le chat",
+      "step_3": "Plus vous êtes proche, plus vous marquez",
+      "step_4": "Le plus de points à la fin l'emporte",
+      "game_will_start": "Les photos sont prêtes. La partie commence dans quelques secondes...",
+      "round_time_key": "Durée de la manche",
+      "round_time_option": "[seconds] secondes",
+      "round_label": "Manche [round]/[total]",
+      "round_word": "Manche",
+      "question": "Écrivez le pays dans le chat",
+      "distance": "[km] km",
+      "more_guesses": "+[count] autres",
+      "no_guesses": "Personne n'a répondu",
+      "credit": "Photo : [author] · [license] · [source]",
+      "answer": "📍 | C'était **[country]**.",
+      "final_results": "Résultats finaux",
+      "more_players": "+[count] autres joueurs",
+      "no_winner": "🏁 | **Personne n'a marqué de points.**",
+      "winners_tie": "👑 | [users] sont à égalité avec **[points]** points !",
+      "winner": "👑 | [user] remporte **Devine le pays** avec **[points]** points !",
+      "no_photos": "Je n'ai pas pu charger les photos de cette partie. Réessayez plus tard.",
+      "round_closed": "Cette manche est terminée.",
+      "already_guessed": "Vous avez déjà répondu à cette manche.",
+      "hint_result": "💡 | Cet endroit se trouve en **[continent]**.",
+      "continent_europe": "Europe",
+      "continent_asia": "Asie",
+      "continent_africa": "Afrique",
+      "continent_north_america": "Amérique du Nord",
+      "continent_south_america": "Amérique du Sud",
+      "continent_oceania": "Océanie"
     },
     "games_list": {
       "title": "Jeux",
@@ -1622,6 +1658,9 @@
         "shatter_bridge": {
           "second_chance": "Si votre dalle se brise, vous ne tombez pas : la marche est révélée et vous continuez.",
           "peek": "Une fois, voyez en privé quelle dalle est sûre sur la marche devant vous."
+        },
+        "guess_country": {
+          "hint": "Une fois, un bouton Indice vous montre en privé de quel continent vient la photo."
         },
         "start_event": {
           "double_points": "Une manche que vous gagnez compte double dans le score de l'événement."

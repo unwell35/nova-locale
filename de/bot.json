@@ -1409,7 +1409,9 @@
       "settings_title": "Einstellungen: [game]",
       "replays": "Wiederholungen bei Unentschieden",
       "all_selected": "Alle [count]",
-      "pick_at_least_one": "Wähl mindestens eins aus"
+      "pick_at_least_one": "Wähl mindestens eins aus",
+      "start_now": "Jetzt starten",
+      "start_min_players": "Mindestens [min] Spieler müssen beitreten, bevor das Spiel starten kann."
     },
     "game_channels": {
       "added": "Spiele in [channel] zeigen jetzt den Namen und das Bild des Servers.",
@@ -1497,6 +1499,40 @@
       "not_your_turn": "Du bist nicht dran. Warte, bis du vorne auf der Brücke stehst.",
       "pick_closed": "Diese Wahl ist geschlossen.",
       "peek_result": "👁️ | Die sichere Platte auf Stufe **[step]** ist **[side]**."
+    },
+    "globe_hunt": {
+      "game_name": "Land erraten",
+      "game_description": "**1.** Klick unten auf den Button, um mitzuspielen.\n**2.** Jede Runde zeigt ein echtes Foto oder einen Clip von irgendwo auf der Welt.\n**3.** Schreib den Namen des Landes in den Chat. Nur dein erster Tipp zählt, und schnellere Tipps bringen etwas mehr.\n**4.** Das richtige Land gibt die volle Punktzahl, aber auch ein falsches punktet, wenn es nah dran ist. Wer nach der letzten Runde die meisten Punkte hat, gewinnt.",
+      "step_1": "Schau dir ein echtes Foto von irgendwo an",
+      "step_2": "Schreib das Land in den Chat",
+      "step_3": "Je näher dein Tipp, desto mehr Punkte",
+      "step_4": "Die meisten Punkte am Ende gewinnen",
+      "game_will_start": "Die Fotos sind bereit. Das Spiel startet in ein paar Sekunden...",
+      "round_time_key": "Rundenzeit",
+      "round_time_option": "[seconds] Sekunden",
+      "round_label": "Runde [round]/[total]",
+      "round_word": "Runde",
+      "question": "Schreib das Land in den Chat",
+      "distance": "[km] km",
+      "more_guesses": "+[count] weitere",
+      "no_guesses": "Niemand hat getippt",
+      "credit": "Foto: [author] · [license] · [source]",
+      "answer": "📍 | Es war **[country]**.",
+      "final_results": "Endergebnis",
+      "more_players": "+[count] weitere Spieler",
+      "no_winner": "🏁 | **Niemand hat Punkte geholt.**",
+      "winners_tie": "👑 | [users] liegen gleichauf mit **[points]** Punkten!",
+      "winner": "👑 | [user] gewinnt **Land erraten** mit **[points]** Punkten!",
+      "no_photos": "Ich konnte die Fotos für dieses Spiel nicht laden. Versuch es bitte später noch mal.",
+      "round_closed": "Diese Runde ist vorbei.",
+      "already_guessed": "Du hast in dieser Runde schon getippt.",
+      "hint_result": "💡 | Dieser Ort liegt in **[continent]**.",
+      "continent_europe": "Europa",
+      "continent_asia": "Asien",
+      "continent_africa": "Afrika",
+      "continent_north_america": "Nordamerika",
+      "continent_south_america": "Südamerika",
+      "continent_oceania": "Ozeanien"
     },
     "games_list": {
       "title": "Spiele",
@@ -1643,6 +1679,9 @@
         "shatter_bridge": {
           "second_chance": "Zersplittert deine Platte, stürzt du nicht: Die Stufe wird aufgedeckt und du gehst weiter.",
           "peek": "Sieh einmal heimlich, welche Platte auf der Stufe vor dir sicher ist."
+        },
+        "guess_country": {
+          "hint": "Einmal zeigt dir ein Tipp-Button privat, von welchem Kontinent das Foto stammt."
         },
         "start_event": {
           "double_points": "Eine Runde, die du gewinnst, zählt in der Event-Wertung doppelt."

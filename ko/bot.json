@@ -1409,7 +1409,9 @@
       "settings_title": "[game] 설정",
       "replays": "무승부 재대결",
       "all_selected": "전체 [count]개",
-      "pick_at_least_one": "하나 이상 선택하세요"
+      "pick_at_least_one": "하나 이상 선택하세요",
+      "start_now": "지금 시작",
+      "start_min_players": "게임을 시작하려면 최소 [min]명이 참여해야 합니다."
     },
     "game_channels": {
       "added": "이제 [channel]의 게임에 서버 이름과 사진이 표시됩니다.",
@@ -1497,6 +1499,40 @@
       "not_your_turn": "지금은 내 차례가 아닙니다. 다리 맨 앞에 설 때까지 기다리세요.",
       "pick_closed": "선택이 마감되었습니다.",
       "peek_result": "👁️ | **[step]**번째 칸의 안전한 발판은 **[side]**입니다."
+    },
+    "globe_hunt": {
+      "game_name": "나라 맞히기",
+      "game_description": "**1.** 아래 버튼을 눌러 게임에 참여하세요.\n**2.** 매 라운드 세계 어딘가에서 찍은 실제 사진이나 영상이 나옵니다.\n**3.** 채팅에 나라 이름을 입력하세요. 첫 번째 답만 인정되며, 빨리 맞힐수록 점수를 조금 더 받습니다.\n**4.** 정확한 나라는 만점을 받고, 틀려도 가까우면 점수를 받습니다. 마지막 라운드 후 점수가 가장 높은 플레이어가 승리합니다.",
+      "step_1": "세계 어딘가의 실제 사진을 보세요",
+      "step_2": "채팅에 나라를 입력하세요",
+      "step_3": "가까울수록 점수가 높습니다",
+      "step_4": "마지막 라운드 후 최고 점수가 승리",
+      "game_will_start": "사진이 준비되었습니다. 잠시 후 게임이 시작됩니다...",
+      "round_time_key": "라운드 시간",
+      "round_time_option": "[seconds]초",
+      "round_label": "라운드 [round]/[total]",
+      "round_word": "라운드",
+      "question": "채팅에 나라를 입력하세요",
+      "distance": "[km]km",
+      "more_guesses": "외 [count]명",
+      "no_guesses": "아무도 답하지 않음",
+      "credit": "사진: [author] · [license] · [source]",
+      "answer": "📍 | 정답은 **[country]**였습니다.",
+      "final_results": "최종 결과",
+      "more_players": "외 플레이어 [count]명",
+      "no_winner": "🏁 | **아무도 점수를 얻지 못했습니다.**",
+      "winners_tie": "👑 | [users]님이 **[points]**점으로 동점입니다!",
+      "winner": "👑 | [user]님이 **[points]**점으로 **나라 맞히기**에서 승리했습니다!",
+      "no_photos": "이 게임의 사진을 불러오지 못했습니다. 나중에 다시 시도하세요.",
+      "round_closed": "이번 라운드는 끝났습니다.",
+      "already_guessed": "이번 라운드에 이미 답했습니다.",
+      "hint_result": "💡 | 이곳은 **[continent]**에 있습니다.",
+      "continent_europe": "유럽",
+      "continent_asia": "아시아",
+      "continent_africa": "아프리카",
+      "continent_north_america": "북아메리카",
+      "continent_south_america": "남아메리카",
+      "continent_oceania": "오세아니아"
     },
     "games_list": {
       "title": "게임",
@@ -1643,6 +1679,9 @@
         "shatter_bridge": {
           "second_chance": "발판이 깨져도 떨어지지 않습니다: 그 칸이 공개되고 계속 나아갑니다.",
           "peek": "한 번, 바로 앞 칸에서 어느 발판이 안전한지 몰래 확인합니다."
+        },
+        "guess_country": {
+          "hint": "한 번, 힌트 버튼으로 사진이 어느 대륙인지 나만 볼 수 있게 알려 줍니다."
         },
         "start_event": {
           "double_points": "내가 이긴 라운드 하나가 이벤트 점수에 두 번 집계됩니다."
