@@ -1861,6 +1861,8 @@
   "GUESS_COUNTRY_ROUNDS_HINT": "Cada ronda muestra una foto o un clip. Quien inicie una partida puede cambiarlo en el lobby.",
   "GUESS_COUNTRY_ROUND_SECONDS_LABEL": "Tiempo por ronda (segundos)",
   "GUESS_COUNTRY_ROUND_SECONDS_HINT": "Cuánto tiempo tienen los jugadores para escribir un país. La ronda termina antes si todos ya respondieron. Quien inicie una partida puede cambiarlo en el lobby.",
+  "GUESS_COUNTRY_CLIPS_LABEL": "Clips animados",
+  "GUESS_COUNTRY_CLIPS_HINT": "Algunas rondas muestran un clip corto en movimiento en lugar de una foto. Desactívalo para mostrar solo fotos.",
   "WIN_TEMPLATE": "Plantilla de victoria",
   "COMMAND_DESCRIPTION_GAMES_POINTS": "Ver tus puntos de juegos o los de otro miembro",
   "COMMAND_EXAMPLE_GAMES_POINTS": "/game points list\n/game points list [usuario]",
