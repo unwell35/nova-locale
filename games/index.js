@@ -22,6 +22,7 @@ const GAMES = lazy({
   quiz: () => QUIZ,
   animals: () => require("./animals.json"),
   replica: () => REPLICA,
+  popCulture: () => require("./pop_culture.json"),
 });
 
 const WORDS = lazy({
