@@ -815,7 +815,7 @@
       "another_game_type_running": "A different type of game is already running in this channel.",
       "any_language": "Any language",
       "memory_watch": "Memorize this sequence!",
-      "memory_hidden": "The sequence is hidden. Type it from memory!",
+      "memory_hidden": "The sequence is hidden. Press the buttons in the same order!",
       "count_question": "How many [emoji] are there?",
       "flag_question": "Pick the flag of **[country]**",
       "lucky_box_description": "One of these boxes has the prize. Each player can open one box!",
